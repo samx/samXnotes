@@ -1,0 +1,289 @@
+{
+  "subjects": 9,
+  "units": 36,
+  "topics": 366,
+  "examples": 377,
+  "formula_cards": 75,
+  "concept_flows": 44,
+  "comparison_tables": 14,
+  "c_code_examples": 18,
+  "mnemonics": 14,
+  "study_memes": 7,
+  "by_subject": [
+    {
+      "id": "maths1",
+      "title": "Mathematics-I: Calculus and Linear Algebra",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Calculus",
+          "topics": 8
+        },
+        {
+          "id": "u2",
+          "title": "Matrices",
+          "topics": 8
+        },
+        {
+          "id": "u3",
+          "title": "Vector Spaces and Linear Transformations",
+          "topics": 9
+        },
+        {
+          "id": "u4",
+          "title": "Eigenvalues and Inner Product Spaces",
+          "topics": 8
+        }
+      ],
+      "topics": 33
+    },
+    {
+      "id": "physics",
+      "title": "Semiconductor Physics",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Quantum Mechanics",
+          "topics": 6
+        },
+        {
+          "id": "u2",
+          "title": "Electronic Materials",
+          "topics": 6
+        },
+        {
+          "id": "u3",
+          "title": "Semiconductors",
+          "topics": 5
+        },
+        {
+          "id": "u4",
+          "title": "Lasers",
+          "topics": 7
+        }
+      ],
+      "topics": 24
+    },
+    {
+      "id": "beee",
+      "title": "Basic Electrical and Electronics Engineering",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Electric Circuits",
+          "topics": 16
+        },
+        {
+          "id": "u2",
+          "title": "Transformers",
+          "topics": 8
+        },
+        {
+          "id": "u3",
+          "title": "Electronic Devices",
+          "topics": 10
+        },
+        {
+          "id": "u4",
+          "title": "Digital Electronics",
+          "topics": 8
+        }
+      ],
+      "topics": 42
+    },
+    {
+      "id": "pps",
+      "title": "Programming for Problem Solving",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Computer Fundamentals",
+          "topics": 14
+        },
+        {
+          "id": "u2",
+          "title": "Problem-solving Techniques",
+          "topics": 10
+        },
+        {
+          "id": "u3",
+          "title": "C Programming Fundamentals",
+          "topics": 19
+        },
+        {
+          "id": "u4",
+          "title": "Advanced C Programming",
+          "topics": 17
+        }
+      ],
+      "topics": 60
+    },
+    {
+      "id": "chem",
+      "title": "Engineering Chemistry",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Atomic and Molecular Structure",
+          "topics": 15
+        },
+        {
+          "id": "u2",
+          "title": "Stereochemistry and Organic Reactions",
+          "topics": 10
+        },
+        {
+          "id": "u3",
+          "title": "Intermolecular Forces, Water and Corrosion",
+          "topics": 12
+        },
+        {
+          "id": "u4",
+          "title": "Spectroscopic Techniques",
+          "topics": 8
+        }
+      ],
+      "topics": 45
+    },
+    {
+      "id": "wt",
+      "title": "Workshop Technology",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Manufacturing Processes and Safety",
+          "topics": 7
+        },
+        {
+          "id": "u2",
+          "title": "Forming, Carpentry and Fitting",
+          "topics": 9
+        },
+        {
+          "id": "u3",
+          "title": "Casting and Machine Tools",
+          "topics": 11
+        },
+        {
+          "id": "u4",
+          "title": "Joining and Welding",
+          "topics": 9
+        }
+      ],
+      "topics": 36
+    },
+    {
+      "id": "uhv",
+      "title": "Universal Human Values",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Value Education and Human Aspirations",
+          "topics": 8
+        },
+        {
+          "id": "u2",
+          "title": "Harmony in the Human Being",
+          "topics": 6
+        },
+        {
+          "id": "u3",
+          "title": "Harmony in Family and Society",
+          "topics": 10
+        },
+        {
+          "id": "u4",
+          "title": "Harmony in Nature and Existence",
+          "topics": 11
+        }
+      ],
+      "topics": 35
+    },
+    {
+      "id": "iot",
+      "title": "Introduction to Internet of Things",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Networking and IoT Sensing",
+          "topics": 14
+        },
+        {
+          "id": "u2",
+          "title": "IoT Processing and Device Design",
+          "topics": 9
+        },
+        {
+          "id": "u3",
+          "title": "Cloud Computing and Sensor-Cloud",
+          "topics": 12
+        },
+        {
+          "id": "u4",
+          "title": "IoT Applications and Analytics",
+          "topics": 13
+        }
+      ],
+      "topics": 48
+    },
+    {
+      "id": "english",
+      "title": "English",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Writing Skills and Common Errors",
+          "topics": 11
+        },
+        {
+          "id": "u2",
+          "title": "Vocabulary and Grammatical Cohesion",
+          "topics": 10
+        },
+        {
+          "id": "u3",
+          "title": "Oral Communication and Phonetics",
+          "topics": 11
+        },
+        {
+          "id": "u4",
+          "title": "Reading and Official Writing",
+          "topics": 11
+        }
+      ],
+      "topics": 43
+    }
+  ],
+  "pyq_reference": {
+    "paper_count": 55,
+    "ocr_drafts": 55,
+    "by_subject": {
+      "Basic Electrical Engineering": 6,
+      "Basic Electrical and Electronics Engineering": 1,
+      "Engineering Chemistry": 12,
+      "Physics-II": 6,
+      "English": 5,
+      "Mathematics-I": 10,
+      "Physics-I": 7,
+      "Programming for Problem Solving": 3,
+      "Universal Human Values": 1,
+      "Workshop Technology": 4
+    },
+    "years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "method": "Reviewed OCR question collection as an indicator of exam style: definitions, conceptual comparisons, derivations, diagrams, calculations and C programs. All delivered questions are separately authored practice, not authenticated PYQ transcriptions. No year, mark or repetition claims."
+  }
+}
