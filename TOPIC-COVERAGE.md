@@ -1,10 +1,10 @@
-# samX Notes — topic coverage
+# Topic coverage — Winter Shashi replacement
 
-9 subjects · 36 units · 366 individually authored topics
+9 subjects · 36 units · 366 chapter entries. Independent revision content; verify against official syllabus.
 
-## Mathematics-I: Calculus and Linear Algebra (25BSC-MATH-103H)
+## Mathematics-I: Calculus and Linear Algebra
 
-### U1 — Calculus
+### Calculus
 - Indeterminate forms and L'Hospital's rule
 - Maxima and minima
 - Rolle's, Lagrange's and Cauchy's Mean Value Theorems
@@ -14,7 +14,7 @@
 - Definite integrals and their applications
 - Surface area and volume of solids of revolution
 
-### U2 — Matrices
+### Matrices
 - Matrix operations and determinants
 - Elementary transformations
 - Inverse and rank of matrices
@@ -24,7 +24,7 @@
 - Cramer's rule
 - Gauss elimination and Gauss-Jordan methods
 
-### U3 — Vector Spaces and Linear Transformations
+### Vector Spaces and Linear Transformations
 - Vector spaces and subspaces
 - Linear combinations and span
 - Linear dependence and independence
@@ -35,7 +35,7 @@
 - Matrix representation of linear transformations
 - Composition and inverse of linear transformations
 
-### U4 — Eigenvalues and Inner Product Spaces
+### Eigenvalues and Inner Product Spaces
 - Eigenvalues and eigenvectors
 - Characteristic equation
 - Symmetric, skew-symmetric and orthogonal matrices
@@ -45,9 +45,9 @@
 - Orthonormal basis
 - Gram-Schmidt orthogonalization
 
-## Semiconductor Physics (25BSC-PHY-103H)
+## Semiconductor Physics
 
-### U1 — Quantum Mechanics
+### Quantum Mechanics
 - Photons and wave-particle duality
 - de Broglie hypothesis and matter waves
 - Heisenberg uncertainty principle
@@ -55,7 +55,7 @@
 - Schrödinger wave equations
 - Particle in a one-dimensional box
 
-### U2 — Electronic Materials
+### Electronic Materials
 - Drude model
 - Energy bands in solids
 - Conductors, insulators and semiconductors
@@ -63,14 +63,14 @@
 - Fermi level and Fermi energy
 - Effective mass
 
-### U3 — Semiconductors
+### Semiconductors
 - Intrinsic and extrinsic semiconductors
 - P-type and N-type semiconductors
 - Charge carrier transport
 - P-N junction
 - Semiconductor and optoelectronic devices
 
-### U4 — Lasers
+### Lasers
 - Spontaneous and stimulated emission
 - Einstein coefficients
 - Population inversion
@@ -79,9 +79,9 @@
 - He-Ne laser
 - Semiconductor laser
 
-## Basic Electrical and Electronics Engineering (25ESC-EE-101H)
+## Basic Electrical and Electronics Engineering
 
-### U1 — Electric Circuits
+### Electric Circuits
 - Voltage, current, resistance and circuit elements
 - Resistors, inductors and capacitors
 - Independent and dependent sources
@@ -99,7 +99,7 @@
 - Three-phase balanced circuits
 - Star and delta connections
 
-### U2 — Transformers
+### Transformers
 - Construction and working principle
 - Ideal and practical transformers
 - EMF equation and transformation ratio
@@ -109,7 +109,7 @@
 - Open-circuit and short-circuit tests
 - Transformer efficiency
 
-### U3 — Electronic Devices
+### Electronic Devices
 - Semiconductor fundamentals
 - P-N junction diode
 - Forward and reverse bias
@@ -121,7 +121,7 @@
 - Transistor as a switch
 - MOSFET fundamentals and operation
 
-### U4 — Digital Electronics
+### Digital Electronics
 - Decimal, binary, octal and hexadecimal systems
 - Number system conversions
 - Binary addition and subtraction
@@ -131,9 +131,155 @@
 - AND, OR, NOT, NAND, NOR, XOR and XNOR gates
 - Universal gates
 
-## Programming for Problem Solving (25ESC-CSE-101H)
+## Engineering Chemistry
 
-### U1 — Computer Fundamentals
+### Atomic and Molecular Structure
+- Atomic structure and quantum numbers
+- Electronic configuration
+- Effective nuclear charge
+- Atomic and ionic radii
+- Ionization energy and electron affinity
+- Electronegativity and polarizability
+- Oxidation states
+- Molecular Orbital Theory
+- Bonding and antibonding orbitals
+- Molecular orbital energy diagrams
+- Homonuclear and heteronuclear molecules
+- Molecular orbitals of butadiene and benzene
+- Crystal Field Theory and crystal field splitting
+- Band theory of solids
+- Doping and point defects
+
+### Stereochemistry and Organic Reactions
+- Molecular representation
+- Structural isomerism and stereoisomerism
+- Configuration and symmetry
+- Chirality and optical activity
+- Enantiomers and diastereomers
+- R/S configuration
+- Conformational analysis of ethane, propane and butane
+- Substitution, addition and elimination reactions
+- Oxidation, reduction and cyclization
+- Chemistry of aspirin and paracetamol
+
+### Intermolecular Forces, Water and Corrosion
+- Ionic and dipole-dipole interactions
+- Van der Waals forces
+- Hydrogen bonding
+- Real gases and real gas equations
+- Critical phenomena
+- Temporary and permanent hardness of water
+- EDTA method
+- Lime-soda and zeolite processes
+- Demineralisation
+- Dry and wet corrosion
+- Electrochemical corrosion
+- Corrosion prevention and protective coatings
+
+### Spectroscopic Techniques
+- Electromagnetic radiation
+- Interaction of radiation with matter
+- UV-Visible spectroscopy
+- IR spectroscopy and molecular vibrations
+- NMR spectroscopy and chemical shifts
+- MRI fundamentals
+- Flame photometry
+- Applications of spectroscopy
+
+## Workshop Technology
+
+### Manufacturing Processes and Safety
+- Introduction and classification of manufacturing processes
+- Conventional and non-conventional manufacturing
+- Additive manufacturing
+- Industrial and workshop safety
+- Types and causes of industrial accidents
+- Accident prevention and first aid
+- Plant layout and its types
+
+### Forming, Carpentry and Fitting
+- Hot and cold working
+- Rolling, extrusion, forging and drawing
+- Wire drawing and spinning
+- Sheet metal operations
+- Shearing, punching, blanking, piercing and bending
+- Timber properties, types and defects
+- Carpentry tools and operations
+- Fitting tools and operations
+- Glass cutting
+
+### Casting and Machine Tools
+- Casting fundamentals and processes
+- Patterns and pattern allowances
+- Moulding sand and its properties
+- Gating systems and risers
+- Metal melting and cupola furnace
+- Casting defects and remedies
+- Plastic moulding
+- Lathe machine and its operations
+- Turning, facing and thread cutting
+- CNC machining
+- Shaper and planer machines
+
+### Joining and Welding
+- Classification of welding processes
+- Gas welding
+- Resistance welding
+- Spot and seam welding
+- Arc welding
+- TIG and MIG welding
+- Welding equipment
+- Welding defects and remedies
+- Soldering and brazing
+
+## Universal Human Values
+
+### Value Education and Human Aspirations
+- Understanding and need for value education
+- Basic guidelines of value education
+- Self-exploration
+- Natural acceptance
+- Experiential validation
+- Basic human aspirations
+- Happiness and prosperity
+- Human goals and priorities
+
+### Harmony in the Human Being
+- Coexistence of Self and Body
+- Needs of Self and Body
+- Happiness and physical facilities
+- Understanding activities of the Self
+- Harmony between Self and Body
+- Self-regulation and health
+
+### Harmony in Family and Society
+- Family as the basic unit of human interaction
+- Trust and respect
+- Affection and care
+- Guidance and reverence
+- Glory and gratitude
+- Love
+- Justice in relationships
+- Understanding society
+- Undivided society
+- Universal human order
+
+### Harmony in Nature and Existence
+- Understanding nature
+- Four orders of nature
+- Material order
+- Plant or bio order
+- Animal order
+- Human order
+- Interconnectedness and mutual fulfilment
+- Coexistence
+- Professional ethics
+- Ethical human conduct
+- Holistic development
+
+## Programming for Problem Solving
+
+### Computer Fundamentals
 - Introduction, characteristics and classification of computers
 - Computer block diagram
 - Input and output units
@@ -149,7 +295,7 @@
 - Binary arithmetic
 - ASCII, BCD, EBCDIC, Excess-3 and Gray code
 
-### U2 — Problem-solving Techniques
+### Problem-solving Techniques
 - Logical and numerical problem-solving
 - Algorithms and their characteristics
 - Flowcharts and symbols
@@ -161,7 +307,7 @@
 - Debugging
 - Structure of a C program
 
-### U3 — C Programming Fundamentals
+### C Programming Fundamentals
 - History and features of C
 - Character sets and escape sequences
 - Format specifiers
@@ -182,7 +328,7 @@
 - Linear search and binary search
 - Bubble sort
 
-### U4 — Advanced C Programming
+### Advanced C Programming
 - Function declaration, definition and calling
 - Library and user-defined functions
 - Call by value and reference through pointers
@@ -201,155 +347,9 @@
 - malloc(), calloc(), realloc() and free()
 - Time and space complexity
 
-## Engineering Chemistry (25BSC-CH-101H)
+## Introduction to Internet of Things
 
-### U1 — Atomic and Molecular Structure
-- Atomic structure and quantum numbers
-- Electronic configuration
-- Effective nuclear charge
-- Atomic and ionic radii
-- Ionization energy and electron affinity
-- Electronegativity and polarizability
-- Oxidation states
-- Molecular Orbital Theory
-- Bonding and antibonding orbitals
-- Molecular orbital energy diagrams
-- Homonuclear and heteronuclear molecules
-- Molecular orbitals of butadiene and benzene
-- Crystal Field Theory and crystal field splitting
-- Band theory of solids
-- Doping and point defects
-
-### U2 — Stereochemistry and Organic Reactions
-- Molecular representation
-- Structural isomerism and stereoisomerism
-- Configuration and symmetry
-- Chirality and optical activity
-- Enantiomers and diastereomers
-- R/S configuration
-- Conformational analysis of ethane, propane and butane
-- Substitution, addition and elimination reactions
-- Oxidation, reduction and cyclization
-- Chemistry of aspirin and paracetamol
-
-### U3 — Intermolecular Forces, Water and Corrosion
-- Ionic and dipole-dipole interactions
-- Van der Waals forces
-- Hydrogen bonding
-- Real gases and real gas equations
-- Critical phenomena
-- Temporary and permanent hardness of water
-- EDTA method
-- Lime-soda and zeolite processes
-- Demineralisation
-- Dry and wet corrosion
-- Electrochemical corrosion
-- Corrosion prevention and protective coatings
-
-### U4 — Spectroscopic Techniques
-- Electromagnetic radiation
-- Interaction of radiation with matter
-- UV-Visible spectroscopy
-- IR spectroscopy and molecular vibrations
-- NMR spectroscopy and chemical shifts
-- MRI fundamentals
-- Flame photometry
-- Applications of spectroscopy
-
-## Workshop Technology (25ESC-ME-102H)
-
-### U1 — Manufacturing Processes and Safety
-- Introduction and classification of manufacturing processes
-- Conventional and non-conventional manufacturing
-- Additive manufacturing
-- Industrial and workshop safety
-- Types and causes of industrial accidents
-- Accident prevention and first aid
-- Plant layout and its types
-
-### U2 — Forming, Carpentry and Fitting
-- Hot and cold working
-- Rolling, extrusion, forging and drawing
-- Wire drawing and spinning
-- Sheet metal operations
-- Shearing, punching, blanking, piercing and bending
-- Timber properties, types and defects
-- Carpentry tools and operations
-- Fitting tools and operations
-- Glass cutting
-
-### U3 — Casting and Machine Tools
-- Casting fundamentals and processes
-- Patterns and pattern allowances
-- Moulding sand and its properties
-- Gating systems and risers
-- Metal melting and cupola furnace
-- Casting defects and remedies
-- Plastic moulding
-- Lathe machine and its operations
-- Turning, facing and thread cutting
-- CNC machining
-- Shaper and planer machines
-
-### U4 — Joining and Welding
-- Classification of welding processes
-- Gas welding
-- Resistance welding
-- Spot and seam welding
-- Arc welding
-- TIG and MIG welding
-- Welding equipment
-- Welding defects and remedies
-- Soldering and brazing
-
-## Universal Human Values (25HSMC-UHV-101H)
-
-### U1 — Value Education and Human Aspirations
-- Understanding and need for value education
-- Basic guidelines of value education
-- Self-exploration
-- Natural acceptance
-- Experiential validation
-- Basic human aspirations
-- Happiness and prosperity
-- Human goals and priorities
-
-### U2 — Harmony in the Human Being
-- Coexistence of Self and Body
-- Needs of Self and Body
-- Happiness and physical facilities
-- Understanding activities of the Self
-- Harmony between Self and Body
-- Self-regulation and health
-
-### U3 — Harmony in Family and Society
-- Family as the basic unit of human interaction
-- Trust and respect
-- Affection and care
-- Guidance and reverence
-- Glory and gratitude
-- Love
-- Justice in relationships
-- Understanding society
-- Undivided society
-- Universal human order
-
-### U4 — Harmony in Nature and Existence
-- Understanding nature
-- Four orders of nature
-- Material order
-- Plant or bio order
-- Animal order
-- Human order
-- Interconnectedness and mutual fulfilment
-- Coexistence
-- Professional ethics
-- Ethical human conduct
-- Holistic development
-
-## Introduction to Internet of Things (25ESC-IOT-101H)
-
-### U1 — Networking and IoT Sensing
+### Networking and IoT Sensing
 - Introduction to computer networks
 - LAN, MAN and WAN
 - Network topologies
@@ -365,7 +365,7 @@
 - Sensing considerations
 - Actuators and their types
 
-### U2 — IoT Processing and Device Design
+### IoT Processing and Device Design
 - IoT data formats
 - Data collection and processing
 - Importance of IoT processing
@@ -376,7 +376,7 @@
 - Device selection considerations
 - Processing offloading
 
-### U3 — Cloud Computing and Sensor-Cloud
+### Cloud Computing and Sensor-Cloud
 - Introduction to cloud computing
 - Cloud computing architecture
 - Cloud deployment models
@@ -390,7 +390,7 @@
 - Sensor-cloud architecture
 - Sensors-as-a-Service
 
-### U4 — IoT Applications and Analytics
+### IoT Applications and Analytics
 - Smart agriculture
 - Agricultural IoT systems
 - Smart irrigation
@@ -405,9 +405,9 @@
 - IoT analytics
 - Data collection and analysis
 
-## English (25HSMC-ENG-101H)
+## English
 
-### U1 — Writing Skills and Common Errors
+### Writing Skills and Common Errors
 - Fundamentals of English grammar
 - Sentence construction
 - Parts of speech
@@ -420,7 +420,7 @@
 - Sentence structure
 - Common grammatical errors
 
-### U2 — Vocabulary and Grammatical Cohesion
+### Vocabulary and Grammatical Cohesion
 - Vocabulary development
 - Word formation
 - One-word substitutions
@@ -432,7 +432,7 @@
 - Sentence correction
 - Appropriate word usage
 
-### U3 — Oral Communication and Phonetics
+### Oral Communication and Phonetics
 - Introduction to communication
 - Verbal and non-verbal communication
 - Oral communication
@@ -445,7 +445,7 @@
 - Phonetic transcription
 - Pronunciation skills
 
-### U4 — Reading and Official Writing
+### Reading and Official Writing
 - Reading comprehension
 - Reading techniques
 - Identifying main ideas
@@ -457,4 +457,3 @@
 - Formal correspondence
 - Academic writing
 - Social communication
-

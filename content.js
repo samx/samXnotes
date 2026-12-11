@@ -625,7 +625,9 @@ window.SAMX_CONTENT = [
               "Subtract earlier orthogonal projections",
               "Orthogonal vectors",
               "Divide by each norm"
-            ]
+            ],
+            "image": "assets/gram-schmidt.svg",
+            "imageAlt": "Gram–Schmidt orthogonal projection"
           }
         ]
       }
@@ -646,14 +648,20 @@ window.SAMX_CONTENT = [
             "title": "Photons and wave-particle duality",
             "summary": "Light exhibits interference and diffraction as a wave, but exchanges energy in discrete photons.",
             "summaryHi": "Light kabhi wave jaisa pattern banati hai, kabhi packets mein energy transfer karti hai. Frequency badhe to har photon energetic; intensity badhe to photons ki count flux badhti hai.",
-            "english": "Light exhibits interference and diffraction as a wave, but exchanges energy in discrete photons. Photon energy E=hν=hc/λ and momentum p=h/λ.\n\nIn the photoelectric effect one photon transfers energy to an electron, with maximum kinetic energy hν−φ above threshold. Intensity mainly changes photon flux, not individual photon energy at fixed frequency.",
-            "hinglish": "Light kabhi wave jaisa pattern banati hai, kabhi packets mein energy transfer karti hai. Frequency badhe to har photon energetic; intensity badhe to photons ki count flux badhti hai. Photoelectric effect mein work function pehle overcome hota hai.",
+            "english": "Light exhibits interference and diffraction as a wave, but exchanges energy in discrete photons. Photon energy E=hν=hc/λ and momentum p=h/λ.\n\nIn the photoelectric effect one photon transfers energy to an electron, with maximum kinetic energy hν−φ above threshold. Intensity mainly changes photon flux, not individual photon energy at fixed frequency.\n\nPlanck’s constant h = 6.626 × 10⁻³⁴ J s; c = 3 × 10⁸ m/s in vacuum. Work function φ is the minimum energy needed to release an electron. Einstein’s equation is Kmax = hν − φ. Threshold frequency ν₀ = φ/h. Below threshold ordinary single-photon emission does not occur even when intensity increases. Interference and diffraction demonstrate wave behaviour; photoelectric and Compton effects demonstrate particle behaviour.",
+            "hinglish": "Light kabhi wave jaisa pattern banati hai, kabhi packets mein energy transfer karti hai. Frequency badhe to har photon energetic; intensity badhe to photons ki count flux badhti hai. Photoelectric effect mein work function pehle overcome hota hai.\n\nPlanck constant h = 6.626 × 10⁻³⁴ J s aur vacuum mein c = 3 × 10⁸ m/s. Work function φ electron ko release karne ki minimum energy hai. Photon ki energy se φ subtract karne par maximum kinetic energy milti hai: Kmax = hν − φ. Threshold ν₀ = φ/h se kam frequency par intensity badhane se ordinary single-photon emission nahi hoti. Interference wave nature aur photoelectric effect particle nature dikhata hai.",
             "examples": [
               {
                 "question": "Photon energy for λ=620 nm?",
                 "solution": "E≈1240 eV·nm/620 nm=2.00 eV.",
                 "solutionHi": "1240 ko 620 se divide: 2 eV.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "Find photon energy for 500 nm.",
+                "solution": "λ = 500 × 10⁻⁹ m. E = hc/λ = 3.976 × 10⁻¹⁹ J. Divide by 1.602 × 10⁻¹⁹ J/eV to obtain 2.48 eV.",
+                "solutionHi": "500 nm ko metre mein convert karo. hc/λ = 3.976 × 10⁻¹⁹ J. Electron volt mein divide karne par 2.48 eV.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
             "formula": "E=h\\nu=\\frac{hc}{\\lambda}"
@@ -662,41 +670,54 @@ window.SAMX_CONTENT = [
             "title": "de Broglie hypothesis and matter waves",
             "summary": "Matter has a wavelength λ=h/p; nonrelativistically p=mv.",
             "summaryHi": "Sirf light nahi, electrons bhi wave behavior show karte hain. Momentum bada to wavelength chhoti.",
-            "english": "Matter has a wavelength λ=h/p; nonrelativistically p=mv. Electron diffraction confirms the wave aspect of matter.\n\nAn electron accelerated through potential V from rest has kinetic energy eV and λ=h/√(2meV) in the nonrelativistic limit. Macroscopic wavelengths are tiny because momentum is large.",
-            "hinglish": "Sirf light nahi, electrons bhi wave behavior show karte hain. Momentum bada to wavelength chhoti. Electron microscope short wavelength se fine details resolve kar sakta hai.",
+            "english": "Matter has a wavelength λ=h/p; nonrelativistically p=mv. Electron diffraction confirms the wave aspect of matter.\n\nAn electron accelerated through potential V from rest has kinetic energy eV and λ=h/√(2meV) in the nonrelativistic limit. Macroscopic wavelengths are tiny because momentum is large.\n\nFor an electron accelerated from rest through potential V, eV = mv²/2. Multiply by 2m: p² = 2meV. Hence λ = h/√(2meV), or approximately 12.27/√V Å (nonrelativistic). Davisson–Germer diffraction verified electron wave behaviour. Electron microscopes exploit short electron wavelengths.",
+            "hinglish": "Sirf light nahi, electrons bhi wave behavior show karte hain. Momentum bada to wavelength chhoti. Electron microscope short wavelength se fine details resolve kar sakta hai.\n\nElectron initially rest mein hai. Potential V se gained energy eV = mv²/2. Dono sides 2m se multiply: p² = 2meV. Isliye λ = h/√(2meV) ≈ 12.27/√V Å. Ye nonrelativistic approximation hai. Davisson–Germer experiment mein electron diffraction ne matter waves verify ki.",
             "examples": [
               {
                 "question": "How does electron wavelength change if accelerating voltage quadruples?",
                 "solution": "λ∝1/√V, so it halves.",
                 "solutionHi": "Voltage 4×, square root 2×, wavelength half.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "Electron accelerated through 100 V: wavelength?",
+                "solution": "λ = 12.27/√100 = 1.227 Å.",
+                "solutionHi": "√100 = 10, toh 12.27/10 = 1.227 Å.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
-            "formula": "\\lambda=\\frac{h}{p}=\\frac{h}{\\sqrt{2meV}}"
+            "formula": "\\lambda=\\frac{h}{\\sqrt{2meV}}"
           },
           {
             "title": "Heisenberg uncertainty principle",
             "summary": "For position and momentum standard deviations, ΔxΔpₓ≥ℏ/2.",
             "summaryHi": "Electron ko exact point jaisa localize karoge to momentum distribution broad hogi. Ye measurement ki ordinary mistake nahi; wave nature ki mathematical limit hai.",
-            "english": "For position and momentum standard deviations, ΔxΔpₓ≥ℏ/2. This is an intrinsic property of quantum states, not merely poor instruments.\n\nA localized wave packet requires a spread of wave numbers, hence momenta. Energy-time uncertainty has a different interpretation and is not simply the same operator relation.",
-            "hinglish": "Electron ko exact point jaisa localize karoge to momentum distribution broad hogi. Ye measurement ki ordinary mistake nahi; wave nature ki mathematical limit hai.",
+            "english": "For position and momentum standard deviations, ΔxΔpₓ≥ℏ/2. This is an intrinsic property of quantum states, not merely poor instruments.\n\nA localized wave packet requires a spread of wave numbers, hence momenta. Energy-time uncertainty has a different interpretation and is not simply the same operator relation.\n\nΔx and Δp are standard deviations of position and momentum. For fixed nonrelativistic mass m, Δv ≥ h/(4πmΔx). This is a property of quantum states, not just a limitation of instruments. A narrow position distribution is associated with a broader momentum distribution.",
+            "hinglish": "Electron ko exact point jaisa localize karoge to momentum distribution broad hogi. Ye measurement ki ordinary mistake nahi; wave nature ki mathematical limit hai.\n\nΔx position uncertainty, Δp momentum uncertainty hai. Fixed nonrelativistic mass m ke liye Δp = mΔv. Toh Δv ≥ h/(4πmΔx). Ye measuring machine ki weakness nahi, quantum state ki fundamental property hai.",
             "examples": [
               {
                 "question": "If Δx=10⁻¹⁰ m, minimum Δpₓ?",
                 "solution": "ℏ/(2Δx)≈5.27×10⁻²⁵ kg·m/s.",
                 "solutionHi": "ℏ=1.055×10⁻³⁴; 2Δx se divide.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "For an electron with Δx = 10⁻¹⁰ m, find minimum Δv.",
+                "solution": "Use m = 9.11 × 10⁻³¹ kg. Δv ≥ 6.626 × 10⁻³⁴/(4π × 9.11 × 10⁻³¹ × 10⁻¹⁰) = 5.79 × 10⁵ m/s.",
+                "solutionHi": "Formula mein electron mass aur Δx substitute karo. Minimum Δv ≈ 5.79 × 10⁵ m/s.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
             "formula": "\\Delta x\\,\\Delta p_x\\geq\\frac{\\hbar}{2}",
-            "mnemonic": "Tighter position spread → broader momentum spread."
+            "mnemonic": "Tighter position spread → broader momentum spread.",
+            "simulation": "uncertainty"
           },
           {
             "title": "Wave function",
             "summary": "A wave function ψ describes a quantum state through complex probability amplitudes.",
             "summaryHi": "ψ khud probability nahi, uska modulus square probability density. Region mein electron milne ki probability integral se.",
-            "english": "A wave function ψ describes a quantum state through complex probability amplitudes. Born rule: |ψ(x,t)|² is probability density; integrate over a region for probability.\n\nA normalizable state satisfies ∫|ψ|²dx=1. Physical bound-state wave functions generally obey continuity and boundary conditions imposed by the potential.",
-            "hinglish": "ψ khud probability nahi, uska modulus square probability density. Region mein electron milne ki probability integral se. Total probability 1 honi chahiye.",
+            "english": "A wave function ψ describes a quantum state through complex probability amplitudes. Born rule: |ψ(x,t)|² is probability density; integrate over a region for probability.\n\nA normalizable state satisfies ∫|ψ|²dx=1. Physical bound-state wave functions generally obey continuity and boundary conditions imposed by the potential.\n\nBorn interpretation: |Ψ|² is probability density, not probability at a point. Integrate over [a,b] for the probability of finding the particle in that interval. A bound-state wavefunction is single-valued, normalizable and continuous at ordinary finite potential boundaries; its first derivative is also continuous at such boundaries when no singular interaction is present.",
+            "hinglish": "ψ khud probability nahi, uska modulus square probability density. Region mein electron milne ki probability integral se. Total probability 1 honi chahiye.\n\nWave function Ψ directly probability nahi. |Ψ|² density hai; a se b tak integral hi probability deta hai. Total integral 1 hona chahiye. Ordinary bound states mein Ψ single-valued, normalizable aur continuous hoti hai; finite ordinary boundaries par first derivative bhi continuous hoti hai.",
             "examples": [
               {
                 "question": "Normalize constant ψ=A on 0≤x≤L (as a simple probability amplitude).",
@@ -705,15 +726,15 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "\\int |\\psi|^2\\,dx=1",
+            "formula": "\\int_{-\\infty}^{\\infty}|\\Psi|^2\\,dx=1",
             "meme": "ψ: “I am an amplitude.” |ψ|²: “I handle probabilities.”"
           },
           {
             "title": "Schrödinger wave equations",
             "summary": "The time-dependent equation iℏ∂ψ/∂t=−ℏ²∇²ψ/(2m)+Vψ describes nonrelativistic quantum evolution.",
             "summaryHi": "Classical mechanics mein Newton equation, quantum mein Schrödinger equation state evolve karti hai. Potential time independent ho to time factor separate karke energy eigenvalue problem milti hai.",
-            "english": "The time-dependent equation iℏ∂ψ/∂t=−ℏ²∇²ψ/(2m)+Vψ describes nonrelativistic quantum evolution. For time-independent V, substitute ψ=φ(r)e^(−iEt/ℏ) to obtain Hφ=Eφ.\n\nThe second derivative represents kinetic energy; V represents potential energy. Boundary conditions determine allowed eigenfunctions and energies.",
-            "hinglish": "Classical mechanics mein Newton equation, quantum mein Schrödinger equation state evolve karti hai. Potential time independent ho to time factor separate karke energy eigenvalue problem milti hai. Boundary conditions important hain.",
+            "english": "The time-dependent equation iℏ∂ψ/∂t=−ℏ²∇²ψ/(2m)+Vψ describes nonrelativistic quantum evolution. For time-independent V, substitute ψ=φ(r)e^(−iEt/ℏ) to obtain Hφ=Eφ.\n\nThe second derivative represents kinetic energy; V represents potential energy. Boundary conditions determine allowed eigenfunctions and energies.\n\nStart from E = p²/(2m)+V. The quantum operators are Ê = iℏ∂/∂t and p̂ = −iℏ∂/∂x. Their substitution motivates the time-dependent equation (not a rigorous derivation from classical mechanics). For time-independent V, write Ψ(x,t)=ψ(x)e^(−iEt/ℏ). Cancelling the common time factor gives −ℏ²ψ″/(2m)+Vψ=Eψ. Here ℏ=h/(2π), m is particle mass and V potential energy.",
+            "hinglish": "Classical mechanics mein Newton equation, quantum mein Schrödinger equation state evolve karti hai. Potential time independent ho to time factor separate karke energy eigenvalue problem milti hai. Boundary conditions important hain.\n\nClassical total energy E = p²/(2m)+V. Quantum operators Ê = iℏ∂/∂t, p̂ = −iℏ∂/∂x use karne se time-dependent equation motivate hoti hai. Agar V time-independent hai, Ψ=ψ(x)e^(−iEt/ℏ) substitute karo. Common exponential cancel karne par −ℏ²ψ″/(2m)+Vψ=Eψ. ℏ=h/(2π), m mass aur V potential energy hai.",
             "examples": [
               {
                 "question": "For a free 1D particle with φ=e^(ikx), find E.",
@@ -722,14 +743,14 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "-\\frac{\\hbar^2}{2m}\\frac{d^2\\phi}{dx^2}+V\\phi=E\\phi"
+            "formula": "i\\hbar\\frac{\\partial\\Psi}{\\partial t}=-\\frac{\\hbar^2}{2m}\\frac{\\partial^2\\Psi}{\\partial x^2}+V\\Psi"
           },
           {
             "title": "Particle in a one-dimensional box",
             "summary": "An infinite well of width L has V=0 inside and infinite barriers outside.",
             "summaryHi": "Electron ko ideal box mein confine imagine karo. Wave ends par zero, sirf standing waves fit. n=0 wave everywhere zero, valid state nahi.",
-            "english": "An infinite well of width L has V=0 inside and infinite barriers outside. Inside solve φ″+k²φ=0; φ(0)=0 removes cosine, φ(L)=0 gives kL=nπ, n=1,2,… .\n\nNormalization yields √(2/L)sin(nπx/L), energies n²π²ℏ²/(2mL²). Ground-state energy is nonzero because confinement imposes wavelength and momentum.",
-            "hinglish": "Electron ko ideal box mein confine imagine karo. Wave ends par zero, sirf standing waves fit. n=0 wave everywhere zero, valid state nahi. Box chhota to energy levels farther apart.",
+            "english": "An infinite well of width L has V=0 inside and infinite barriers outside. Inside solve φ″+k²φ=0; φ(0)=0 removes cosine, φ(L)=0 gives kL=nπ, n=1,2,… .\n\nNormalization yields √(2/L)sin(nπx/L), energies n²π²ℏ²/(2mL²). Ground-state energy is nonzero because confinement imposes wavelength and momentum.\n\nDERIVATION\nInside 0<x<L, V=0 and ψ″+k²ψ=0, k²=2mE/ℏ². General solution ψ=A sin(kx)+B cos(kx). Boundary ψ(0)=0 forces B=0. Boundary ψ(L)=0 forces sin(kL)=0, hence k=nπ/L, n=1,2,… . Substitution yields Eₙ=n²π²ℏ²/(2mL²)=n²h²/(8mL²). Normalize: A²∫sin²(nπx/L)dx=A²L/2=1, hence A=√(2/L). The ground state is nonzero; energies scale as 1:4:9:16. Applications: quantum wells and dots.",
+            "hinglish": "Electron ko ideal box mein confine imagine karo. Wave ends par zero, sirf standing waves fit. n=0 wave everywhere zero, valid state nahi. Box chhota to energy levels farther apart.\n\nDERIVATION\nBox ke andar V=0. ψ″+k²ψ=0, jahan k²=2mE/ℏ². General solution A sin(kx)+B cos(kx). x=0 par ψ=0 se B=0. x=L par ψ=0 se sin(kL)=0, yani k=nπ/L. k² mein substitute karne par Eₙ=n²h²/(8mL²). Normalization mein A²L/2=1, toh A=√(2/L). Ground energy zero nahi; ratio 1:4:9:16. Quantum wells aur dots mein useful.",
             "examples": [
               {
                 "question": "What is E₃/E₁ and how does E₁ change if L doubles?",
@@ -742,15 +763,24 @@ window.SAMX_CONTENT = [
                 "solution": "Use h²/(8mL²), with h=6.626×10⁻³⁴ J·s, m=9.11×10⁻³¹ kg, L=10⁻⁹ m. E₁≈6.02×10⁻²⁰ J≈0.376 eV.",
                 "solutionHi": "L metres mein 10⁻⁹, E=h²/8mL². Joules ko 1.602×10⁻¹⁹ se divide: 0.376 eV.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "Electron in 1 nm box: E₁ and E₂?",
+                "solution": "E₁ = (6.626×10⁻³⁴)²/[8(9.11×10⁻³¹)(10⁻⁹)²] ≈ 6.02×10⁻²⁰ J = 0.376 eV. E₂=4E₁≈1.504 eV.",
+                "solutionHi": "L=10⁻⁹ m, n=1 put karo. E₁≈0.376 eV; n=2 par four times, E₂≈1.504 eV.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
-            "formula": "E_n=\\frac{n^2\\pi^2\\hbar^2}{2mL^2}",
+            "formula": "E_n=\\frac{n^2h^2}{8mL^2},\\qquad\\psi_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}{L}",
             "diagramFlow": [
               "Infinite-well potential",
               "Solve stationary wave equation inside",
               "Enforce ψ(0)=ψ(L)=0",
               "Discrete standing waves and energies"
-            ]
+            ],
+            "simulation": "box",
+            "image": "assets/particle-box.svg",
+            "imageAlt": "Particle in a one-dimensional box"
           }
         ]
       },
@@ -762,17 +792,23 @@ window.SAMX_CONTENT = [
             "title": "Drude model",
             "summary": "Drude models conduction electrons as classical particles with average collision time τ.",
             "summaryHi": "Electrons field mein drift karte hain aur collisions direction randomize karte hain. Average collision time bada to mobility aur conductivity badhti hai.",
-            "english": "Drude models conduction electrons as classical particles with average collision time τ. Under electric field E they acquire mean drift velocity −eτE/m.\n\nCurrent density J=−ne v_d gives conductivity σ=ne²τ/m. The model explains Ohm's law but fails to capture many quantum and thermal properties of real metals.",
-            "hinglish": "Electrons field mein drift karte hain aur collisions direction randomize karte hain. Average collision time bada to mobility aur conductivity badhti hai. Random thermal speed aur net drift speed alag hain.",
+            "english": "Drude models conduction electrons as classical particles with average collision time τ. Under electric field E they acquire mean drift velocity −eτE/m.\n\nCurrent density J=−ne v_d gives conductivity σ=ne²τ/m. The model explains Ohm's law but fails to capture many quantum and thermal properties of real metals.\n\nDERIVATION\nF=−eE and a=−eE/m. In a relaxation-time approximation v_d=−eEτ/m. Current density J=−nev_d=ne²τE/m. Compare J=σE: σ=ne²τ/m, ρ=1/σ, mobility μ=eτ/m. The model explains Ohm’s law but neglects quantum statistics and band structure.",
+            "hinglish": "Electrons field mein drift karte hain aur collisions direction randomize karte hain. Average collision time bada to mobility aur conductivity badhti hai. Random thermal speed aur net drift speed alag hain.\n\nDERIVATION\nElectron par F=−eE, acceleration a=−eE/m. Relaxation time τ mein average drift v_d=−eEτ/m. J=−nev_d mein substitute: J=ne²τE/m. Microscopic Ohm law J=σE se σ=ne²τ/m. ρ=1/σ, μ=eτ/m. Quantum band structure explain karne ke liye Drude model insufficient hai.",
             "examples": [
               {
                 "question": "If n doubles with m and τ fixed, what happens to conductivity?",
                 "solution": "σ∝n, so doubles.",
                 "solutionHi": "Carrier density 2×, conductivity 2×.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "n=8×10²⁸ m⁻³, τ=10⁻¹⁴ s. Find σ.",
+                "solution": "σ=ne²τ/m ≈ 2.25×10⁷ S/m.",
+                "solutionHi": "n, e=1.602×10⁻¹⁹ C, τ aur m=9.11×10⁻³¹ kg put karo. σ≈2.25×10⁷ S/m.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
-            "formula": "\\sigma=\\frac{ne^2\\tau}{m}"
+            "formula": "\\sigma=\\frac{ne^2\\tau}{m},\\quad\\mu=\\frac{e\\tau}{m},\\quad\\rho=\\frac1\\sigma"
           },
           {
             "title": "Energy bands in solids",
@@ -793,7 +829,9 @@ window.SAMX_CONTENT = [
               "Many interacting atoms",
               "Split allowed levels",
               "Bands separated by gaps"
-            ]
+            ],
+            "image": "assets/energy-bands.svg",
+            "imageAlt": "Conduction and valence bands"
           },
           {
             "title": "Conductors, insulators and semiconductors",
@@ -830,14 +868,16 @@ window.SAMX_CONTENT = [
                 "Usually larger gap",
                 "Few mobile carriers ordinarily"
               ]
-            ]
+            ],
+            "image": "assets/band-comparison.svg",
+            "imageAlt": "Energy-band comparison (schematic)"
           },
           {
             "title": "Density of states",
             "summary": "Density of states g(E) is the number of allowed quantum states per unit energy, often per volume.",
             "summaryHi": "Energy ke har interval mein kitni seats hain = DOS; kitni occupied hain = Fermi probability se decide. Band edge se above 3D parabolic DOS square root se badhta hai.",
-            "english": "Density of states g(E) is the number of allowed quantum states per unit energy, often per volume. For a 3D parabolic conduction band g(E)∝√(E−E_c) above E_c.\n\nOccupied states depend on g(E) times Fermi–Dirac probability f(E); carrier density is obtained by integration. DOS is not the same as occupation.",
-            "hinglish": "Energy ke har interval mein kitni seats hain = DOS; kitni occupied hain = Fermi probability se decide. Band edge se above 3D parabolic DOS square root se badhta hai.",
+            "english": "Density of states g(E) is the number of allowed quantum states per unit energy, often per volume. For a 3D parabolic conduction band g(E)∝√(E−E_c) above E_c.\n\nOccupied states depend on g(E) times Fermi–Dirac probability f(E); carrier density is obtained by integration. DOS is not the same as occupation.\n\nDERIVATION\nIncluding spin, states up to wavevector k number N=Vk³/(3π²). E=ℏ²k²/(2m), so N(E)=V(2m/ℏ²)^(3/2)E^(3/2)/(3π²). Differentiate and divide by V: g(E)=(2m/ℏ²)^(3/2)√E/(2π²). For parabolic semiconductor bands, conduction DOS scales as √(E−Ec), valence DOS as √(Ev−E).",
+            "hinglish": "Energy ke har interval mein kitni seats hain = DOS; kitni occupied hain = Fermi probability se decide. Band edge se above 3D parabolic DOS square root se badhta hai.\n\nDERIVATION\nSpin count include karke N=Vk³/(3π²). E=ℏ²k²/(2m) se k nikaalo aur N mein put karo. N(E) ka derivative lo aur V se divide karo: g(E)∝√E. Semiconductor conduction band mein √(E−Ec), valence band mein √(Ev−E). DOS available states batata hai, occupied states nahi.",
             "examples": [
               {
                 "question": "At the ideal 3D parabolic conduction edge E=E_c, what is DOS?",
@@ -846,14 +886,16 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "g_c(E)\\propto\\sqrt{E-E_c}"
+            "formula": "g(E)=\\frac{1}{2\\pi^2}\\left(\\frac{2m}{\\hbar^2}\\right)^{3/2}\\sqrt E",
+            "image": "assets/density-states.svg",
+            "imageAlt": "Three-dimensional free-electron density of states"
           },
           {
             "title": "Fermi level and Fermi energy",
             "summary": "Fermi level is the electron chemical potential at thermal equilibrium.",
             "summaryHi": "Fermi level energy marker hai jahan equilibrium occupation probability 50% at T>0. Ye necessarily actual allowed state nahi; band gap mein bhi ho sakta hai.",
-            "english": "Fermi level is the electron chemical potential at thermal equilibrium. Occupation is f(E)=1/[1+exp((E−E_F)/k_BT)].\n\nAt nonzero temperature f(E_F)=1/2; at zero temperature an ideal Fermi system fills levels up to the Fermi energy. Intrinsic semiconductor Fermi level is near midgap, with possible effective-mass correction.",
-            "hinglish": "Fermi level energy marker hai jahan equilibrium occupation probability 50% at T>0. Ye necessarily actual allowed state nahi; band gap mein bhi ho sakta hai. N-type mein generally conduction side ki taraf shift.",
+            "english": "Fermi level is the electron chemical potential at thermal equilibrium. Occupation is f(E)=1/[1+exp((E−E_F)/k_BT)].\n\nAt nonzero temperature f(E_F)=1/2; at zero temperature an ideal Fermi system fills levels up to the Fermi energy. Intrinsic semiconductor Fermi level is near midgap, with possible effective-mass correction.\n\nAt nonzero T, occupation at E=EF is 1/2. At T=0 the distribution is a step (the value exactly at the edge is convention dependent). In a nondegenerate intrinsic semiconductor EF lies approximately mid-gap; donors shift it toward the conduction band and acceptors toward the valence band. The 3D free-electron Fermi energy is ℏ²(3π²n)^(2/3)/(2m).",
+            "hinglish": "Fermi level energy marker hai jahan equilibrium occupation probability 50% at T>0. Ye necessarily actual allowed state nahi; band gap mein bhi ho sakta hai. N-type mein generally conduction side ki taraf shift.\n\nNonzero temperature par E=EF ke liye exp(0)=1, f=1/2. T=0 par step distribution hota hai. Intrinsic mein EF roughly gap ke middle mein, N-type mein CB ki taraf aur P-type mein VB ki taraf. Free electron model ka EF density n par depend karta hai.",
             "examples": [
               {
                 "question": "At E−E_F=k_BT, find f(E).",
@@ -862,14 +904,15 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "f(E)=\\frac{1}{1+e^{(E-E_F)/(k_BT)}}"
+            "formula": "f(E)=\\frac{1}{1+e^{(E-E_F)/(k_BT)}}",
+            "simulation": "fermi"
           },
           {
             "title": "Effective mass",
             "summary": "Electrons in periodic crystals respond to forces according to band dispersion E(k).",
             "summaryHi": "Crystal ka periodic potential electron ki acceleration change karta hai. Us behavior ko effective mass se represent karte hain.",
-            "english": "Electrons in periodic crystals respond to forces according to band dispersion E(k). In a 1D parabolic approximation, m*=ℏ²/(d²E/dk²).\n\nPositive curvature gives positive electron effective mass; near a valence maximum holes provide a positive-mass description. Effective mass can be anisotropic and is not a change in electron rest mass.",
-            "hinglish": "Crystal ka periodic potential electron ki acceleration change karta hai. Us behavior ko effective mass se represent karte hain. Band curvature zyada to mass chhota, mobility often better if scattering same.",
+            "english": "Electrons in periodic crystals respond to forces according to band dispersion E(k). In a 1D parabolic approximation, m*=ℏ²/(d²E/dk²).\n\nPositive curvature gives positive electron effective mass; near a valence maximum holes provide a positive-mass description. Effective mass can be anisotropic and is not a change in electron rest mass.\n\nGroup velocity v=(1/ℏ)dE/dk. Differentiate in time: a=(1/ℏ)(d²E/dk²)(dk/dt). Since F=ℏdk/dt, a=F(d²E/dk²)/ℏ². Compare a=F/m*: m*=ℏ²/(d²E/dk²). Higher positive curvature means smaller effective mass; actual rest mass does not change.",
+            "hinglish": "Crystal ka periodic potential electron ki acceleration change karta hai. Us behavior ko effective mass se represent karte hain. Band curvature zyada to mass chhota, mobility often better if scattering same.\n\nv=(1/ℏ)dE/dk ko time se differentiate karo. F=ℏdk/dt substitute karne par a=F(d²E/dk²)/ℏ². a=F/m* compare karne se effective mass formula milta hai. Zyada positive curvature ⇒ kam effective mass. Electron ka actual mass change nahi hota.",
             "examples": [
               {
                 "question": "If band curvature doubles, what happens to effective mass?",
@@ -890,8 +933,8 @@ window.SAMX_CONTENT = [
             "title": "Intrinsic and extrinsic semiconductors",
             "summary": "Intrinsic material is ideally pure; thermal excitation generates equal electron and hole concentrations n=p=n_i.",
             "summaryHi": "Pure semiconductor mein electron-hole pairs equal. Doping se majority carrier control karte hain.",
-            "english": "Intrinsic material is ideally pure; thermal excitation generates equal electron and hole concentrations n=p=n_i. Extrinsic material contains donors or acceptors to control carrier populations.\n\nAt equilibrium in the nondegenerate regime np=n_i². Conductivity is q(nμ_n+pμ_p), where μ are mobilities.",
-            "hinglish": "Pure semiconductor mein electron-hole pairs equal. Doping se majority carrier control karte hain. Doping charge neutrality ko destroy nahi karti; ionized impurities balance mobile charges.",
+            "english": "Intrinsic material is ideally pure; thermal excitation generates equal electron and hole concentrations n=p=n_i. Extrinsic material contains donors or acceptors to control carrier populations.\n\nAt equilibrium in the nondegenerate regime np=n_i². Conductivity is q(nμ_n+pμ_p), where μ are mobilities.\n\nSilicon has four valence electrons and forms four covalent bonds. Thermal excitation creates electron–hole pairs. Intrinsic n=p=ni; ni=√(NcNv)exp(−Eg/2kBT) in the nondegenerate approximation. A hole is a missing electron state, not a proton. Doping introduces suitable impurities to control conductivity.",
+            "hinglish": "Pure semiconductor mein electron-hole pairs equal. Doping se majority carrier control karte hain. Doping charge neutrality ko destroy nahi karti; ionized impurities balance mobile charges.\n\nSilicon ke four valence electrons covalent bonds banate hain. Heat se electron CB mein jaata hai aur VB mein hole banta hai. Intrinsic n=p=ni. Hole proton nahi, missing electron state ka effective positive carrier hai. Doping controlled impurities se conductivity modify karti hai.",
             "examples": [
               {
                 "question": "If n=10¹⁶ cm⁻³ and n_i=10¹⁰ cm⁻³, find p at equilibrium.",
@@ -900,30 +943,65 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "np=n_i^2"
+            "formula": "n=p=n_i=\\sqrt{N_CN_V}e^{-E_g/(2k_BT)}"
           },
           {
             "title": "P-type and N-type semiconductors",
             "summary": "A donor impurity in silicon can supply an electron, creating n-type with electrons as majority carriers; acceptors produce holes, creating p-type.",
             "summaryHi": "Silicon ke four valence bonds mein donor extra electron deta hai, acceptor hole create karta hai. N-type negative bulk nahi, P-type positive bulk nahi.",
-            "english": "A donor impurity in silicon can supply an electron, creating n-type with electrons as majority carriers; acceptors produce holes, creating p-type. Ionized donors are positive and acceptors negative; the bulk remains approximately neutral. Minority carriers still exist and matter in devices.",
-            "hinglish": "Silicon ke four valence bonds mein donor extra electron deta hai, acceptor hole create karta hai. N-type negative bulk nahi, P-type positive bulk nahi. Majority aur minority relative count hain.",
+            "english": "A donor impurity in silicon can supply an electron, creating n-type with electrons as majority carriers; acceptors produce holes, creating p-type. Ionized donors are positive and acceptors negative; the bulk remains approximately neutral. Minority carriers still exist and matter in devices.\n\nDonor atoms provide electrons; acceptor atoms create mobile holes. Bulk N-type and P-type material is normally neutral. For nondegenerate equilibrium np=ni².",
+            "hinglish": "Silicon ke four valence bonds mein donor extra electron deta hai, acceptor hole create karta hai. N-type negative bulk nahi, P-type positive bulk nahi. Majority aur minority relative count hain.\n\nDonor extra electron provide karta hai, acceptor mobile hole create karta hai. N-type negative charged block nahi, P-type positive charged block nahi; bulk normally neutral. Equilibrium mein np=ni².",
             "examples": [
               {
                 "question": "Which are majority carriers in boron-doped silicon?",
                 "solution": "Boron is an acceptor; holes are majority.",
                 "solutionHi": "Boron acceptor, holes majority.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "n=10¹⁶ cm⁻³ and ni=10¹⁰ cm⁻³. Find p.",
+                "solution": "p=ni²/n=10²⁰/10¹⁶=10⁴ cm⁻³.",
+                "solutionHi": "ni ka square karke n se divide karo: p=10⁴ cm⁻³.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
-            "mnemonic": "P → holes; N → electrons; both bulk regions can be neutral."
+            "mnemonic": "P → holes; N → electrons; both bulk regions can be neutral.",
+            "table": [
+              [
+                "Property",
+                "N-type",
+                "P-type"
+              ],
+              [
+                "Impurity",
+                "Donor (P, As)",
+                "Acceptor (B, Al)"
+              ],
+              [
+                "Majority",
+                "Electrons",
+                "Holes"
+              ],
+              [
+                "Minority",
+                "Holes",
+                "Electrons"
+              ],
+              [
+                "Fermi level",
+                "Toward CB",
+                "Toward VB"
+              ]
+            ],
+            "image": "assets/fermi-doping.svg",
+            "imageAlt": "Fermi level shifts with doping"
           },
           {
             "title": "Charge carrier transport",
             "summary": "Drift results from electric field; diffusion results from carrier concentration gradients.",
             "summaryHi": "Field se drift, high concentration se low concentration ki taraf diffusion. Electron motion aur conventional current opposite.",
-            "english": "Drift results from electric field; diffusion results from carrier concentration gradients. In 1D conventional currents are J_n=qnμ_nE+qD_n dn/dx and J_p=qpμ_pE−qD_p dp/dx.\n\nAt thermal equilibrium drift and diffusion balance in a junction. Einstein relation D/μ=k_BT/q holds in the nondegenerate regime.",
-            "hinglish": "Field se drift, high concentration se low concentration ki taraf diffusion. Electron motion aur conventional current opposite. Junction equilibrium mein drift current diffusion ko balance karta hai.",
+            "english": "Drift results from electric field; diffusion results from carrier concentration gradients. In 1D conventional currents are J_n=qnμ_nE+qD_n dn/dx and J_p=qpμ_pE−qD_p dp/dx.\n\nAt thermal equilibrium drift and diffusion balance in a junction. Einstein relation D/μ=k_BT/q holds in the nondegenerate regime.\n\nDrift occurs due to electric field E; diffusion due to concentration gradients. Electron velocity vn=−μnE, hole velocity vp=μpE. Jdrift=q(nμn+pμp)E. Electron diffusion Jn=qDn dn/dx; hole diffusion Jp=−qDp dp/dx. Under nondegenerate equilibrium D/μ=kBT/q≈0.0259 V at 300 K. Generation creates electron–hole pairs and recombination removes them.",
+            "hinglish": "Field se drift, high concentration se low concentration ki taraf diffusion. Electron motion aur conventional current opposite. Junction equilibrium mein drift current diffusion ko balance karta hai.\n\nDrift electric field se, diffusion concentration difference se hoti hai (perfume ki tarah spread). Electron field ke opposite aur hole field ki direction mein drift karta hai. Jdrift=q(nμn+pμp)E. Diffusion mein electron aur hole current signs alag: qDn dn/dx aur −qDp dp/dx. D/μ=kBT/q≈0.0259 V at 300 K. Generation pairs banata, recombination pairs remove karta hai.",
             "examples": [
               {
                 "question": "If uniform n and E=0, what is electron drift-diffusion current?",
@@ -932,14 +1010,14 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "J_n=qn\\mu_n E+qD_n\\frac{dn}{dx}"
+            "formula": "\\sigma=q(n\\mu_n+p\\mu_p),\\qquad\\frac D\\mu=\\frac{k_BT}{q}"
           },
           {
             "title": "P-N junction",
             "summary": "After p and n regions meet, carriers diffuse and recombine near the boundary, leaving fixed ions.",
             "summaryHi": "P side holes aur N side electrons diffuse karte hain; boundary par fixed ions ki depletion layer banti hai. Internal field diffusion ko oppose karta hai.",
-            "english": "After p and n regions meet, carriers diffuse and recombine near the boundary, leaving fixed ions. The depletion region produces an internal electric field and built-in potential.\n\nForward bias reduces the barrier and increases injection; reverse bias increases the barrier and leaves small leakage before breakdown. Ideal diode I=I_s(exp(qV/nk_BT)−1), with ideality factor n.",
-            "hinglish": "P side holes aur N side electrons diffuse karte hain; boundary par fixed ions ki depletion layer banti hai. Internal field diffusion ko oppose karta hai.\n\nForward bias barrier kam, reverse barrier zyada. Silicon diode ka 0.7 V sirf rough operating approximation hai.",
+            "english": "After p and n regions meet, carriers diffuse and recombine near the boundary, leaving fixed ions. The depletion region produces an internal electric field and built-in potential.\n\nForward bias reduces the barrier and increases injection; reverse bias increases the barrier and leaves small leakage before breakdown. Ideal diode I=I_s(exp(qV/nk_BT)−1), with ideality factor n.\n\nElectrons diffuse from N to P, holes from P to N, leaving fixed positive donors and negative acceptors. Built-in field balances diffusion at equilibrium. Vbi=(kBT/q)ln(NA ND/ni²) for an ideal abrupt nondegenerate junction. Forward bias lowers barrier; reverse bias raises it. The familiar 0.7 V silicon forward-voltage approximation is not the same as built-in potential.",
+            "hinglish": "P side holes aur N side electrons diffuse karte hain; boundary par fixed ions ki depletion layer banti hai. Internal field diffusion ko oppose karta hai.\n\nForward bias barrier kam, reverse barrier zyada. Silicon diode ka 0.7 V sirf rough operating approximation hai.\n\nN se electrons aur P se holes diffuse hote hain. Junction ke paas recombination fixed donor + aur acceptor − ions expose karti hai. Built-in field diffusion oppose karta hai; equilibrium net current zero. Forward bias barrier kam, reverse bias barrier zyada. Silicon 0.7 V sirf circuit approximation hai, built-in potential se confuse mat karo.",
             "examples": [
               {
                 "question": "Explain why no net current flows in an unbiased ideal junction at equilibrium.",
@@ -948,26 +1026,35 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "I=I_s\\left(e^{qV/(nk_BT)}-1\\right)",
+            "formula": "I=I_S\\left(e^{qV/(\\eta k_BT)}-1\\right)",
             "diagramFlow": [
               "Carrier diffusion and recombination",
               "Fixed ion charge near interface",
               "Depletion field",
               "Drift balances diffusion at equilibrium"
-            ]
+            ],
+            "simulation": "bias",
+            "image": "assets/pn-junction.svg",
+            "imageAlt": "P-N junction depletion region"
           },
           {
             "title": "Semiconductor and optoelectronic devices",
             "summary": "A diode exploits junction asymmetry; a transistor controls current with another electrical signal.",
             "summaryHi": "Diode one-direction current behavior, transistor control/amplification. LED electrical to light, photodiode light to signal, solar cell light to usable power.",
-            "english": "A diode exploits junction asymmetry; a transistor controls current with another electrical signal. An LED converts carrier recombination into light; a photodiode converts absorbed photons into carrier pairs; a solar cell separates photocarriers with a built-in field. Direct-gap materials favor efficient radiative recombination.",
-            "hinglish": "Diode one-direction current behavior, transistor control/amplification. LED electrical to light, photodiode light to signal, solar cell light to usable power. Har device mein carrier generation ya recombination ka role hai.",
+            "english": "A diode exploits junction asymmetry; a transistor controls current with another electrical signal. An LED converts carrier recombination into light; a photodiode converts absorbed photons into carrier pairs; a solar cell separates photocarriers with a built-in field. Direct-gap materials favor efficient radiative recombination.\n\nLED converts electrical energy to light through radiative recombination. Photodiode converts incident photons into a signal; solar cell converts light into electrical power. BJT and MOSFET enable amplification and switching. For an LED, λ(nm)≈1240/Eg(eV) as an approximate band-gap relation.",
+            "hinglish": "Diode one-direction current behavior, transistor control/amplification. LED electrical to light, photodiode light to signal, solar cell light to usable power. Har device mein carrier generation ya recombination ka role hai.\n\nLED electrical energy ko light mein convert karta hai. Photodiode light detect karta hai; solar cell light se electrical power generate karta hai. BJT aur MOSFET switching/amplification mein useful. LED ke liye λ(nm)≈1240/Eg(eV).",
             "examples": [
               {
                 "question": "Why is a direct-gap semiconductor often preferred for an LED?",
                 "solution": "Electron-hole recombination can emit a photon without requiring a large momentum change via a phonon.",
                 "solutionHi": "Direct gap mein momentum match easier, light emission efficient.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "LED with Eg=2 eV: estimate wavelength.",
+                "solution": "λ≈1240/2=620 nm (orange-red region).",
+                "solutionHi": "1240 ko 2 se divide karo: 620 nm.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ]
           }
@@ -990,14 +1077,16 @@ window.SAMX_CONTENT = [
                 "solutionHi": "Stimulated emission, same optical mode mein additional photon.",
                 "source": "Original exam-style practice — not a verified PYQ"
               }
-            ]
+            ],
+            "image": "assets/laser-levels.svg",
+            "imageAlt": "Energy levels and emission"
           },
           {
             "title": "Einstein coefficients",
             "summary": "For two levels, upward absorption rate is N₁B₁₂u, stimulated downward rate N₂B₂₁u and spontaneous downward rate N₂A₂₁.",
             "summaryHi": "A spontaneous transition ka rate coefficient; B coefficients radiation-driven absorption/emission ke liye. Population aur energy density multiply karne se transition rate.",
-            "english": "For two levels, upward absorption rate is N₁B₁₂u, stimulated downward rate N₂B₂₁u and spontaneous downward rate N₂A₂₁. Here u is spectral energy density per frequency.\n\nThermal equilibrium and Planck distribution yield g₁B₁₂=g₂B₂₁ and A₂₁/B₂₁=8πhν³/c³. Degeneracies g count states at each level.",
-            "hinglish": "A spontaneous transition ka rate coefficient; B coefficients radiation-driven absorption/emission ke liye. Population aur energy density multiply karne se transition rate. Equal degeneracy par B coefficients equal.",
+            "english": "For two levels, upward absorption rate is N₁B₁₂u, stimulated downward rate N₂B₂₁u and spontaneous downward rate N₂A₂₁. Here u is spectral energy density per frequency.\n\nThermal equilibrium and Planck distribution yield g₁B₁₂=g₂B₂₁ and A₂₁/B₂₁=8πhν³/c³. Degeneracies g count states at each level.\n\nAt equilibrium N₁B₁₂uν=N₂A₂₁+N₂B₂₁uν. Rearrange uν=A₂₁/[(N₁/N₂)B₁₂−B₂₁]. Using Boltzmann ratio N₁/N₂=(g₁/g₂)e^(hν/kBT), compare with Planck’s law uν=(8πhν³/c³)/(e^(hν/kBT)−1). Matching coefficients gives g₁B₁₂=g₂B₂₁ and A₂₁/B₂₁=8πhν³/c³. For equal degeneracies B₁₂=B₂₁.",
+            "hinglish": "A spontaneous transition ka rate coefficient; B coefficients radiation-driven absorption/emission ke liye. Population aur energy density multiply karne se transition rate. Equal degeneracy par B coefficients equal.\n\nEquilibrium par absorption rate = spontaneous + stimulated rate. N₁B₁₂uν=N₂A₂₁+N₂B₂₁uν. uν isolate karo. N₁/N₂=(g₁/g₂)e^(hν/kBT) Boltzmann se substitute karo. Planck distribution ke denominator aur numerator compare karne se g₁B₁₂=g₂B₂₁ aur A₂₁/B₂₁=8πhν³/c³. Equal degeneracy par B₁₂=B₂₁.",
             "examples": [
               {
                 "question": "If u doubles at fixed N₂, what happens to stimulated emission rate?",
@@ -1006,14 +1095,14 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "\\frac{A_{21}}{B_{21}}=\\frac{8\\pi h\\nu^3}{c^3}"
+            "formula": "g_1B_{12}=g_2B_{21},\\qquad\\frac{A_{21}}{B_{21}}=\\frac{8\\pi h\\nu^3}{c^3}"
           },
           {
             "title": "Population inversion",
             "summary": "Population inversion means the upper laser level has greater population per degeneracy than the lower one, N₂/g₂>N₁/g₁.",
             "summaryHi": "Normally lower level mein zyada atoms. Laser gain ke liye upper level relative population zyada chahiye.",
-            "english": "Population inversion means the upper laser level has greater population per degeneracy than the lower one, N₂/g₂>N₁/g₁. Thermal equilibrium cannot normally produce inversion for positive temperature. Pumping and suitable level lifetimes allow inversion; threshold also requires gain exceeding cavity losses.",
-            "hinglish": "Normally lower level mein zyada atoms. Laser gain ke liye upper level relative population zyada chahiye. Pump energy deti hai; metastable state population accumulate karne mein help karti hai.",
+            "english": "Population inversion means the upper laser level has greater population per degeneracy than the lower one, N₂/g₂>N₁/g₁. Thermal equilibrium cannot normally produce inversion for positive temperature. Pumping and suitable level lifetimes allow inversion; threshold also requires gain exceeding cavity losses.\n\nPopulation inversion is N₂/g₂ > N₁/g₁. A metastable state has relatively long lifetime. Three-level systems lase to ground state; four-level systems have a lower laser level above ground, often enabling inversion more readily.",
+            "hinglish": "Normally lower level mein zyada atoms. Laser gain ke liye upper level relative population zyada chahiye. Pump energy deti hai; metastable state population accumulate karne mein help karti hai.\n\nPopulation inversion ka general condition N₂/g₂ > N₁/g₁ hai. Metastable excited state comparatively long-lived hoti hai. Three-level laser ka lower laser level ground state hai; four-level mein ground se upar, isliye inversion generally easier.",
             "examples": [
               {
                 "question": "Why is a long-lived upper laser state useful?",
@@ -1129,8 +1218,8 @@ window.SAMX_CONTENT = [
             "title": "Resistors, inductors and capacitors",
             "summary": "A resistor dissipates power i²R.",
             "summaryHi": "R energy heat mein lose karta hai; L magnetic field mein store; C electric field mein. L current change oppose, C voltage change oppose.",
-            "english": "A resistor dissipates power i²R. An ideal inductor stores magnetic energy Li²/2 and v=L di/dt; its current cannot jump under finite voltage.\n\nA capacitor stores electric energy Cv²/2 and i=C dv/dt; its voltage cannot jump under finite current. At steady DC an ideal inductor is a short and ideal capacitor an open.",
-            "hinglish": "R energy heat mein lose karta hai; L magnetic field mein store; C electric field mein. L current change oppose, C voltage change oppose. Steady DC aur transient ko mix mat karo.",
+            "english": "A resistor dissipates power i²R. An ideal inductor stores magnetic energy Li²/2 and v=L di/dt; its current cannot jump under finite voltage.\n\nA capacitor stores electric energy Cv²/2 and i=C dv/dt; its voltage cannot jump under finite current. At steady DC an ideal inductor is a short and ideal capacitor an open.\n\nResistor dissipates energy, inductor stores magnetic energy W=LI²/2, capacitor stores electric energy W=CV²/2. L is henry, C farad. In steady ideal DC an inductor is a short and a capacitor an open circuit.",
+            "hinglish": "R energy heat mein lose karta hai; L magnetic field mein store; C electric field mein. L current change oppose, C voltage change oppose. Steady DC aur transient ko mix mat karo.\n\nResistor energy dissipate karta hai. Inductor magnetic field mein LI²/2 aur capacitor electric field mein CV²/2 store karta hai. L henry, C farad. Ideal steady DC mein inductor short aur capacitor open jaisa.",
             "examples": [
               {
                 "question": "What are ideal L and C impedances at angular frequency ω?",
@@ -1139,7 +1228,7 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "v_L=L\\frac{di}{dt},\\quad i_C=C\\frac{dv}{dt}",
+            "formula": "v_R=iR,\\quad v_L=L\\frac{di}{dt},\\quad i_C=C\\frac{dv}{dt}",
             "mnemonic": "L resists changes in current; C resists changes in voltage."
           },
           {
@@ -1161,14 +1250,20 @@ window.SAMX_CONTENT = [
             "title": "Ohm's law, KCL and KVL",
             "summary": "Ohm's law V=IR holds for linear resistance under fixed conditions.",
             "summaryHi": "Node par jitna current enter utna exit; loop par voltage rises aur drops balance. Direction assume kar sakte ho, negative answer means actual opposite.",
-            "english": "Ohm's law V=IR holds for linear resistance under fixed conditions. KCL states algebraic current sum at a node is zero (charge conservation).\n\nKVL states algebraic voltage sum around a lumped circuit loop is zero (energy balance, with induced EMF represented properly). Choose consistent polarities; a negative result reverses the assumed direction.",
-            "hinglish": "Node par jitna current enter utna exit; loop par voltage rises aur drops balance. Direction assume kar sakte ho, negative answer means actual opposite. Ohm law individual resistor ke liye use karo.",
+            "english": "Ohm's law V=IR holds for linear resistance under fixed conditions. KCL states algebraic current sum at a node is zero (charge conservation).\n\nKVL states algebraic voltage sum around a lumped circuit loop is zero (energy balance, with induced EMF represented properly). Choose consistent polarities; a negative result reverses the assumed direction.\n\nKCL follows charge conservation; KVL is the loop-voltage balance in a lumped circuit. For a junction with 5 A and 3 A entering, 6 A and I leaving, I=2 A.",
+            "hinglish": "Node par jitna current enter utna exit; loop par voltage rises aur drops balance. Direction assume kar sakte ho, negative answer means actual opposite. Ohm law individual resistor ke liye use karo.\n\nKCL charge conservation se aata hai; KVL closed loop voltage balance hai. 5 A aur 3 A enter, 6 A aur I leave toh I=5+3−6=2 A.",
             "examples": [
               {
                 "question": "At a node 3 A enters, 1 A leaves. Unknown outgoing current?",
                 "solution": "KCL: 3−1−I=0, I=2 A.",
                 "solutionHi": "Incoming 3, outgoing 1+I, I=2.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "12 V source with 2 Ω and 4 Ω in series: current?",
+                "solution": "KVL: 12−2I−4I=0. Hence I=2 A.",
+                "solutionHi": "12=6I, toh I=2 A.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
             "formula": "\\sum I=0,\\quad\\sum V=0"
@@ -1198,8 +1293,8 @@ window.SAMX_CONTENT = [
             "title": "Series and parallel circuits",
             "summary": "Series elements share current and their resistances add.",
             "summaryHi": "Series ek path, same current; parallel same two nodes, same voltage. Series equivalent bada, parallel equivalent smallest branch se bhi kam.",
-            "english": "Series elements share current and their resistances add. Parallel elements share voltage and reciprocals of resistances add.\n\nFor two parallel resistors R_eq=R₁R₂/(R₁+R₂). Voltage divides in series proportional to R; current divides in parallel inversely to R.",
-            "hinglish": "Series ek path, same current; parallel same two nodes, same voltage. Series equivalent bada, parallel equivalent smallest branch se bhi kam. Diagram ke nodes check karo.",
+            "english": "Series elements share current and their resistances add. Parallel elements share voltage and reciprocals of resistances add.\n\nFor two parallel resistors R_eq=R₁R₂/(R₁+R₂). Voltage divides in series proportional to R; current divides in parallel inversely to R.\n\nSeries: same current; voltage division V₁=VR₁/(R₁+R₂). Parallel: same voltage; current division I₁=IR₂/(R₁+R₂). Parallel equivalent is smaller than either positive resistance.",
+            "hinglish": "Series ek path, same current; parallel same two nodes, same voltage. Series equivalent bada, parallel equivalent smallest branch se bhi kam. Diagram ke nodes check karo.\n\nSeries mein same current, voltage divide. Parallel mein same voltage, current divide. Current divider mein opposite resistor numerator mein aata hai. Parallel equivalent smallest resistance se bhi kam hota hai.",
             "examples": [
               {
                 "question": "6 Ω and 3 Ω in parallel: equivalent?",
@@ -1208,14 +1303,15 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "R_s=\\sum R_i,\\quad R_p^{-1}=\\sum R_i^{-1}"
+            "formula": "R_s=\\sum R_i,\\quad R_p^{-1}=\\sum R_i^{-1}",
+            "simulation": "resistors"
           },
           {
             "title": "Superposition, Thevenin's and Norton's theorems",
             "summary": "In a linear network, superposition sums individual voltage or current responses; deactivate other independent voltage sources by short and current sources by open in the mathematical model, keeping dependent sources active.",
             "summaryHi": "Complex linear network ko simple equivalent source bana do. Thevenin voltage-series resistance, Norton current-parallel resistance.",
-            "english": "In a linear network, superposition sums individual voltage or current responses; deactivate other independent voltage sources by short and current sources by open in the mathematical model, keeping dependent sources active. Thevenin replaces a linear two-terminal network with V_oc in series with R_th.\n\nNorton uses I_sc in parallel with R_th, with V_th=I_N R_th. Determine resistance using a test source if dependent sources remain; power itself does not superpose.",
-            "hinglish": "Complex linear network ko simple equivalent source bana do. Thevenin voltage-series resistance, Norton current-parallel resistance.\n\nSuperposition mein individual responses add hote hain, powers nahi. Ye circuit-model calculations hain.",
+            "english": "In a linear network, superposition sums individual voltage or current responses; deactivate other independent voltage sources by short and current sources by open in the mathematical model, keeping dependent sources active. Thevenin replaces a linear two-terminal network with V_oc in series with R_th.\n\nNorton uses I_sc in parallel with R_th, with V_th=I_N R_th. Determine resistance using a test source if dependent sources remain; power itself does not superpose.\n\nSuperposition is for linear voltage/current responses, not power directly. Deactivate independent ideal voltage sources by replacing with shorts and current sources with opens in the mathematical model; retain dependent sources. Thevenin open-circuit voltage and equivalent resistance describe a two-terminal network; Norton current is Vth/Rth.",
+            "hinglish": "Complex linear network ko simple equivalent source bana do. Thevenin voltage-series resistance, Norton current-parallel resistance.\n\nSuperposition mein individual responses add hote hain, powers nahi. Ye circuit-model calculations hain.\n\nSuperposition voltage/current par valid, power par directly nahi. Mathematical circuit model mein independent ideal V source short, I source open; dependent source active. Thevenin voltage open circuit value; Norton current Vth/Rth.",
             "examples": [
               {
                 "question": "A 12 V Thevenin equivalent has 3 Ω series resistance and 3 Ω load. Find load current and Norton current.",
@@ -1228,6 +1324,12 @@ window.SAMX_CONTENT = [
                 "solution": "R_th=8/2=4 Ω. Thevenin: 8 V in series with 4 Ω; Norton: 2 A in parallel with 4 Ω.",
                 "solutionHi": "Open voltage / short current =4 Ω. Thevenin voltage model, Norton current model.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "Vth=12 V, Rth=3 Ω, RL=6 Ω. Find load current and IN.",
+                "solution": "IL=12/(3+6)=1.33 A. IN=12/3=4 A.",
+                "solutionHi": "Load ke saath series total 9 Ω; IL=1.33 A, IN=4 A.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
             "formula": "V_{th}=V_{oc},\\quad I_N=I_{sc},\\quad V_{th}=I_NR_{th}"
@@ -1246,7 +1348,9 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "v(t)=V_m\\sin(\\omega t+\\phi)"
+            "formula": "v(t)=V_m\\sin(\\omega t+\\phi)",
+            "image": "assets/sine-wave.svg",
+            "imageAlt": "AC sinusoidal waveform"
           },
           {
             "title": "Frequency and time period",
@@ -1268,8 +1372,8 @@ window.SAMX_CONTENT = [
             "title": "Peak, average and RMS values",
             "summary": "RMS is √[(1/T)∫₀ᵀv²dt], the DC-equivalent heating value for a resistor.",
             "summaryHi": "Peak highest value. Average sine full cycle zero because positive-negative cancel.",
-            "english": "RMS is √[(1/T)∫₀ᵀv²dt], the DC-equivalent heating value for a resistor. For sine, sin² averages 1/2, giving V_m/√2.\n\nFull-cycle average of sine is zero; half-cycle average is 2V_m/π. Rectified and unrectified waveforms have different averages.",
-            "hinglish": "Peak highest value. Average sine full cycle zero because positive-negative cancel.\n\nRMS square, mean, root: heating equivalent. Half-cycle mean 0.637 peak; RMS 0.707 peak for sine.",
+            "english": "RMS is √[(1/T)∫₀ᵀv²dt], the DC-equivalent heating value for a resistor. For sine, sin² averages 1/2, giving V_m/√2.\n\nFull-cycle average of sine is zero; half-cycle average is 2V_m/π. Rectified and unrectified waveforms have different averages.\n\nFor a sine, full-cycle average is zero and positive half-cycle average is 2Vm/π. RMS = √[(1/T)∫v²dt]. Substitute v=Vm sinωt; mean sin² over one cycle is 1/2. Therefore Vrms=Vm/√2. RMS represents equivalent resistive heating.",
+            "hinglish": "Peak highest value. Average sine full cycle zero because positive-negative cancel.\n\nRMS square, mean, root: heating equivalent. Half-cycle mean 0.637 peak; RMS 0.707 peak for sine.\n\nSine ka complete cycle average zero, positive half average 2Vm/π. RMS mein square → average → root. sin² ka full cycle average 1/2, isliye Vrms=Vm/√2. Same resistive heating ke equivalent value hai.",
             "examples": [
               {
                 "question": "A sinusoid has peak 100 V. Find RMS and positive half-cycle average.",
@@ -1278,7 +1382,7 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "V_{rms}=\\sqrt{\\frac1T\\int_0^Tv^2dt}=\\frac{V_m}{\\sqrt2}"
+            "formula": "V_{\\rm rms}=\\sqrt{\\frac1T\\int_0^T v^2(t)dt}=\\frac{V_m}{\\sqrt2}"
           },
           {
             "title": "Phasor representation",
@@ -1300,8 +1404,8 @@ window.SAMX_CONTENT = [
             "title": "Single-phase AC circuits",
             "summary": "For series RLC at fixed frequency, Z=R+j(ωL−1/ωC); RMS current phasor I=V/Z.",
             "summaryHi": "AC mein R resist, L current lag, C lead. Reactance sign se phase decide.",
-            "english": "For series RLC at fixed frequency, Z=R+j(ωL−1/ωC); RMS current phasor I=V/Z. Inductive net reactance makes current lag; capacitive makes current lead.\n\nSeries resonance occurs at ω₀=1/√LC, where reactances cancel and ideal series impedance is R. Real circuits have losses and limits.",
-            "hinglish": "AC mein R resist, L current lag, C lead. Reactance sign se phase decide.\n\nResonance par XL=XC, net imaginary part zero. Phasor division se current nikaalo.",
+            "english": "For series RLC at fixed frequency, Z=R+j(ωL−1/ωC); RMS current phasor I=V/Z. Inductive net reactance makes current lag; capacitive makes current lead.\n\nSeries resonance occurs at ω₀=1/√LC, where reactances cancel and ideal series impedance is R. Real circuits have losses and limits.\n\nFor series RLC, XL=2πfL and XC=1/(2πfC); Z=R+j(XL−XC), magnitude √[R²+(XL−XC)²]. Phase tanφ=(XL−XC)/R. At resonance XL=XC, fr=1/(2π√LC). ELI/ICE mnemonic: voltage leads inductive current; capacitive current leads voltage.",
+            "hinglish": "AC mein R resist, L current lag, C lead. Reactance sign se phase decide.\n\nResonance par XL=XC, net imaginary part zero. Phasor division se current nikaalo.\n\nSeries RLC mein XL=2πfL, XC=1/(2πfC). Z=R+j(XL−XC); magnitude Pythagoras se. Resonance par XL=XC, fr=1/(2π√LC). ELI = E leads I in L, ICE = I leads E in C.",
             "examples": [
               {
                 "question": "R=3 Ω, net reactance +4 Ω, V=10 V RMS. Current magnitude?",
@@ -1310,23 +1414,32 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "Z=R+j\\left(\\omega L-\\frac1{\\omega C}\\right)"
+            "formula": "|Z|=\\sqrt{R^2+(X_L-X_C)^2},\\quad f_r=\\frac1{2\\pi\\sqrt{LC}}",
+            "simulation": "ac"
           },
           {
             "title": "Active, reactive and apparent power",
             "summary": "For sinusoidal steady state, complex power S=VI* =P+jQ using RMS phasors.",
             "summaryHi": "Active useful average work; reactive energy aage-peeche; apparent total VA requirement. RMS voltage-current multiply karo, phase angle se P aur Q split.",
-            "english": "For sinusoidal steady state, complex power S=VI* =P+jQ using RMS phasors. Active P=VI cosφ watts does net work; reactive Q=VI sinφ var represents reversible energy exchange; apparent |S|=VI VA.\n\nPower triangle satisfies |S|²=P²+Q². Inductive Q positive under passive convention.",
-            "hinglish": "Active useful average work; reactive energy aage-peeche; apparent total VA requirement. RMS voltage-current multiply karo, phase angle se P aur Q split.",
+            "english": "For sinusoidal steady state, complex power S=VI* =P+jQ using RMS phasors. Active P=VI cosφ watts does net work; reactive Q=VI sinφ var represents reversible energy exchange; apparent |S|=VI VA.\n\nPower triangle satisfies |S|²=P²+Q². Inductive Q positive under passive convention.\n\nWith RMS V,I and phase difference φ, active P=VIcosφ (W), reactive Q=VIsinφ (var), apparent S=VI (VA), S²=P²+Q². Inductive Q is positive by usual load convention; capacitive Q is negative.",
+            "hinglish": "Active useful average work; reactive energy aage-peeche; apparent total VA requirement. RMS voltage-current multiply karo, phase angle se P aur Q split.\n\nV aur I RMS hone chahiye. P useful average power W mein, Q reactive var mein, S apparent VA mein. Pythagoras S²=P²+Q². Lagging inductive Q positive, leading capacitive Q negative.",
             "examples": [
               {
                 "question": "V=100 V, I=2 A, cosφ=0.8 lagging. Find P,Q,S.",
                 "solution": "S=200 VA, P=160 W, sinφ=0.6, Q=120 var.",
                 "solutionHi": "200 VA; active 160 W; reactive 120 var.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "100 V, 5 A, 0.8 lagging power factor. Find P,Q,S.",
+                "solution": "S=500 VA, P=400 W, sinφ=0.6, Q=300 var.",
+                "solutionHi": "S=100×5=500, P=500×0.8=400, Q=500×0.6=300.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
-            "formula": "P=VI\\cos\\phi,\\quad Q=VI\\sin\\phi"
+            "formula": "P=VI\\cos\\phi,\\quad Q=VI\\sin\\phi",
+            "image": "assets/power-triangle.svg",
+            "imageAlt": "AC power triangle"
           },
           {
             "title": "Power factor",
@@ -1420,7 +1533,9 @@ window.SAMX_CONTENT = [
               "Changing shared magnetic flux",
               "Induced secondary EMF",
               "Energy transfer to secondary load"
-            ]
+            ],
+            "image": "assets/transformer.svg",
+            "imageAlt": "Transformer principle"
           },
           {
             "title": "Ideal and practical transformers",
@@ -1442,17 +1557,23 @@ window.SAMX_CONTENT = [
             "title": "EMF equation and transformation ratio",
             "summary": "For sinusoidal flux Φ=Φ_m sinωt, induced EMF e=−N dΦ/dt has peak NωΦ_m.",
             "summaryHi": "Faraday law se flux differentiate karo: peak N×omega×Phi. RMS mein √2 se divide, 2π/√2=4.44.",
-            "english": "For sinusoidal flux Φ=Φ_m sinωt, induced EMF e=−N dΦ/dt has peak NωΦ_m. RMS divides by √2, yielding E=4.44 f N Φ_m.\n\nSame core flux gives E₂/E₁=N₂/N₁. This equation assumes sinusoidal core flux and RMS EMF.",
-            "hinglish": "Faraday law se flux differentiate karo: peak N×omega×Phi. RMS mein √2 se divide, 2π/√2=4.44. Turns zyada to EMF zyada, frequency same.",
+            "english": "For sinusoidal flux Φ=Φ_m sinωt, induced EMF e=−N dΦ/dt has peak NωΦ_m. RMS divides by √2, yielding E=4.44 f N Φ_m.\n\nSame core flux gives E₂/E₁=N₂/N₁. This equation assumes sinusoidal core flux and RMS EMF.\n\nFor sinusoidal flux Φ=Φm sinωt, Faraday gives e=−NωΦm cosωt. Peak Em=NωΦm; RMS E=2πfNΦm/√2=4.44fNΦm. Ideal transformer V₂/V₁=N₂/N₁=I₁/I₂.",
+            "hinglish": "Faraday law se flux differentiate karo: peak N×omega×Phi. RMS mein √2 se divide, 2π/√2=4.44. Turns zyada to EMF zyada, frequency same.\n\nFlux sinusoidal assume karo. e=−N dΦ/dt, differentiation se e=−NωΦm cosωt. Peak NωΦm ko √2 se divide karo. E=4.44fNΦm. Ideal turns ratio voltage ratio ke equal aur current ratio inverse.",
             "examples": [
               {
                 "question": "Find induced RMS EMF for N=100, f=50 Hz, Φ_m=0.001 Wb.",
                 "solution": "4.44×50×100×0.001=22.2 V.",
                 "solutionHi": "Direct substitution se 22.2 V.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "Ideal ratio N₂/N₁=0.5, V₁=12 V, I₂=2 A.",
+                "solution": "V₂=6 V; I₁=V₂I₂/V₁=1 A.",
+                "solutionHi": "Voltage half 6 V; ideal power equal, I₁=1 A.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
-            "formula": "E=4.44 f N\\Phi_m"
+            "formula": "E=4.44fN\\Phi_m,\\quad\\frac{V_2}{V_1}=\\frac{N_2}{N_1}=\\frac{I_1}{I_2}"
           },
           {
             "title": "Transformer losses",
@@ -1520,8 +1641,8 @@ window.SAMX_CONTENT = [
             "title": "Transformer efficiency",
             "summary": "Efficiency η=P_out/(P_out+P_loss).",
             "summaryHi": "Useful output divided by total input. Load half ho to copper loss quarter.",
-            "english": "Efficiency η=P_out/(P_out+P_loss). At load fraction x and PF cosφ, P_out=xS_rated cosφ and copper loss x²P_cu,FL. With fixed core loss, maximum efficiency at fixed PF occurs when variable copper loss equals core loss; differentiation of loss/output gives x=√(P_core/P_cu,FL).",
-            "hinglish": "Useful output divided by total input. Load half ho to copper loss quarter. Max efficiency condition core loss=copper loss, not necessarily full load.",
+            "english": "Efficiency η=P_out/(P_out+P_loss). At load fraction x and PF cosφ, P_out=xS_rated cosφ and copper loss x²P_cu,FL. With fixed core loss, maximum efficiency at fixed PF occurs when variable copper loss equals core loss; differentiation of loss/output gives x=√(P_core/P_cu,FL).\n\nEfficiency η=Pout/(Pout+losses)×100%. At fraction x of rated load, copper loss x²Pcu,FL and approximately constant iron loss Pi. Maximum efficiency occurs when copper loss equals iron loss under these assumptions.",
+            "hinglish": "Useful output divided by total input. Load half ho to copper loss quarter. Max efficiency condition core loss=copper loss, not necessarily full load.\n\nEfficiency = output/(output+losses)×100. Fraction x par copper loss x²Pcu,FL; iron loss approximately constant. Maximum efficiency condition copper loss = iron loss.",
             "examples": [
               {
                 "question": "20 kVA, PF 0.9, core 240 W, full-load copper 375 W. Full-load η?",
@@ -1534,6 +1655,12 @@ window.SAMX_CONTENT = [
                 "solution": "At x=0.5, output=0.5×10000×0.8=4000 W, copper=0.25×400=100 W. Input=4200 W; η≈95.24%.",
                 "solutionHi": "Half load copper quarter=100 W; core 100 W; output 4000 W; 4000/4200=95.24%.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "Output 900 W, total loss 100 W.",
+                "solution": "η=900/(900+100)×100=90%.",
+                "solutionHi": "Total input 1000 W, efficiency 90%.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
             "formula": "\\eta=\\frac{xS\\cos\\phi}{xS\\cos\\phi+P_c+x^2P_{cu}}",
@@ -1616,8 +1743,8 @@ window.SAMX_CONTENT = [
             "title": "Rectification",
             "summary": "Rectifiers convert alternating input into unidirectional pulsating output.",
             "summaryHi": "AC ki negative half ko block ya flip karke pulsating DC milta hai. Half-wave sirf ek half, full-wave dono.",
-            "english": "Rectifiers convert alternating input into unidirectional pulsating output. Half-wave uses one half-cycle; full-wave uses both, with a bridge conceptually redirecting the negative half-cycle.\n\nIdeal sine average outputs V_m/π and 2V_m/π respectively; ripple frequency is f and 2f. Filtering reduces ripple; analyze abstract low-voltage models, not mains construction.",
-            "hinglish": "AC ki negative half ko block ya flip karke pulsating DC milta hai. Half-wave sirf ek half, full-wave dono. Full-wave ripple twice frequency, filtering smoother output de sakti hai.",
+            "english": "Rectifiers convert alternating input into unidirectional pulsating output. Half-wave uses one half-cycle; full-wave uses both, with a bridge conceptually redirecting the negative half-cycle.\n\nIdeal sine average outputs V_m/π and 2V_m/π respectively; ripple frequency is f and 2f. Filtering reduces ripple; analyze abstract low-voltage models, not mains construction.\n\nHalf-wave rectification uses one half-cycle, full-wave uses both. For ideal sinusoidal rectification, Vavg=Vm/π and 2Vm/π respectively. Ripple frequency is f versus 2f. Filtering reduces ripple; rectification alone does not make perfectly constant DC.",
+            "hinglish": "AC ki negative half ko block ya flip karke pulsating DC milta hai. Half-wave sirf ek half, full-wave dono. Full-wave ripple twice frequency, filtering smoother output de sakti hai.\n\nHalf-wave ek half cycle, full-wave dono half cycles use karta hai. Ideal average Vm/π vs 2Vm/π. Ripple frequency f vs 2f. Filter ripple kam karta hai; output perfectly constant DC automatically nahi.",
             "examples": [
               {
                 "question": "Ideal full-wave rectified 10 V peak sine: average output?",
@@ -1632,7 +1759,32 @@ window.SAMX_CONTENT = [
               "Rectification stage",
               "Unidirectional pulsating waveform",
               "Filtering (conceptual)"
-            ]
+            ],
+            "table": [
+              [
+                "Property",
+                "Half-wave",
+                "Full-wave"
+              ],
+              [
+                "Average",
+                "Vm/π",
+                "2Vm/π"
+              ],
+              [
+                "Ripple frequency",
+                "f",
+                "2f"
+              ],
+              [
+                "Ideal maximum efficiency",
+                "40.6%",
+                "81.2%"
+              ]
+            ],
+            "simulation": "rectifier",
+            "image": "assets/rectifier-waveforms.svg",
+            "imageAlt": "Ideal AC, half-wave and full-wave waveforms"
           },
           {
             "title": "LED",
@@ -1653,14 +1805,20 @@ window.SAMX_CONTENT = [
             "title": "BJT, NPN and PNP transistors",
             "summary": "A BJT has emitter, base and collector with two junctions.",
             "summaryHi": "Emitter carriers inject, base control, collector collect. NPN electrons, PNP holes mainly.",
-            "english": "A BJT has emitter, base and collector with two junctions. In forward-active operation emitter injects carriers, thin base allows most to reach collector; collector current is approximately βI_B.\n\nNPN uses electrons primarily, PNP holes. I_E=I_C+I_B in magnitude, and β varies with conditions.",
-            "hinglish": "Emitter carriers inject, base control, collector collect. NPN electrons, PNP holes mainly.\n\nBase current small ho sakta hai but collector current controlled large. Beta fixed universal value nahi.",
+            "english": "A BJT has emitter, base and collector with two junctions. In forward-active operation emitter injects carriers, thin base allows most to reach collector; collector current is approximately βI_B.\n\nNPN uses electrons primarily, PNP holes. I_E=I_C+I_B in magnitude, and β varies with conditions.\n\nBJT emitter, base and collector currents satisfy IE=IB+IC (magnitudes). α=IC/IE, β=IC/IB and β=α/(1−α). NPN emitter arrow points out, PNP points in.",
+            "hinglish": "Emitter carriers inject, base control, collector collect. NPN electrons, PNP holes mainly.\n\nBase current small ho sakta hai but collector current controlled large. Beta fixed universal value nahi.\n\nEmitter, base, collector currents: IE=IB+IC. α=IC/IE, β=IC/IB. α se β=α/(1−α). NPN arrow Not Pointing iN (out), PNP points in.",
             "examples": [
               {
                 "question": "For β=100 and I_B=20 µA in active model, I_C?",
                 "solution": "2 mA.",
                 "solutionHi": "100×20 µA=2000 µA=2 mA.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "β=100 and IB=20 μA. Find IC in active model.",
+                "solution": "IC=βIB=2000 μA=2 mA.",
+                "solutionHi": "100×20 μA = 2 mA.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ],
             "formula": "I_E=I_C+I_B,\\quad I_C\\approx\\beta I_B"
@@ -1754,8 +1912,8 @@ window.SAMX_CONTENT = [
             "title": "Number system conversions",
             "summary": "Decimal integers convert to base b by repeated division and reading remainders in reverse.",
             "summaryHi": "Decimal integer ko base se repeatedly divide karo; remainders bottom to top. Fraction mein multiply, top to bottom.",
-            "english": "Decimal integers convert to base b by repeated division and reading remainders in reverse. Fractions use repeated multiplication and read integer parts in order, potentially repeating. Binary to octal or hex groups bits from radix point in threes or fours, padding zeros as needed.",
-            "hinglish": "Decimal integer ko base se repeatedly divide karo; remainders bottom to top. Fraction mein multiply, top to bottom. Binary-to-hex 4 bits groups.",
+            "english": "Decimal integers convert to base b by repeated division and reading remainders in reverse. Fractions use repeated multiplication and read integer parts in order, potentially repeating. Binary to octal or hex groups bits from radix point in threes or fours, padding zeros as needed.\n\nFor decimal integer conversion divide repeatedly by target base and read remainders in reverse. For binary→octal group in threes; binary→hex group in fours. Example 110101₂=65₈=35₁₆=53₁₀.",
+            "hinglish": "Decimal integer ko base se repeatedly divide karo; remainders bottom to top. Fraction mein multiply, top to bottom. Binary-to-hex 4 bits groups.\n\nRepeated division karo, remainders bottom se top. Binary to octal 3-bit grouping; hex 4-bit grouping. Example 110101₂ =65₈=35₁₆=53₁₀.",
             "examples": [
               {
                 "question": "Convert 45 decimal to binary and hex.",
@@ -1763,7 +1921,8 @@ window.SAMX_CONTENT = [
                 "solutionHi": "32+8+4+1; binary 101101, groups 0010 1101 =2D.",
                 "source": "Original exam-style practice — not a verified PYQ"
               }
-            ]
+            ],
+            "simulation": "bases"
           },
           {
             "title": "Binary addition and subtraction",
@@ -1831,8 +1990,8 @@ window.SAMX_CONTENT = [
             "title": "AND, OR, NOT, NAND, NOR, XOR and XNOR gates",
             "summary": "AND outputs 1 when all inputs are 1; OR when any is 1; NOT inverts.",
             "summaryHi": "AND sab true, OR koi bhi true, NOT ulta. NAND/NOR respective reverse.",
-            "english": "AND outputs 1 when all inputs are 1; OR when any is 1; NOT inverts. NAND and NOR are complemented AND and OR.\n\nTwo-input XOR is 1 for different bits, XNOR for equal bits. NAND/NOR are functionally complete; truth tables define behavior independent of implementation.",
-            "hinglish": "AND sab true, OR koi bhi true, NOT ulta. NAND/NOR respective reverse.\n\nXOR different, XNOR same. Digital circuit exam mein truth table compulsory useful hai.",
+            "english": "AND outputs 1 when all inputs are 1; OR when any is 1; NOT inverts. NAND and NOR are complemented AND and OR.\n\nTwo-input XOR is 1 for different bits, XNOR for equal bits. NAND/NOR are functionally complete; truth tables define behavior independent of implementation.\n\nAND is one only if both inputs are one. OR is one if at least one is one. NOT inverts. NAND and NOR invert AND/OR. XOR is one for different inputs; XNOR is one for equal inputs.",
+            "hinglish": "AND sab true, OR koi bhi true, NOT ulta. NAND/NOR respective reverse.\n\nXOR different, XNOR same. Digital circuit exam mein truth table compulsory useful hai.\n\nAND dono 1 par 1. OR at least ek 1 par 1. NOT invert. NAND/NOR output reverse. XOR different inputs par 1; XNOR same inputs par 1.",
             "examples": [
               {
                 "question": "For A=1,B=0, give AND,OR,NAND,NOR,XOR,XNOR.",
@@ -1850,8 +2009,7 @@ window.SAMX_CONTENT = [
                 "NAND",
                 "NOR",
                 "XOR",
-                "XNOR",
-                "NOT A"
+                "XNOR"
               ],
               [
                 "0",
@@ -1861,7 +2019,6 @@ window.SAMX_CONTENT = [
                 "1",
                 "1",
                 "0",
-                "1",
                 "1"
               ],
               [
@@ -1872,32 +2029,30 @@ window.SAMX_CONTENT = [
                 "1",
                 "0",
                 "1",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "1",
+                "1",
+                "0",
+                "1",
+                "0"
+              ],
+              [
+                "1",
+                "1",
+                "1",
+                "1",
+                "0",
+                "0",
                 "0",
                 "1"
-              ],
-              [
-                "1",
-                "0",
-                "0",
-                "1",
-                "1",
-                "0",
-                "1",
-                "0",
-                "0"
-              ],
-              [
-                "1",
-                "1",
-                "1",
-                "1",
-                "0",
-                "0",
-                "0",
-                "1",
-                "0"
               ]
-            ]
+            ],
+            "simulation": "gates"
           },
           {
             "title": "Universal gates",
@@ -1910,6 +2065,2123 @@ window.SAMX_CONTENT = [
                 "question": "Express NOT A and OR using NAND.",
                 "solution": "NOT A=A NAND A; OR=(A NAND A) NAND (B NAND B).",
                 "solutionHi": "Tied inputs NOT; inverted A,B ka NAND OR deta hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chem",
+    "title": "Engineering Chemistry",
+    "code": "25BSC-CH-101H",
+    "semester": 1,
+    "description": "Topic-wise bilingual engineering notes • MDU H-Scheme recovered first-year syllabus. Semester allocation varies by branch.",
+    "units": [
+      {
+        "id": "u1",
+        "title": "Atomic and Molecular Structure",
+        "chapters": [
+          {
+            "title": "Atomic structure and quantum numbers",
+            "summary": "Atoms have a positively charged nucleus and electrons in quantum states.",
+            "summaryHi": "Atom mein nucleus aur electrons; electron ki fixed planetary orbit nahi hoti. n shell, l orbital type s/p/d/f, m_l orientation, m_s spin. Ek orbital mein maximum 2 opposite spins.",
+            "english": "Atoms have a positively charged nucleus and electrons in quantum states. Four quantum numbers describe a one-electron orbital/state: n≥1 (shell), l=0…n−1 (subshell), m_l=−l…l (orientation), m_s=±1/2 (spin). Each orbital admits at most two opposite-spin electrons by Pauli exclusion.\n\nZ counts protons, A counts protons plus neutrons. Orbital capacity is 2(2l+1) electrons per subshell: s=2, p=6, d=10, f=14. Orbitals are quantum states, not circular trajectories.",
+            "hinglish": "Atom mein nucleus aur electrons; electron ki fixed planetary orbit nahi hoti. n shell, l orbital type s/p/d/f, m_l orientation, m_s spin. Ek orbital mein maximum 2 opposite spins.\n\nZ protons, A protons+neutrons. Subshell capacity 2(2l+1): s=2,p=6,d=10,f=14. Orbital electron ka fixed path nahi, probability distribution se related state hai.",
+            "examples": [
+              {
+                "question": "For n=3, what l values and maximum shell electrons?",
+                "solution": "l=0,1,2; capacity 2n²=18.",
+                "solutionHi": "3s,3p,3d; 2×9=18.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "N_{\\mathrm{max}}=2n^2",
+            "table": [
+              [
+                "Number",
+                "Symbol",
+                "Allowed values"
+              ],
+              [
+                "Principal",
+                "n",
+                "1,2,…"
+              ],
+              [
+                "Azimuthal",
+                "l",
+                "0…n−1"
+              ],
+              [
+                "Magnetic",
+                "mₗ",
+                "−l…+l"
+              ],
+              [
+                "Spin",
+                "mₛ",
+                "±1/2"
+              ]
+            ]
+          },
+          {
+            "title": "Electronic configuration",
+            "summary": "Electron configuration distributes electrons among orbitals.",
+            "summaryHi": "Orbitals ko rooms samjho: lower energy pehle, max 2 per room, equal-energy rooms mein pehle single occupants. Cr aur Cu exceptions yaad rakho.",
+            "english": "Electron configuration distributes electrons among orbitals. Aufbau fills lower-energy orbitals first as a useful guide; Pauli forbids identical four quantum numbers, and Hund fills degenerate orbitals singly before pairing.\n\nActual configurations can differ from simple filling order (e.g. Cr, Cu). For transition-metal cations, outer ns electrons are generally removed before (n−1)d.",
+            "hinglish": "Orbitals ko rooms samjho: lower energy pehle, max 2 per room, equal-energy rooms mein pehle single occupants. Cr aur Cu exceptions yaad rakho. Ions banne par 4s usually 3d se pehle remove.",
+            "examples": [
+              {
+                "question": "Write configuration of Na (Z=11).",
+                "solution": "1s²2s²2p⁶3s¹; one valence electron.",
+                "solutionHi": "2+2+6=10, last electron 3s.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Effective nuclear charge",
+            "summary": "Effective nuclear charge Z_eff describes the net attraction an electron experiences after shielding by other electrons.",
+            "summaryHi": "Nucleus ka full positive pull inner electrons shield karte hain. Electron ko felt pull Z_eff.",
+            "english": "Effective nuclear charge Z_eff describes the net attraction an electron experiences after shielding by other electrons. A simple model is Z_eff≈Z−S, where S is shielding.\n\nAcross a period nuclear charge rises while same-shell shielding is incomplete; Z_eff often increases. It depends on orbital penetration and is not simply the formal ionic charge.",
+            "hinglish": "Nucleus ka full positive pull inner electrons shield karte hain. Electron ko felt pull Z_eff. Period mein protons increase, shielding comparatively kam increase, so outer electron stronger attract.",
+            "examples": [
+              {
+                "question": "Why is Na larger than Cl in the same period?",
+                "solution": "Cl has greater effective nuclear attraction on its valence shell, generally contracting the radius.",
+                "solutionHi": "Same shell but Cl mein stronger pull, radius chhota.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "Z_{eff}\\approx Z-S"
+          },
+          {
+            "title": "Atomic and ionic radii",
+            "summary": "Atomic radius is an operational measure, e.g. half internuclear distance in a bond; electron clouds have no sharp edge.",
+            "summaryHi": "Atom ka exact boundary nahi; bond distance se radius estimate karte hain. New shell down group = bigger.",
+            "english": "Atomic radius is an operational measure, e.g. half internuclear distance in a bond; electron clouds have no sharp edge. Generally radius decreases across a period and increases down a group.\n\nCations tend to be smaller than their parent atoms, anions larger. In an isoelectronic series more protons usually yield smaller radius.",
+            "hinglish": "Atom ka exact boundary nahi; bond distance se radius estimate karte hain. New shell down group = bigger.\n\nElectron lose karke cation smaller; gain karke anion larger. Same electron count mein greater nuclear charge means smaller.",
+            "examples": [
+              {
+                "question": "Order Na⁺ and F⁻ by size.",
+                "solution": "Both have 10 electrons; Na⁺ has 11 protons versus 9, so Na⁺ is smaller.",
+                "solutionHi": "Same electrons, Na+ ka pull stronger.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Ionization energy and electron affinity",
+            "summary": "First ionization energy is energy required to remove an electron from isolated gaseous neutral atom.",
+            "summaryHi": "Ionization = electron nikalna, energy deni padti hai. Affinity = electron add karne ka energy change; sign convention check.",
+            "english": "First ionization energy is energy required to remove an electron from isolated gaseous neutral atom. Electron affinity concerns energy change when adding an electron; specify whether using released-energy positive or enthalpy-change negative convention. Ionization generally rises across a period and falls down a group, with subshell/pairing exceptions.",
+            "hinglish": "Ionization = electron nikalna, energy deni padti hai. Affinity = electron add karne ka energy change; sign convention check. Trends shielding, shell size aur orbital stability se explain karo.",
+            "examples": [
+              {
+                "question": "Why is first ionization energy of Mg generally above Na?",
+                "solution": "Greater effective nuclear charge and filled 3s subshell increase binding.",
+                "solutionHi": "Mg ka nuclear pull zyada, filled 3s bhi stable.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Electronegativity and polarizability",
+            "summary": "Electronegativity measures tendency of a bonded atom to attract shared electron density; it is a relative scale, unlike isolated-atom electron affinity.",
+            "summaryHi": "Bond mein shared electrons ko kheenchna electronegativity. Cloud ko distort karna polarizability.",
+            "english": "Electronegativity measures tendency of a bonded atom to attract shared electron density; it is a relative scale, unlike isolated-atom electron affinity. Polarizability is ease of distorting an electron cloud by an electric field; larger diffuse clouds tend to be more polarizable. Both help explain bond polarity and dispersion interactions.",
+            "hinglish": "Bond mein shared electrons ko kheenchna electronegativity. Cloud ko distort karna polarizability. Large diffuse cloud easily distort; electronegativity high hona same thing nahi.",
+            "examples": [
+              {
+                "question": "Which is more polarizable, Ne or Xe?",
+                "solution": "Xe has a larger, more diffuse electron cloud.",
+                "solutionHi": "Xe bada aur diffuse, easier distort.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Oxidation states",
+            "summary": "Oxidation state is a formal electron-accounting number assigning bond electrons to the more electronegative atom.",
+            "summaryHi": "Real partial charge nahi, bookkeeping number hai. Rules lagao aur sum species charge ke equal.",
+            "english": "Oxidation state is a formal electron-accounting number assigning bond electrons to the more electronegative atom. Elemental form is 0, monatomic ion equals charge, sum equals species charge.\n\nOxygen usually −2 and hydrogen usually +1, with exceptions. Oxidation is increase and reduction decrease of oxidation state.\n\nSum of oxidation states equals species charge. Free element 0, monatomic ion its charge, O usually −2, H usually +1 with nonmetals. Exceptions include peroxides and metal hydrides.",
+            "hinglish": "Real partial charge nahi, bookkeeping number hai. Rules lagao aur sum species charge ke equal. Oxidation number increase = oxidation; decrease = reduction.\n\nTotal oxidation state species charge ke equal. Free element 0, oxygen usually −2, hydrogen usually +1. Peroxide/metal hydride exceptions yaad rakho.",
+            "examples": [
+              {
+                "question": "Find S oxidation state in SO₄²⁻.",
+                "solution": "x+4(−2)=−2, x=+6.",
+                "solutionHi": "x−8=−2, x=+6.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "Oxidation state of S in H₂SO₄?",
+                "solution": "2(+1)+x+4(−2)=0, x=+6.",
+                "solutionHi": "2+x−8=0, x=+6.",
+                "source": "Original worked example — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Molecular Orbital Theory",
+            "summary": "Molecular orbitals extend over a molecule, formed by linear combinations of compatible atomic orbitals.",
+            "summaryHi": "Valence bond localized picture ke badle MO electrons whole molecule mein spread. Constructive combination bonding, destructive antibonding.",
+            "english": "Molecular orbitals extend over a molecule, formed by linear combinations of compatible atomic orbitals. Combining two produces bonding and antibonding orbitals.\n\nFill according to energy, Pauli and Hund. Bond order=(bonding electrons−antibonding electrons)/2; unpaired electrons predict paramagnetism.",
+            "hinglish": "Valence bond localized picture ke badle MO electrons whole molecule mein spread. Constructive combination bonding, destructive antibonding. Occupancies se bond order aur magnetic nature predict.",
+            "examples": [
+              {
+                "question": "For H₂, two electrons occupy σ1s. Bond order?",
+                "solution": "(2−0)/2=1, diamagnetic (paired).",
+                "solutionHi": "Bonding 2, antibonding 0, order 1.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "BO=\\frac{N_b-N_a}{2}",
+            "diagramFlow": [
+              "Atomic orbital combinations",
+              "Bonding and antibonding MOs",
+              "Fill by energy and spin rules",
+              "Calculate bond order and magnetism"
+            ]
+          },
+          {
+            "title": "Bonding and antibonding orbitals",
+            "summary": "Constructive overlap concentrates electron density between nuclei and usually lowers energy, producing a bonding MO.",
+            "summaryHi": "Waves same phase overlap = nuclei ke beech density high, bonding. Opposite phase = node, antibonding.",
+            "english": "Constructive overlap concentrates electron density between nuclei and usually lowers energy, producing a bonding MO. Destructive overlap creates a node between nuclei, raising energy and producing an antibonding MO marked *.\n\nOccupying antibonding orbitals reduces net bond order. Nonbonding orbitals contribute little to bond order.",
+            "hinglish": "Waves same phase overlap = nuclei ke beech density high, bonding. Opposite phase = node, antibonding. Star (*) excited state ka label nahi, antibonding orbital ka label hai.",
+            "examples": [
+              {
+                "question": "What happens to bond order if one electron is added to an antibonding MO?",
+                "solution": "It decreases by 1/2, all else equal.",
+                "solutionHi": "Formula mein antibonding count +1, order −0.5.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Molecular orbital energy diagrams",
+            "summary": "An MO diagram places parent atomic levels on sides and molecular levels in the centre, with energy increasing upward.",
+            "summaryHi": "Energy vertical axis, left/right atoms, centre molecule levels. O₂ aur N₂ ka 2p ordering blindly same mat lo.",
+            "english": "An MO diagram places parent atomic levels on sides and molecular levels in the centre, with energy increasing upward. For second-period homonuclear diatomics, σ2p and π2p ordering differs between early and later elements due to s-p mixing. Fill electrons, count bonding/antibonding and unpaired electrons; label degeneracy and orbital symmetry.",
+            "hinglish": "Energy vertical axis, left/right atoms, centre molecule levels. O₂ aur N₂ ka 2p ordering blindly same mat lo. Fill arrows Hund-Pauli ke according, bond order aur magnetism nikalo.",
+            "examples": [
+              {
+                "question": "Why is O₂ paramagnetic?",
+                "solution": "Its two π*2p orbitals each contain one unpaired electron.",
+                "solutionHi": "Degenerate π* orbitals mein single unpaired electrons, paramagnetic.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Homonuclear and heteronuclear molecules",
+            "summary": "Homonuclear diatomics have identical atoms and symmetric atomic-level energies; heteronuclear molecules have different energies, typically lower on the more electronegative atom.",
+            "summaryHi": "Same atoms H₂, N₂ = homonuclear. Different atoms CO, HF = heteronuclear.",
+            "english": "Homonuclear diatomics have identical atoms and symmetric atomic-level energies; heteronuclear molecules have different energies, typically lower on the more electronegative atom. Their MOs may be polarized toward one atom.\n\nSymmetry labels g/u apply only when inversion symmetry exists. Bond order remains useful but bonding character depends on orbital composition.\n\nH₂ bond order 1, N₂ 3, O₂ 2, CO 3, NO 2.5 in usual introductory MO treatment. O₂ has two unpaired π* electrons and is paramagnetic. Lighter B₂,C₂,N₂ have a different common MO ordering from O₂,F₂ because of s–p mixing.",
+            "hinglish": "Same atoms H₂, N₂ = homonuclear. Different atoms CO, HF = heteronuclear. Atomic orbital energies unequal hone se electron density unequal. g/u labels har molecule par mat lagao.\n\nH₂ BO 1, N₂ 3, O₂ 2, CO 3, NO 2.5. O₂ ke π* mein two unpaired electrons ⇒ paramagnetic. B₂,C₂,N₂ ka MO order O₂,F₂ se s–p mixing ki wajah se different ho sakta hai.",
+            "examples": [
+              {
+                "question": "Is HF homonuclear?",
+                "solution": "No; H and F differ, and bonding is polar.",
+                "solutionHi": "Different elements, heteronuclear and polar.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "table": [
+              [
+                "Molecule",
+                "Bond order",
+                "Magnetic nature"
+              ],
+              [
+                "H₂",
+                "1",
+                "Diamagnetic"
+              ],
+              [
+                "N₂",
+                "3",
+                "Diamagnetic"
+              ],
+              [
+                "O₂",
+                "2",
+                "Paramagnetic"
+              ],
+              [
+                "CO",
+                "3",
+                "Diamagnetic"
+              ],
+              [
+                "NO",
+                "2.5",
+                "Paramagnetic"
+              ]
+            ]
+          },
+          {
+            "title": "Molecular orbitals of butadiene and benzene",
+            "summary": "Conjugated molecules have adjacent p orbitals overlapping into delocalized π MOs.",
+            "summaryHi": "Alternating bonds mein p orbitals continuous overlap. Butadiene 4 π electrons, benzene 6.",
+            "english": "Conjugated molecules have adjacent p orbitals overlapping into delocalized π MOs. Butadiene has four p orbitals, four π MOs and four π electrons occupying the two lowest.\n\nBenzene has six π electrons in three bonding π MOs of a cyclic system, consistent with aromatic 4n+2 rule for a planar fully conjugated ring. Delocalization stabilizes the system.",
+            "hinglish": "Alternating bonds mein p orbitals continuous overlap. Butadiene 4 π electrons, benzene 6. Benzene electrons single double bond mein locked nahi; ring mein delocalized, equalized bond lengths.",
+            "examples": [
+              {
+                "question": "How many occupied bonding π MOs does benzene have?",
+                "solution": "Three, each holding two electrons.",
+                "solutionHi": "6 π electrons /2=3 occupied bonding orbitals.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Crystal Field Theory and crystal field splitting",
+            "summary": "Crystal field theory treats ligands as electrostatic sources splitting metal d orbitals.",
+            "summaryHi": "Ligands approach karte hain aur direction-dependent repulsion se d orbitals equal energy nahi rehte. Octahedral mein t2g lower, eg higher.",
+            "english": "Crystal field theory treats ligands as electrostatic sources splitting metal d orbitals. In octahedral geometry, t₂g lies lower and e_g higher; splitting Δ_o competes with pairing energy, producing high- or low-spin configurations.\n\nTetrahedral splitting reverses order (e below t₂) and is often smaller. It explains color and magnetic trends but omits covalency details.\n\nOctahedral field splits five d orbitals: lower t2g (dxy, dxz, dyz) at −0.4Δo each and upper eg (dx²−y², dz²) at +0.6Δo each. High/low spin depends on splitting versus pairing energy. Explains colour and magnetism of coordination complexes.",
+            "hinglish": "Ligands approach karte hain aur direction-dependent repulsion se d orbitals equal energy nahi rehte. Octahedral mein t2g lower, eg higher.\n\nΔ vs pairing decide spin. Tetrahedral ordering reverse.\n\nOctahedral ligands ke field se d orbitals split: t2g lower (−0.4Δo each), eg upper (+0.6Δo each). Δo aur pairing energy compare karke high/low spin samjho. Complex ka colour aur magnetism explain hota hai.",
+            "examples": [
+              {
+                "question": "Octahedral d⁶ low-spin configuration?",
+                "solution": "t₂g⁶e_g⁰, all paired.",
+                "solutionHi": "Large splitting mein lower orbitals fill+pair before eg.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Band theory of solids",
+            "summary": "Many interacting atomic orbitals split into dense bands.",
+            "summaryHi": "Solid mein bahut orbitals milkar energy bands. Metal mein available nearby states, semiconductor small gap, insulator usually large gap.",
+            "english": "Many interacting atomic orbitals split into dense bands. Partially filled bands or band overlap favor metallic conduction; filled valence and empty conduction bands separated by a gap give semiconducting or insulating behavior. Thermal excitation and doping alter occupation, not merely the existence of bands.",
+            "hinglish": "Solid mein bahut orbitals milkar energy bands. Metal mein available nearby states, semiconductor small gap, insulator usually large gap. Carrier occupancy conduction ko control karti hai.",
+            "examples": [
+              {
+                "question": "Why can doping alter semiconductor conductivity greatly?",
+                "solution": "It changes electron or hole concentration via impurity states.",
+                "solutionHi": "Dopant carrier count change karta hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Doping and point defects",
+            "summary": "Doping introduces controlled impurities to alter carrier concentration or material properties.",
+            "summaryHi": "Crystal lattice mein missing seat vacancy, extra between seats interstitial, replacement substitutional. Doping intentional controlled impurity.",
+            "english": "Doping introduces controlled impurities to alter carrier concentration or material properties. Point defects are localized disruptions: vacancy (missing atom), interstitial (extra atom between sites), substitutional (different atom on a site). Schottky defects involve charge-balanced vacancies in ionic solids; Frenkel defects involve an ion displaced to an interstitial site.",
+            "hinglish": "Crystal lattice mein missing seat vacancy, extra between seats interstitial, replacement substitutional. Doping intentional controlled impurity. Ionic crystal mein charge neutrality maintain hoti hai.",
+            "examples": [
+              {
+                "question": "Differentiate Schottky and Frenkel defects.",
+                "solution": "Schottky creates paired charge-compensating vacancies; Frenkel creates vacancy-interstitial pair of same ion.",
+                "solutionHi": "Schottky missing ions; Frenkel ion apni seat se interstitial mein shift.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "title": "Stereochemistry and Organic Reactions",
+        "chapters": [
+          {
+            "title": "Molecular representation",
+            "summary": "Structural formula shows connectivity; wedge-dash notation displays 3D bonds (solid wedge toward viewer, dashed away, line in plane).",
+            "summaryHi": "2D paper par 3D molecule dikhana hai. Wedge bahar, dash peeche.",
+            "english": "Structural formula shows connectivity; wedge-dash notation displays 3D bonds (solid wedge toward viewer, dashed away, line in plane). Fischer projections use horizontal bonds toward and vertical away; Newman projections look along a bond. Representations must preserve connectivity and configuration under allowed rotations.",
+            "hinglish": "2D paper par 3D molecule dikhana hai. Wedge bahar, dash peeche.\n\nFischer horizontal towards viewer, vertical away. Newman bond axis se dekhne jaisa.",
+            "examples": [
+              {
+                "question": "What does a solid wedge mean?",
+                "solution": "Bond projects toward observer.",
+                "solutionHi": "Viewer ki taraf bond.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Structural isomerism and stereoisomerism",
+            "summary": "Isomers have same molecular formula.",
+            "summaryHi": "Same atoms count but arrangement different. Connectivity change = structural; connectivity same but 3D different = stereo.",
+            "english": "Isomers have same molecular formula. Structural (constitutional) isomers differ in atom connectivity, such as chain, position and functional isomerism.\n\nStereoisomers share connectivity but differ spatially, including configurations and conformations. Compare connectivity first before classifying stereoisomers.",
+            "hinglish": "Same atoms count but arrangement different. Connectivity change = structural; connectivity same but 3D different = stereo. Chain isomer aur mirror isomer mix mat karo.",
+            "examples": [
+              {
+                "question": "Ethanol and dimethyl ether (C₂H₆O): type?",
+                "solution": "Functional constitutional isomers.",
+                "solutionHi": "Alcohol vs ether connectivity different.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Configuration and symmetry",
+            "summary": "Configuration is spatial arrangement that cannot be changed by simple conformational rotation without changing the relevant stereochemical identity.",
+            "summaryHi": "Configuration fixed 3D identity, conformation bond rotation se change. Mirror symmetry ho to molecule achiral ho sakta hai even stereocentres present.",
+            "english": "Configuration is spatial arrangement that cannot be changed by simple conformational rotation without changing the relevant stereochemical identity. Symmetry elements (mirror plane, inversion centre, improper axis) help identify achirality. A stereocentre does not guarantee overall chirality because meso compounds can have internal symmetry.",
+            "hinglish": "Configuration fixed 3D identity, conformation bond rotation se change. Mirror symmetry ho to molecule achiral ho sakta hai even stereocentres present. Whole molecule dekho.",
+            "examples": [
+              {
+                "question": "Can a molecule with two stereocentres be achiral?",
+                "solution": "Yes, a meso form may have internal symmetry.",
+                "solutionHi": "Meso compound internal symmetry se achiral.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Chirality and optical activity",
+            "summary": "A chiral object is nonsuperimposable on its mirror image.",
+            "summaryHi": "Left-right hands mirror but superimpose nahi. Chiral compounds optical rotation dikha sakte hain; equal mixture rotations cancel.",
+            "english": "A chiral object is nonsuperimposable on its mirror image. Chiral molecules may rotate plane-polarized light; enantiomers have equal opposite rotations in same conditions. A racemate gives zero net rotation; an individual chiral molecule's R/S label does not predict rotation sign.",
+            "hinglish": "Left-right hands mirror but superimpose nahi. Chiral compounds optical rotation dikha sakte hain; equal mixture rotations cancel. R ka meaning right optical rotation nahi.",
+            "examples": [
+              {
+                "question": "Why is racemic mixture optically inactive?",
+                "solution": "Equal opposite enantiomer rotations cancel.",
+                "solutionHi": "50:50 rotation net zero.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Enantiomers and diastereomers",
+            "summary": "Enantiomers are nonsuperimposable mirror-image stereoisomers; in achiral environments many physical properties match except optical rotation.",
+            "summaryHi": "Mirror pair enantiomers. Same connectivity but not mirror pair = diastereomers.",
+            "english": "Enantiomers are nonsuperimposable mirror-image stereoisomers; in achiral environments many physical properties match except optical rotation. Diastereomers are stereoisomers not mirror images, often with differing physical properties. Epimers differ at one of multiple stereocentres; geometric isomers are another diastereomer category.",
+            "hinglish": "Mirror pair enantiomers. Same connectivity but not mirror pair = diastereomers. Multiple stereocentres mein sirf ek invert ho to usually epimer; all invert often enantiomer unless symmetry changes classification.",
+            "examples": [
+              {
+                "question": "For nonsymmetric two-centre molecule, compare (R,R) and (R,S).",
+                "solution": "They differ at one centre and are diastereomers.",
+                "solutionHi": "One centre change, mirror pair nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "R/S configuration",
+            "summary": "Cahn–Ingold–Prelog priority ranks directly attached atoms by atomic number, breaking ties by comparing next layers; multiple bonds use duplicate-atom convention.",
+            "summaryHi": "Priority atomic number se; tie ho to next attached atoms compare. Priority 4 peeche, 1-2-3 clockwise R, anticlockwise S.",
+            "english": "Cahn–Ingold–Prelog priority ranks directly attached atoms by atomic number, breaking ties by comparing next layers; multiple bonds use duplicate-atom convention. Orient lowest priority away and read 1→2→3: clockwise R, counterclockwise S.\n\nIf lowest points toward viewer, reverse result. Isotopes rank by mass number.\n\nCIP rules compare atomic numbers first and then next attached atoms in descending order for ties. Orient priority 4 away; 1→2→3 clockwise gives R, counterclockwise S. If priority 4 points toward you, reverse the observed assignment. R/S does not predict optical rotation sign.",
+            "hinglish": "Priority atomic number se; tie ho to next attached atoms compare. Priority 4 peeche, 1-2-3 clockwise R, anticlockwise S. 4 saamne hai to result flip.\n\nCIP: attached atoms ka atomic number compare, tie par next atoms compare. Lowest priority 4 ko away imagine karo. 1→2→3 clockwise R, anticlockwise S. Agar 4 viewer ki taraf hai, answer reverse. R/S se +/− rotation decide nahi.",
+            "examples": [
+              {
+                "question": "If 4 points away and 1→2→3 is anticlockwise, configuration?",
+                "solution": "S.",
+                "solutionHi": "Anticlockwise with lowest away = S.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Rank four substituents (CIP)",
+              "Orient lowest priority away",
+              "Trace 1 → 2 → 3",
+              "Clockwise R / anticlockwise S"
+            ],
+            "mnemonic": "4 away: right turn R, anticlockwise S."
+          },
+          {
+            "title": "Conformational analysis of ethane, propane and butane",
+            "summary": "Conformations interconvert by rotation about single bonds.",
+            "summaryHi": "Bond axis se Newman view. Eclipsed groups overlap, staggered offset.",
+            "english": "Conformations interconvert by rotation about single bonds. Newman diagrams reveal eclipsed (higher torsional strain) versus staggered (lower). Ethane staggered forms equivalent; propane has methyl–hydrogen interactions; butane anti has methyl groups 180° apart, gauche 60° and higher steric energy, fully eclipsed usually highest.",
+            "hinglish": "Bond axis se Newman view. Eclipsed groups overlap, staggered offset.\n\nButane anti methyl far apart lowest; gauche closer; eclipsed strain high. Configuration break ki zaroorat nahi rotation ke liye.",
+            "examples": [
+              {
+                "question": "Which is lower energy, anti or gauche butane?",
+                "solution": "Anti, because methyl groups are farther apart.",
+                "solutionHi": "Anti 180°, steric repulsion lower.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Substitution, addition and elimination reactions",
+            "summary": "Substitution replaces one atom/group by another; addition adds groups across a multiple bond, decreasing unsaturation; elimination removes groups to form a multiple bond.",
+            "summaryHi": "Substitution seat replacement, addition double bond par groups add, elimination groups remove aur multiple bond form. Net bond changes se reaction type identify karo.",
+            "english": "Substitution replaces one atom/group by another; addition adds groups across a multiple bond, decreasing unsaturation; elimination removes groups to form a multiple bond. Classify by net structural change. Mechanisms depend on substrate, reaction environment and energetics; overview here is conceptual rather than laboratory synthesis.",
+            "hinglish": "Substitution seat replacement, addition double bond par groups add, elimination groups remove aur multiple bond form. Net bond changes se reaction type identify karo.",
+            "examples": [
+              {
+                "question": "Classify conceptual conversion alkene to saturated product by addition of two atoms.",
+                "solution": "Addition; π bond replaced by two new σ bonds.",
+                "solutionHi": "Double bond open, new groups attach, addition.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Oxidation, reduction and cyclization",
+            "summary": "Organic oxidation often increases bonds from carbon to electronegative atoms or decreases C–H bonds; reduction generally reverses that trend.",
+            "summaryHi": "Carbon ke oxygen-type bonds badhe to often oxidation; hydrogen bonds increase to reduction. Cyclization chain ko ring structure mein convert karta hai.",
+            "english": "Organic oxidation often increases bonds from carbon to electronegative atoms or decreases C–H bonds; reduction generally reverses that trend. Cyclization forms a ring through new intramolecular bonds. These labels describe net transformation, not a unique mechanism or synthesis recipe.",
+            "hinglish": "Carbon ke oxygen-type bonds badhe to often oxidation; hydrogen bonds increase to reduction. Cyclization chain ko ring structure mein convert karta hai. Reaction label net structure se samjho.",
+            "examples": [
+              {
+                "question": "Alcohol to corresponding carbonyl conceptually: oxidation or reduction?",
+                "solution": "Oxidation, carbon loses hydrogen/increases bond order to oxygen.",
+                "solutionHi": "C–O bonding increase, oxidation.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Chemistry of aspirin and paracetamol",
+            "summary": "Aspirin (acetylsalicylic acid) has a carboxylic acid and ester group; paracetamol (acetaminophen) has phenol and amide groups.",
+            "summaryHi": "Aspirin mein acid + ester, paracetamol mein phenol + amide. Functional groups identify karne se properties samajh aati hain.",
+            "english": "Aspirin (acetylsalicylic acid) has a carboxylic acid and ester group; paracetamol (acetaminophen) has phenol and amide groups. Functional groups influence polarity, hydrogen bonding and chemical reactivity.\n\nBoth are medicinal compounds, but their biological mechanisms and safety profiles differ. This is structural chemistry, not medication advice or synthesis instructions.",
+            "hinglish": "Aspirin mein acid + ester, paracetamol mein phenol + amide. Functional groups identify karne se properties samajh aati hain. Dono medicines same compound nahi aur inka use clinician/label guidance se related hai.",
+            "examples": [
+              {
+                "question": "Identify the nitrogen-containing functional group in paracetamol.",
+                "solution": "An amide.",
+                "solutionHi": "Nitrogen carbonyl ke saath linked, amide.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "title": "Intermolecular Forces, Water and Corrosion",
+        "chapters": [
+          {
+            "title": "Ionic and dipole-dipole interactions",
+            "summary": "Ion–ion attraction occurs between opposite full charges and depends on distance and medium.",
+            "summaryHi": "Full charges strong electrostatic interaction. Polar molecules ke positive-negative ends align ho sakte hain.",
+            "english": "Ion–ion attraction occurs between opposite full charges and depends on distance and medium. Dipole–dipole attraction occurs between permanent partial-charge ends of polar molecules; orientation matters.\n\nIon–dipole interaction helps explain hydration of dissolved ions in water. These forces influence solubility and boiling behavior.",
+            "hinglish": "Full charges strong electrostatic interaction. Polar molecules ke positive-negative ends align ho sakte hain. Water dipoles ions ko surround karte hain, dissolution mein help.",
+            "examples": [
+              {
+                "question": "Which interaction hydrates Na⁺ in water?",
+                "solution": "Ion–dipole attraction between Na⁺ and oxygen-rich negative end of water.",
+                "solutionHi": "Water oxygen side partial negative, Na+ attract.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Van der Waals forces",
+            "summary": "Van der Waals interactions include London dispersion and often permanent/induced dipole attractions.",
+            "summaryHi": "Nonpolar molecules mein bhi instantaneous dipoles bante hain. Ek cloud fluctuate kare to neighbor induce hota hai.",
+            "english": "Van der Waals interactions include London dispersion and often permanent/induced dipole attractions. Dispersion arises from correlated instantaneous fluctuations in electron clouds and exists even in nonpolar species.\n\nLarger polarizable clouds and greater contact area often strengthen dispersion. Pairwise dispersion falls roughly as r⁻⁶ at suitable separations.",
+            "hinglish": "Nonpolar molecules mein bhi instantaneous dipoles bante hain. Ek cloud fluctuate kare to neighbor induce hota hai. Larger polarizability aur surface contact generally attraction increase.",
+            "examples": [
+              {
+                "question": "Why does I₂ have stronger dispersion than F₂?",
+                "solution": "I₂ has more electrons and a more polarizable cloud.",
+                "solutionHi": "Iodine cloud larger, easy distort.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Hydrogen bonding",
+            "summary": "A hydrogen bond is an attractive directional interaction involving H bonded to an electronegative donor and an acceptor with available electron density, often N/O/F.",
+            "summaryHi": "O–H, N–H jaise donor ka H dusre acceptor se attract hota hai. Direction matters.",
+            "english": "A hydrogen bond is an attractive directional interaction involving H bonded to an electronegative donor and an acceptor with available electron density, often N/O/F. It may be intermolecular or intramolecular. It affects water structure, boiling points and biomolecular folding; it is not ordinary covalent sharing between the two molecules.",
+            "hinglish": "O–H, N–H jaise donor ka H dusre acceptor se attract hota hai. Direction matters. Water ka high boiling point network hydrogen bonding se linked hai.",
+            "examples": [
+              {
+                "question": "Why does water boil at higher temperature than H₂S?",
+                "solution": "Water has much stronger intermolecular hydrogen bonding.",
+                "solutionHi": "Water network break karne ko zyada energy.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Real gases and real gas equations",
+            "summary": "Ideal gas PV=nRT neglects molecular volume and attraction.",
+            "summaryHi": "Ideal particles point-like aur no attraction. Real gas mein molecules space lete aur attract karte hain. a attraction correction, b excluded volume.",
+            "english": "Ideal gas PV=nRT neglects molecular volume and attraction. Van der Waals equation (P+a n²/V²)(V−nb)=nRT corrects attractive pressure (a) and excluded volume (b).\n\nCompressibility factor Z=PV/(nRT) quantifies deviation. Real gases approach ideal behavior at sufficiently low density and high temperature.",
+            "hinglish": "Ideal particles point-like aur no attraction. Real gas mein molecules space lete aur attract karte hain. a attraction correction, b excluded volume. Low pressure/high T often ideal ke near.",
+            "examples": [
+              {
+                "question": "What does Z=1 mean?",
+                "solution": "PV=nRT at that state, though interactions may still exist.",
+                "solutionHi": "Us state par ideal relation satisfy, necessarily no interactions nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "\\left(P+\\frac{an^2}{V^2}\\right)(V-nb)=nRT"
+          },
+          {
+            "title": "Critical phenomena",
+            "summary": "At the liquid–gas critical point the distinction between liquid and vapor vanishes.",
+            "summaryHi": "Critical point par liquid aur gas boundary disappear. T_c ke upar separate liquid-gas transition compression se nahi.",
+            "english": "At the liquid–gas critical point the distinction between liquid and vapor vanishes. Above critical temperature ordinary compression alone cannot create a separate liquid phase; supercritical fluid properties vary continuously. For van der Waals model, the critical isotherm has first and second derivatives of P with respect to molar volume zero.",
+            "hinglish": "Critical point par liquid aur gas boundary disappear. T_c ke upar separate liquid-gas transition compression se nahi. P-V graph ka flat inflection theoretical critical condition.",
+            "examples": [
+              {
+                "question": "At T>T_c can gas condense by pressure alone into a distinct liquid phase?",
+                "solution": "No distinct first-order liquid–gas transition above critical temperature.",
+                "solutionHi": "Critical temperature cross ho gayi, separate phases nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Temporary and permanent hardness of water",
+            "summary": "Hardness is mainly caused by dissolved Ca²⁺ and Mg²⁺, expressed as mg/L CaCO₃ equivalent.",
+            "summaryHi": "Soap lather kam aur scaling Ca/Mg se. Bicarbonate temporary, chloride/sulfate permanent.",
+            "english": "Hardness is mainly caused by dissolved Ca²⁺ and Mg²⁺, expressed as mg/L CaCO₃ equivalent. Temporary (carbonate) hardness is associated with bicarbonates and can be reduced by boiling; permanent (noncarbonate) hardness involves salts such as sulfates and chlorides and is not removed by ordinary boiling. Hardness differs from total dissolved solids.",
+            "hinglish": "Soap lather kam aur scaling Ca/Mg se. Bicarbonate temporary, chloride/sulfate permanent.\n\nUnits CaCO3 equivalent mein compare karte hain. Hard water aur unsafe water same concept nahi.",
+            "examples": [
+              {
+                "question": "Convert 40 mg/L Ca²⁺ to CaCO₃ equivalent (approximate).",
+                "solution": "40×(50/20)=100 mg/L as CaCO₃.",
+                "solutionHi": "Equivalent weights calcium 20, CaCO3 50, ratio 2.5.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "table": [
+              [
+                "Property",
+                "Temporary",
+                "Permanent"
+              ],
+              [
+                "Typical salts",
+                "Bicarbonates",
+                "Sulfates / chlorides"
+              ],
+              [
+                "Ordinary boiling",
+                "Can reduce",
+                "Does not remove"
+              ],
+              [
+                "Common ions",
+                "Ca²⁺ and Mg²⁺",
+                "Ca²⁺ and Mg²⁺"
+              ]
+            ]
+          },
+          {
+            "title": "EDTA method",
+            "summary": "Complexometric titration estimates Ca/Mg hardness because EDTA forms approximately 1:1 metal complexes.",
+            "summaryHi": "EDTA metal ions ko chelate karta hai, 1 EDTA per metal ion. Given titration data se moles aur CaCO3 equivalent nikalo.",
+            "english": "Complexometric titration estimates Ca/Mg hardness because EDTA forms approximately 1:1 metal complexes. Under appropriate analytical pH and indicator conditions, the endpoint signals metal binding by EDTA.\n\nGiven standardized EDTA molarity M and volume V, moles hardness ions≈MV. Report as CaCO₃ equivalent with sample volume accounted for.\n\nFor EDTA molarity M and equal volume units, hardness as CaCO₃ (mg/L)=M×V_EDTA×100086/V_sample. EDTA complexes Ca²⁺ and Mg²⁺ in a 1:1 molar ratio in the standard analytical model.",
+            "hinglish": "EDTA metal ions ko chelate karta hai, 1 EDTA per metal ion. Given titration data se moles aur CaCO3 equivalent nikalo. Indicator endpoint color change concept hai; actual reagent handling supervised lab ka kaam.\n\nEDTA Ca²⁺ aur Mg²⁺ ke saath 1:1 complexes banata hai. M mol/L hai; dono volume same units. Hardness formula result mg/L as CaCO₃ deta hai.",
+            "examples": [
+              {
+                "question": "10 mL 0.01 M EDTA corresponds to how much CaCO₃?",
+                "solution": "0.0001 mol×100 g/mol=0.010 g=10 mg CaCO₃ equivalent.",
+                "solutionHi": "0.01×0.010=10⁻⁴ mol, ×100 gives 0.01 g.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "A 50 mL water sample corresponds to 0.00005 mol hardness ions. Express hardness as CaCO₃.",
+                "solution": "Mass equivalent=0.00005×100 g=0.005 g=5 mg. Divide by sample volume 0.050 L: 100 mg/L.",
+                "solutionHi": "CaCO3 mass 5 mg; sample 0.05 L; 5/0.05=100 mg/L.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "100 mL sample, 10 mL of 0.01 M EDTA. Calculate hardness.",
+                "solution": "H=0.01×10×100086/100≈100.1 mg/L as CaCO₃.",
+                "solutionHi": "Values substitute karo: 100.1 mg/L as CaCO₃.",
+                "source": "Original worked example — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Given standardized EDTA data",
+              "Calculate moles of EDTA",
+              "1:1 metal equivalents",
+              "Convert to CaCO₃ equivalent"
+            ],
+            "formula": "H=\\frac{M_{EDTA}V_{EDTA}\\times100086}{V_{sample}}"
+          },
+          {
+            "title": "Lime-soda and zeolite processes",
+            "summary": "Lime-soda softening uses precipitation chemistry to convert dissolved calcium and magnesium hardness into separable solids.",
+            "summaryHi": "Lime-soda mein hardness ions insoluble form mein separate, zeolite mein ions swap. Zeolite softens but all dissolved salts remove nahi karta.",
+            "english": "Lime-soda softening uses precipitation chemistry to convert dissolved calcium and magnesium hardness into separable solids. Zeolite softening uses ion exchange, replacing Ca²⁺/Mg²⁺ with Na⁺ on exchanger sites. Precipitation produces sludge; ion exchange needs regeneration and does not necessarily remove dissolved anions.",
+            "hinglish": "Lime-soda mein hardness ions insoluble form mein separate, zeolite mein ions swap. Zeolite softens but all dissolved salts remove nahi karta. Dono ka principle aur limitation compare karo.",
+            "examples": [
+              {
+                "question": "Does sodium-zeolite softening fully demineralize water?",
+                "solution": "No; it exchanges hardness cations for sodium, leaving dissolved ions.",
+                "solutionHi": "Na+ replace karta hai, total mineral removal nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Demineralisation",
+            "summary": "Demineralization removes dissolved ionic species rather than only hardness.",
+            "summaryHi": "Softening sirf Ca/Mg target; demineralization broader ions remove. Cation/anion exchanger complementary, RO membrane separation.",
+            "english": "Demineralization removes dissolved ionic species rather than only hardness. Cation exchangers exchange cations for H⁺ and anion exchangers anions for OH⁻; the released ions combine to form water.\n\nReverse osmosis uses a selective membrane and pressure difference to reject many dissolved salts. Water quality still requires monitoring.",
+            "hinglish": "Softening sirf Ca/Mg target; demineralization broader ions remove. Cation/anion exchanger complementary, RO membrane separation. Pure-looking water necessarily microbiologically safe nahi.",
+            "examples": [
+              {
+                "question": "Contrast softening with demineralization.",
+                "solution": "Softening targets hardness; demineralization targets dissolved ionic minerals generally.",
+                "solutionHi": "Hardness remove vs broader ionic removal.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Dry and wet corrosion",
+            "summary": "Dry corrosion involves direct chemical interaction of metal with gases, often oxidation at elevated temperatures.",
+            "summaryHi": "Dry mein gas-metal reaction, wet mein moisture/electrolyte aur electrochemical cells. Rust wet corrosion ka example.",
+            "english": "Dry corrosion involves direct chemical interaction of metal with gases, often oxidation at elevated temperatures. Wet corrosion occurs electrochemically in presence of an electrolyte; anodic metal dissolution and cathodic reduction are coupled. Oxide layers can be protective or porous depending on material and conditions.",
+            "hinglish": "Dry mein gas-metal reaction, wet mein moisture/electrolyte aur electrochemical cells. Rust wet corrosion ka example. Har oxide layer protective nahi.",
+            "examples": [
+              {
+                "question": "Which type commonly describes rusting of iron in moist air?",
+                "solution": "Wet electrochemical corrosion.",
+                "solutionHi": "Moisture electrolyte provide karti hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Electrochemical corrosion",
+            "summary": "At anodic regions metal oxidizes, e.g.",
+            "summaryHi": "Metal surface par tiny anode-cathode regions ban sakte hain. Anode metal ions release; electrons metal mein cathode tak; electrolyte ion path.",
+            "english": "At anodic regions metal oxidizes, e.g. Fe→Fe²⁺+2e⁻; electrons travel through metal to cathodic regions, where an oxidant such as dissolved oxygen is reduced.\n\nIonic transport through electrolyte closes the cell. Differential aeration and galvanic coupling can localize attack. Corrosion is driven by thermodynamics but rate depends on kinetics and environment.\n\nAnode: Fe → Fe²⁺+2e⁻. Cathode in neutral aerated water: O₂+2H₂O+4e⁻→4OH⁻. Further oxidation and hydration yield rust (mixture of iron oxides/oxyhydroxides). Anode is the metal-loss region.",
+            "hinglish": "Metal surface par tiny anode-cathode regions ban sakte hain. Anode metal ions release; electrons metal mein cathode tak; electrolyte ion path. Oxygen difference ya dissimilar metals corrosion localize kar sakte hain.\n\nAnode par Fe oxidize hokar Fe²⁺+2e⁻. Cathode par neutral oxygenated water mein O₂+2H₂O+4e⁻→4OH⁻. Aage reactions rust banati hain. Metal loss anode par hota hai.",
+            "examples": [
+              {
+                "question": "Which region loses metal during corrosion?",
+                "solution": "Anodic region, where metal oxidation occurs.",
+                "solutionHi": "Anode par metal ion ban kar dissolve.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Anodic oxidation releases electrons",
+              "Electron transfer through metal",
+              "Cathodic reduction",
+              "Ionic transport closes electrochemical cell"
+            ]
+          },
+          {
+            "title": "Corrosion prevention and protective coatings",
+            "summary": "Protection strategies include barrier coatings that isolate metal, corrosion-resistant materials, environmental control, inhibitors and engineered cathodic protection.",
+            "summaryHi": "Water/oxygen contact block karo ya corrosion electrochemistry control. Paint barrier, zinc coating sacrificial role, stainless steel passive film.",
+            "english": "Protection strategies include barrier coatings that isolate metal, corrosion-resistant materials, environmental control, inhibitors and engineered cathodic protection. Galvanizing provides zinc barrier and sacrificial behavior; passive films may protect alloys. Select by environment, material and inspection needs; industrial protection is an engineering task.",
+            "hinglish": "Water/oxygen contact block karo ya corrosion electrochemistry control. Paint barrier, zinc coating sacrificial role, stainless steel passive film. Damage aur maintenance important.",
+            "examples": [
+              {
+                "question": "Why can zinc coating protect steel beyond simple barrier action?",
+                "solution": "Zinc is typically anodic to steel and may preferentially corrode in suitable environments.",
+                "solutionHi": "Zinc sacrificially corrode ho sakta hai, steel protect.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "title": "Spectroscopic Techniques",
+        "chapters": [
+          {
+            "title": "Electromagnetic radiation",
+            "summary": "Electromagnetic radiation consists of oscillating electric and magnetic fields.",
+            "summaryHi": "Wave wavelength λ, frequency ν; vacuum speed c fixed. Wavelength small means frequency energy high.",
+            "english": "Electromagnetic radiation consists of oscillating electric and magnetic fields. In vacuum c=λν and photon energy E=hν; shorter wavelength means higher frequency and photon energy.\n\nSpectrum ranges from radio to gamma radiation. Spectroscopy selects energy ranges matching material transitions.",
+            "hinglish": "Wave wavelength λ, frequency ν; vacuum speed c fixed. Wavelength small means frequency energy high. Different spectrum regions different molecular processes probe karte hain.",
+            "examples": [
+              {
+                "question": "Compare IR and visible photon energy.",
+                "solution": "Typical visible photons have higher frequency and energy than IR.",
+                "solutionHi": "Visible wavelength shorter, E=hν larger.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "E=h\\nu=hc/\\lambda"
+          },
+          {
+            "title": "Interaction of radiation with matter",
+            "summary": "Matter can absorb radiation when photon energy matches allowed transitions, emit after excitation, scatter or transmit it.",
+            "summaryHi": "Photon energy levels ke gap se match kare to absorption possible. Har transition allowed nahi.",
+            "english": "Matter can absorb radiation when photon energy matches allowed transitions, emit after excitation, scatter or transmit it. Selection rules constrain transitions; intensity depends on transition probability and population. Spectra encode electronic, vibrational, rotational or spin states depending on energy range.",
+            "hinglish": "Photon energy levels ke gap se match kare to absorption possible. Har transition allowed nahi.\n\nExcited state emission bhi de sakta hai. Spectrum peaks material ka fingerprint.",
+            "examples": [
+              {
+                "question": "What condition relates absorbed photon to energy-level gap?",
+                "solution": "ΔE=hν for resonant transition, subject to selection rules.",
+                "solutionHi": "Photon energy gap equal, selection rules bhi valid.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "UV-Visible spectroscopy",
+            "summary": "UV–Vis probes electronic transitions such as π→π* and n→π*.",
+            "summaryHi": "UV-visible light electrons ko higher state excite karti hai. Absorbance concentration ke proportional under conditions.",
+            "english": "UV–Vis probes electronic transitions such as π→π* and n→π*. Beer–Lambert law A=log₁₀(I₀/I)=εlc relates absorbance to concentration c for suitable dilute homogeneous samples and monochromatic light.\n\nConjugation often shifts absorption toward longer wavelengths by reducing transition energy. Chromophores are absorbing groups.\n\nAbsorbance A=log₁₀(I₀/I)=εcl for suitable dilute solutions. ε is molar absorptivity, c concentration and l optical path. Common electronic transitions are σ→σ*, n→π*, π→π*.",
+            "hinglish": "UV-visible light electrons ko higher state excite karti hai. Absorbance concentration ke proportional under conditions. Conjugation gap reduce kar sakti hai, wavelength increase.\n\nA=log₁₀(I₀/I)=εcl. ε molar absorptivity, c concentration, l optical path. Electronic transitions mein σ→σ*, n→π*, π→π*.",
+            "examples": [
+              {
+                "question": "ε=100 L mol⁻¹ cm⁻¹, l=1 cm, c=0.002 M. Absorbance?",
+                "solution": "A=100×1×0.002=0.2.",
+                "solutionHi": "Beer law direct, A=0.2.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "ε=200 L mol⁻¹ cm⁻¹, c=0.002 mol/L, l=1 cm.",
+                "solution": "A=200×0.002×1=0.4.",
+                "solutionHi": "Simple multiplication se A=0.4.",
+                "source": "Original worked example — not a verified PYQ"
+              }
+            ],
+            "formula": "A=\\varepsilon lc"
+          },
+          {
+            "title": "IR spectroscopy and molecular vibrations",
+            "summary": "Infrared absorption probes vibrations that change molecular dipole moment.",
+            "summaryHi": "Molecule bonds spring jaise vibrate. Stretch length change, bend angle change.",
+            "english": "Infrared absorption probes vibrations that change molecular dipole moment. Stretching changes bond length; bending changes angle.\n\nIn harmonic oscillator model wavenumber is (1/2πc)√(k/μ), with force constant k and reduced mass μ. Stronger bonds tend to higher frequencies, heavier atoms lower. Functional-group bands aid identification.\n\nStretching changes bond length; bending changes bond angle. IR activity requires a changing dipole moment. Common approximate peaks: O–H 3200–3600 cm⁻¹, C=O 1650–1750 cm⁻¹, C≡N 2200–2260 cm⁻¹.",
+            "hinglish": "Molecule bonds spring jaise vibrate. Stretch length change, bend angle change.\n\nIR active tab dipole change ho. Heavy mass slower vibration, stiff bond faster.\n\nStretching bond length change, bending angle change. IR-active vibration mein dipole moment change hota hai. O–H 3200–3600, C=O 1650–1750, C≡N 2200–2260 cm⁻¹ approximately.",
+            "examples": [
+              {
+                "question": "Why does replacing H with D generally lower stretching frequency?",
+                "solution": "Reduced mass increases; frequency varies inversely with its square root.",
+                "solutionHi": "D heavier, reduced mass increase, frequency decrease.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "\\tilde\\nu=\\frac1{2\\pi c}\\sqrt{\\frac{k}{\\mu}}"
+          },
+          {
+            "title": "NMR spectroscopy and chemical shifts",
+            "summary": "NMR detects transitions of nuclei with suitable spin in a magnetic field using radiofrequency radiation.",
+            "summaryHi": "Magnetic field mein spin energy levels split. Local electron shielding resonance shift karta hai.",
+            "english": "NMR detects transitions of nuclei with suitable spin in a magnetic field using radiofrequency radiation. Electronic shielding alters local field and resonance; chemical shift δ=(ν_sample−ν_ref)/ν₀×10⁶ ppm. Proton NMR integration relates to proton counts under suitable conditions; spin-spin coupling gives splitting patterns.",
+            "hinglish": "Magnetic field mein spin energy levels split. Local electron shielding resonance shift karta hai.\n\nδ ppm relative reference hai. Peaks environment, integration amount, splitting neighboring coupling ki info.",
+            "examples": [
+              {
+                "question": "A resonance is 400 Hz from reference on 400 MHz instrument. Shift?",
+                "solution": "400/(400×10⁶)×10⁶=1 ppm.",
+                "solutionHi": "Hz divide by MHz converted, 1 ppm.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "\\delta=\\frac{\\nu-\\nu_{ref}}{\\nu_0}\\times10^6\\ \\mathrm{ppm}"
+          },
+          {
+            "title": "MRI fundamentals",
+            "summary": "MRI applies nuclear magnetic resonance principles, mainly to hydrogen nuclei in tissue.",
+            "summaryHi": "MRI body ke hydrogen signal se image reconstruct karta hai. Gradient location encode, relaxation tissue contrast.",
+            "english": "MRI applies nuclear magnetic resonance principles, mainly to hydrogen nuclei in tissue. Magnetic field gradients encode position; RF signals and relaxation behavior provide contrast, reconstructed into images. It does not use ionizing X-rays, but strong magnetic fields and device compatibility require professional screening.",
+            "hinglish": "MRI body ke hydrogen signal se image reconstruct karta hai. Gradient location encode, relaxation tissue contrast. X-ray ionizing radiation nahi, par strong magnet safety important.",
+            "examples": [
+              {
+                "question": "How does MRI differ from a conventional X-ray image?",
+                "solution": "MRI uses magnetic resonance and RF signals; X-rays use ionizing radiation attenuation.",
+                "solutionHi": "Different physical signal, MRI X-ray attenuation nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Flame photometry",
+            "summary": "Flame emission photometry measures characteristic light emitted by excited atoms, commonly alkali and alkaline-earth elements.",
+            "summaryHi": "Atoms excited state se lower state par aate hain aur characteristic wavelength emit. Calibrated intensity se concentration estimate.",
+            "english": "Flame emission photometry measures characteristic light emitted by excited atoms, commonly alkali and alkaline-earth elements. Emission intensity can correlate with concentration after calibration, subject to interferences and operating conditions. It differs from absorption spectroscopy by measuring emitted rather than transmitted light.",
+            "hinglish": "Atoms excited state se lower state par aate hain aur characteristic wavelength emit. Calibrated intensity se concentration estimate. Actual flame instrument supervised lab ke liye hai.",
+            "examples": [
+              {
+                "question": "Why is calibration needed?",
+                "solution": "Intensity depends on concentration and instrument/sample conditions; standards establish the relation.",
+                "solutionHi": "Signal ko known standards se compare karna hota hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Applications of spectroscopy",
+            "summary": "UV–Vis measures absorbing species concentration; IR identifies functional groups; NMR reveals molecular environments/connectivity; emission methods estimate elemental content; MRI maps tissue signals.",
+            "summaryHi": "Question ye hai kya jaana hai: concentration UV-Vis, functional group IR, structure NMR, element emission, tissue MRI. Ek peak alone full identity guarantee nahi karta.",
+            "english": "UV–Vis measures absorbing species concentration; IR identifies functional groups; NMR reveals molecular environments/connectivity; emission methods estimate elemental content; MRI maps tissue signals. Choose technique by transition energy, sample type and information needed. Combining independent spectra reduces ambiguity.",
+            "hinglish": "Question ye hai kya jaana hai: concentration UV-Vis, functional group IR, structure NMR, element emission, tissue MRI. Ek peak alone full identity guarantee nahi karta.",
+            "examples": [
+              {
+                "question": "Which method is most directly suited to identifying carbonyl stretching?",
+                "solution": "IR spectroscopy.",
+                "solutionHi": "C=O vibration IR band mein characteristic signal.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wt",
+    "title": "Workshop Technology",
+    "code": "25ESC-ME-102H",
+    "semester": 1,
+    "description": "Topic-wise bilingual engineering notes • MDU H-Scheme recovered first-year syllabus. Semester allocation varies by branch.",
+    "units": [
+      {
+        "id": "u1",
+        "title": "Manufacturing Processes and Safety",
+        "chapters": [
+          {
+            "title": "Introduction and classification of manufacturing processes",
+            "summary": "Manufacturing transforms raw material into useful products with specified geometry, properties and quality.",
+            "summaryHi": "Raw material ko desired product banane ka process manufacturing. Casting shape from fluid, forming shape without major removal, machining material remove, joining parts combine.",
+            "english": "Manufacturing transforms raw material into useful products with specified geometry, properties and quality. Major classes are primary shaping (casting, molding), forming (plastic deformation), material removal (machining), joining, surface finishing and additive manufacturing. Selection depends on material, tolerance, volume, cost and safety.",
+            "hinglish": "Raw material ko desired product banane ka process manufacturing. Casting shape from fluid, forming shape without major removal, machining material remove, joining parts combine. Process choose by quality/cost/material.",
+            "examples": [
+              {
+                "question": "Classify turning and casting.",
+                "solution": "Turning is material removal; casting is primary shaping.",
+                "solutionHi": "Turning material remove, casting initial shape.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Product requirements",
+              "Select shaping / forming / removal / joining / additive class",
+              "Industrial processing",
+              "Inspection and quality evaluation"
+            ]
+          },
+          {
+            "title": "Conventional and non-conventional manufacturing",
+            "summary": "Conventional machining typically uses mechanical cutting with a harder tool; non-conventional processes use other energy modes such as electrical, chemical or concentrated thermal effects.",
+            "summaryHi": "Traditional cutting tool chip remove karta hai. Nonconventional mein other energy mechanisms material remove kar sakte hain.",
+            "english": "Conventional machining typically uses mechanical cutting with a harder tool; non-conventional processes use other energy modes such as electrical, chemical or concentrated thermal effects. They can address difficult materials or complex geometries, but may have lower removal rates, special equipment or surface effects. Compare principles rather than operating procedures.",
+            "hinglish": "Traditional cutting tool chip remove karta hai. Nonconventional mein other energy mechanisms material remove kar sakte hain. Hard materials/complex shapes mein useful, but cost aur surface quality tradeoffs.",
+            "examples": [
+              {
+                "question": "Why might a non-conventional process be selected?",
+                "solution": "For geometry or material difficult to machine mechanically, subject to cost and quality constraints.",
+                "solutionHi": "Hard/complex feature ke liye alternate mechanism helpful.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Additive manufacturing",
+            "summary": "Additive manufacturing creates objects from digital geometry by adding material layer by layer, unlike subtractive machining.",
+            "summaryHi": "3D printing mein layers add hoti hain, material cut nahi. CAD model ko layer representation mein convert karte hain.",
+            "english": "Additive manufacturing creates objects from digital geometry by adding material layer by layer, unlike subtractive machining. Broad workflow is digital model, sliced representation, layer formation and finishing/inspection. It allows complex geometry and prototyping but has material, anisotropy, surface finish and speed limitations.",
+            "hinglish": "3D printing mein layers add hoti hain, material cut nahi. CAD model ko layer representation mein convert karte hain. Prototype fast, but strength direction-dependent aur finish limits ho sakti hain.",
+            "examples": [
+              {
+                "question": "Compare additive and subtractive material use.",
+                "solution": "Additive builds required geometry; subtractive removes stock, often producing chips. Both may create waste.",
+                "solutionHi": "Add vs remove; waste zero guaranteed nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Digital geometry",
+              "Layer representation",
+              "Add material conceptually",
+              "Inspect finished geometry"
+            ]
+          },
+          {
+            "title": "Industrial and workshop safety",
+            "summary": "Safety is systematic hazard identification and risk reduction.",
+            "summaryHi": "Safety sirf PPE nahi. Pehle hazard eliminate, phir guard/engineering, training/rules, last PPE.",
+            "english": "Safety is systematic hazard identification and risk reduction. A hierarchy favors elimination/substitution, engineering controls, administrative measures and then personal protective equipment.\n\nMachine guards, trained supervision, housekeeping and reporting help prevent injury. Students should not operate hazardous machinery without qualified supervision.",
+            "hinglish": "Safety sirf PPE nahi. Pehle hazard eliminate, phir guard/engineering, training/rules, last PPE. Workshop mein supervision aur clear walkways essential.",
+            "examples": [
+              {
+                "question": "Why are guards preferred to relying only on PPE?",
+                "solution": "Guards control exposure at source; PPE is a last layer of protection.",
+                "solutionHi": "Hazard source isolate better than only personal protection.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Types and causes of industrial accidents",
+            "summary": "Accidents may involve slips, falls, caught-in hazards, electrical exposure, fire, chemical exposure or ergonomic strain.",
+            "summaryHi": "Accident ek single mistake se nahi, multiple system failures se bhi. Unsafe condition, missing guard, poor housekeeping, unclear training causes.",
+            "english": "Accidents may involve slips, falls, caught-in hazards, electrical exposure, fire, chemical exposure or ergonomic strain. Causes include unsafe conditions, inadequate safeguards, poor training, maintenance failures and organizational pressures. Root-cause analysis asks what system allowed the incident rather than blaming individuals alone.",
+            "hinglish": "Accident ek single mistake se nahi, multiple system failures se bhi. Unsafe condition, missing guard, poor housekeeping, unclear training causes. Near-miss report future accident prevent kar sakta hai.",
+            "examples": [
+              {
+                "question": "Why investigate a near miss?",
+                "solution": "It reveals hazards before injury occurs and supports preventive action.",
+                "solutionHi": "Warning signal mila; root cause fix kar sakte hain.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Accident prevention and first aid",
+            "summary": "Prevention uses risk assessment, guarding, training, maintenance and emergency planning.",
+            "summaryHi": "Prevention pehle; accident mein khud ko risk mein mat daalo. Supervisor aur emergency help ko alert karo, trained first-aid protocol follow.",
+            "english": "Prevention uses risk assessment, guarding, training, maintenance and emergency planning. If an incident occurs, prioritize scene safety, alert a supervisor/emergency service and follow trained first-aid guidance; do not expose yourself to a live electrical, heat or chemical hazard. First aid is immediate support pending professional care, not a substitute for treatment.",
+            "hinglish": "Prevention pehle; accident mein khud ko risk mein mat daalo. Supervisor aur emergency help ko alert karo, trained first-aid protocol follow. Serious injury professional care maangti hai.",
+            "examples": [
+              {
+                "question": "Why should an untrained student not approach an active electrical hazard?",
+                "solution": "They may become another casualty; trained responders must make the scene safe.",
+                "solutionHi": "Live hazard approach unsafe, qualified help zaroori.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Plant layout and its types",
+            "summary": "Plant layout arranges equipment, workstations and material flow.",
+            "summaryHi": "Factory map optimize karna plant layout. Assembly line product layout, similar machines grouped process layout, ship-type large product fixed position, families cells.",
+            "english": "Plant layout arranges equipment, workstations and material flow. Product layout follows sequential operations for high-volume standardized products; process layout groups similar machines for varied jobs; fixed-position layout keeps large product stationary; cellular layout groups resources for product families. Objectives include flow, safety, flexibility and space use.\n\nProduct layout follows operation order; process layout groups similar machines; fixed-position layout keeps the product stationary; cellular layout groups related processes for part families. Compare by material movement, flexibility and production volume.",
+            "hinglish": "Factory map optimize karna plant layout. Assembly line product layout, similar machines grouped process layout, ship-type large product fixed position, families cells. Volume-variety decide.\n\nProduct layout sequence follow karta, process layout same machines group karta, fixed position mein product stationary, cellular mein related operations ki cells. Volume, movement aur flexibility compare karo.",
+            "examples": [
+              {
+                "question": "Which layout suits a standardized high-volume assembly line?",
+                "solution": "Product layout.",
+                "solutionHi": "Operations sequence fixed, product layout.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "table": [
+              [
+                "Layout",
+                "Example",
+                "Main trade-off"
+              ],
+              [
+                "Product",
+                "Assembly line",
+                "High volume, low flexibility"
+              ],
+              [
+                "Process",
+                "Job shop",
+                "Flexible, more movement"
+              ],
+              [
+                "Fixed position",
+                "Large construction",
+                "Resources move to product"
+              ],
+              [
+                "Cellular",
+                "Part families",
+                "Grouping effort"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "title": "Forming, Carpentry and Fitting",
+        "chapters": [
+          {
+            "title": "Hot and cold working",
+            "summary": "Metal forming changes shape by plastic deformation.",
+            "summaryHi": "Hot vs cold ka criterion room temperature nahi, recrystallization temperature hai. Hot mein grains renew aur force lower; cold mein strain hardening, strength increase but ductility lower.",
+            "english": "Metal forming changes shape by plastic deformation. Hot working occurs above recrystallization temperature, allowing recovery and lower flow stress; cold working below it increases work hardening, often improving surface finish and dimensional accuracy. Hot work can produce scale; cold work needs higher forces and may reduce ductility.\n\nRecrystallization forms new relatively strain-free grains. Hot working occurs above recrystallization temperature, generally with lower deformation force and oxidation risk. Cold working occurs below it; work hardening can increase strength and reduce ductility.",
+            "hinglish": "Hot vs cold ka criterion room temperature nahi, recrystallization temperature hai. Hot mein grains renew aur force lower; cold mein strain hardening, strength increase but ductility lower.\n\nRecrystallization mein new strain-free grains form hote hain. Hot working recrystallization temperature se above, cold below. Hot mein lower force, oxidation possible; cold mein work hardening aur better surface finish possible.",
+            "examples": [
+              {
+                "question": "Why does cold working usually increase strength?",
+                "solution": "Dislocation density increases and motion becomes harder.",
+                "solutionHi": "Dislocations ek dusre ka motion block karte hain.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Rolling, extrusion, forging and drawing",
+            "summary": "Rolling compresses material between rolls to reduce thickness; extrusion conceptually forces material through a die for a constant cross-section; forging shapes by compressive deformation; drawing pulls material through a die to reduce cross-section.",
+            "summaryHi": "Rolling sheets, extrusion long profiles, forging compressive shape, drawing reduced rods/wires. Extrusion push concept, drawing pull.",
+            "english": "Rolling compresses material between rolls to reduce thickness; extrusion conceptually forces material through a die for a constant cross-section; forging shapes by compressive deformation; drawing pulls material through a die to reduce cross-section. Compare force type, typical product and grain flow. Practical metal forming requires industrial equipment and supervision.",
+            "hinglish": "Rolling sheets, extrusion long profiles, forging compressive shape, drawing reduced rods/wires. Extrusion push concept, drawing pull. Exam mein principle-product comparison useful hai.",
+            "examples": [
+              {
+                "question": "Which processes are typical for sheets and constant-section profiles?",
+                "solution": "Rolling for sheets; extrusion for profiles.",
+                "solutionHi": "Rolling thickness reduce, extrusion uniform profile.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Wire drawing and spinning",
+            "summary": "Wire drawing reduces cross-section by tensile passage through a die, with deformation resistance and possible work hardening.",
+            "summaryHi": "Wire drawing se diameter reduce; spinning sheet ko rotationally symmetric shape deta hai. Dono material deformation se shape banate hain.",
+            "english": "Wire drawing reduces cross-section by tensile passage through a die, with deformation resistance and possible work hardening. Metal spinning forms axisymmetric sheet shapes against a rotating form using localized deformation.\n\nBoth are forming rather than cutting processes. Actual machine operation is outside these conceptual notes.",
+            "hinglish": "Wire drawing se diameter reduce; spinning sheet ko rotationally symmetric shape deta hai. Dono material deformation se shape banate hain.",
+            "examples": [
+              {
+                "question": "Which process is associated with axisymmetric hollow shapes?",
+                "solution": "Metal spinning.",
+                "solutionHi": "Rotational symmetry spinning ka typical output.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Sheet metal operations",
+            "summary": "Sheet metal processing includes shearing/cutting, bending and drawing/forming.",
+            "summaryHi": "Thin sheet ko cut, bend ya form karte hain. Bending ke baad elastic recovery se angle change = springback.",
+            "english": "Sheet metal processing includes shearing/cutting, bending and drawing/forming. Cutting separates material along a boundary; bending produces angular deformation; deep drawing forms cup-like geometry.\n\nElastic springback can alter final angle after unloading. Tool design and material ductility influence defects.",
+            "hinglish": "Thin sheet ko cut, bend ya form karte hain. Bending ke baad elastic recovery se angle change = springback. Deep drawing sheet ko hollow shape deta hai.",
+            "examples": [
+              {
+                "question": "What is springback?",
+                "solution": "Elastic recovery after unloading changes the formed shape.",
+                "solutionHi": "Load hataane par thoda shape wapas recover.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Shearing, punching, blanking, piercing and bending",
+            "summary": "Shearing separates sheet by shear deformation.",
+            "summaryHi": "Blanking mein cut-out piece useful; punching mein hole useful. Piercing hole formation.",
+            "english": "Shearing separates sheet by shear deformation. In blanking the removed piece is desired product; in punching/piercing the hole is the desired feature and removed slug is usually scrap.\n\nBending changes angle without intentionally separating material. These definitions distinguish output geometry and deformation mode.",
+            "hinglish": "Blanking mein cut-out piece useful; punching mein hole useful. Piercing hole formation. Bending mein sheet tootna intended nahi, angle change.",
+            "examples": [
+              {
+                "question": "For a round metal disk cut from sheet, which operation names the disk as product?",
+                "solution": "Blanking.",
+                "solutionHi": "Removed disk product hai, blanking.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "mnemonic": "Blank is product; punched hole is feature."
+          },
+          {
+            "title": "Timber properties, types and defects",
+            "summary": "Timber is anisotropic, with properties differing along and across grain.",
+            "summaryHi": "Wood grain direction se strength change. Hardwood/softwood species classification, always hard/soft nahi.",
+            "english": "Timber is anisotropic, with properties differing along and across grain. Hardwood and softwood are botanical categories, not guaranteed hardness rankings.\n\nMoisture affects dimensions and strength; seasoning controls moisture. Defects include knots, checks, splits, warping and biological decay, influencing usability.",
+            "hinglish": "Wood grain direction se strength change. Hardwood/softwood species classification, always hard/soft nahi.\n\nMoisture shrinkage/warping cause. Knots grain disrupt kar sakte hain.",
+            "examples": [
+              {
+                "question": "Why does grain direction matter?",
+                "solution": "Wood is anisotropic; mechanical properties vary with direction.",
+                "solutionHi": "Along/across grain strength different.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Carpentry tools and operations",
+            "summary": "Carpentry shapes and joins timber.",
+            "summaryHi": "Tool ka function yaad karo: measure, mark, cut, shape, hold. Joints wooden members connect karte hain.",
+            "english": "Carpentry shapes and joins timber. Tool categories include measuring/marking (rule, square), cutting (saw), shaping (plane, chisel) and holding devices.\n\nJoints such as butt, lap and mortise-and-tenon transfer loads differently. Learn purpose and diagrams; practical sharp-tool use requires trained supervision.",
+            "hinglish": "Tool ka function yaad karo: measure, mark, cut, shape, hold. Joints wooden members connect karte hain. Exam diagrams mein joint geometry aur purpose important.",
+            "examples": [
+              {
+                "question": "Which instrument checks a right angle in carpentry?",
+                "solution": "Try square.",
+                "solutionHi": "Try square 90° check karta hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Fitting tools and operations",
+            "summary": "Fitting refers to finishing and assembling components to required dimensional fit.",
+            "summaryHi": "Fitting ka goal accurate size/assembly. Measurement check, marking reference, finishing dimensions refine.",
+            "english": "Fitting refers to finishing and assembling components to required dimensional fit. Measuring tools include calipers and micrometers; marking tools establish reference geometry; files conceptually remove small material amounts; holding tools secure work. Fits may be clearance, transition or interference depending on size tolerance.",
+            "hinglish": "Fitting ka goal accurate size/assembly. Measurement check, marking reference, finishing dimensions refine.\n\nClearance fit gap, interference tight, transition either. Actual sharp-tool operation supervised.",
+            "examples": [
+              {
+                "question": "Which fit permits guaranteed positive clearance?",
+                "solution": "Clearance fit, within specified tolerance limits.",
+                "solutionHi": "Hole minimum shaft maximum se bada.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Glass cutting",
+            "summary": "Glass is brittle and fractures by crack propagation.",
+            "summaryHi": "Glass plastic bend nahi karta, cracks propagate. Surface defect fracture path influence kar sakta hai.",
+            "english": "Glass is brittle and fractures by crack propagation. Conceptually, controlled surface scoring localizes fracture along a desired boundary, while edge quality and residual stresses matter.\n\nTempered glass behaves differently and is not treated like ordinary annealed sheet. Actual cutting is hazardous and requires trained personnel.",
+            "hinglish": "Glass plastic bend nahi karta, cracks propagate. Surface defect fracture path influence kar sakta hai.\n\nTempered aur ordinary glass alag. Exam mein brittle-fracture principle samjho, practical cutting trained lab only.",
+            "examples": [
+              {
+                "question": "Why is glass sensitive to surface flaws?",
+                "solution": "Stress concentrates at crack tips, facilitating brittle fracture.",
+                "solutionHi": "Crack tip par stress concentration.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "title": "Casting and Machine Tools",
+        "chapters": [
+          {
+            "title": "Casting fundamentals and processes",
+            "summary": "Casting forms a solid part by solidification of material in a mold cavity.",
+            "summaryHi": "Casting mein cavity ki shape final solid ko define karti hai. Sand mold expendable, permanent mold reusable.",
+            "english": "Casting forms a solid part by solidification of material in a mold cavity. Broad stages are mold preparation, filling, solidification, removal and inspection in industrial settings.\n\nSand, permanent-mold and investment casting differ in mold material, accuracy and production economics. Shrinkage, porosity and solidification affect quality.",
+            "hinglish": "Casting mein cavity ki shape final solid ko define karti hai. Sand mold expendable, permanent mold reusable.\n\nSolidification shrinkage aur trapped gas defects create kar sakte hain. Industrial process theory only.",
+            "examples": [
+              {
+                "question": "Why is casting useful for complex shapes?",
+                "solution": "Mold cavities can reproduce internal/external geometry that may be difficult to machine.",
+                "solutionHi": "Mold shape complex features represent kar sakti hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Mold geometry",
+              "Industrial filling",
+              "Solidification",
+              "Part inspection"
+            ]
+          },
+          {
+            "title": "Patterns and pattern allowances",
+            "summary": "A pattern represents the desired casting geometry while accounting for process differences.",
+            "summaryHi": "Pattern exact final part copy nahi. Cooling contraction, finishing material, mold removal draft aur distortion consider.",
+            "english": "A pattern represents the desired casting geometry while accounting for process differences. Shrinkage allowance compensates for dimensional contraction, machining allowance provides material for finishing, draft facilitates pattern removal, distortion allowance anticipates warping and shake allowance may account for mold enlargement. Allowances depend on material/process.\n\nAllowances include shrinkage (cooling contraction), machining (extra stock), draft (pattern withdrawal), distortion (shape compensation), and rapping (mould enlargement compensation). A pattern is not necessarily identical in dimensions to finished part.",
+            "hinglish": "Pattern exact final part copy nahi. Cooling contraction, finishing material, mold removal draft aur distortion consider. Allowance sign reason ke saath samjho.\n\nPattern exact finished product size hona zaroori nahi. Shrinkage cooling ke liye, machining extra material, draft withdrawal, distortion shape compensation, rapping mould enlargement compensate karta hai.",
+            "examples": [
+              {
+                "question": "Why is machining allowance provided?",
+                "solution": "To leave stock for later dimensional/surface finishing.",
+                "solutionHi": "Final precision ke liye extra material.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Moulding sand and its properties",
+            "summary": "Molding sand must retain cavity shape yet permit gas escape and release of casting.",
+            "summaryHi": "Sand ko shape hold, heat tolerate aur gases escape allow karna hai. Strength too low cavity collapse; permeability low gas defects.",
+            "english": "Molding sand must retain cavity shape yet permit gas escape and release of casting. Properties include refractoriness (heat resistance), permeability (gas passage), strength/cohesiveness, flowability and collapsibility.\n\nMoisture/binder balance influences these properties. Foundry preparation is a supervised industrial activity.",
+            "hinglish": "Sand ko shape hold, heat tolerate aur gases escape allow karna hai. Strength too low cavity collapse; permeability low gas defects. Collapsibility solidification contraction accommodate karti hai.",
+            "examples": [
+              {
+                "question": "Which property helps gases leave a mold?",
+                "solution": "Permeability.",
+                "solutionHi": "Pores se gas pass.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Gating systems and risers",
+            "summary": "A gating system conceptually guides molten material to a mold cavity; terms include pouring basin, sprue, runner and ingate.",
+            "summaryHi": "Gating delivery path, riser extra feed reservoir. Dono same role nahi: gating cavity fill, riser solidification contraction compensate.",
+            "english": "A gating system conceptually guides molten material to a mold cavity; terms include pouring basin, sprue, runner and ingate. A riser is a feed reservoir intended to compensate solidification shrinkage.\n\nGating controls flow-related defects; risers address feeding. Design and handling hot metal are professional foundry tasks.",
+            "hinglish": "Gating delivery path, riser extra feed reservoir. Dono same role nahi: gating cavity fill, riser solidification contraction compensate. Labelled conceptual flow exam mein useful.",
+            "examples": [
+              {
+                "question": "What is the main function of a riser?",
+                "solution": "Feed material during solidification shrinkage.",
+                "solutionHi": "Shrinkage ke void reduce karne ke liye feed.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Metal melting and cupola furnace",
+            "summary": "A cupola is a vertical shaft furnace historically used for melting cast iron.",
+            "summaryHi": "Cupola vertical furnace, cast iron melting context. Upper charge heating, lower melting/collection zones.",
+            "english": "A cupola is a vertical shaft furnace historically used for melting cast iron. Conceptual zones include charge preheating, melting and lower collection, with combustion air and exhaust paths.\n\nIt is valued for continuous foundry melting but presents emissions, thermal and safety challenges. No furnace operation instructions are included.",
+            "hinglish": "Cupola vertical furnace, cast iron melting context. Upper charge heating, lower melting/collection zones. Diagram mein functional zones label karo, actual hot-metal work professionals only.",
+            "examples": [
+              {
+                "question": "What is a traditional cupola furnace mainly associated with?",
+                "solution": "Foundry melting of cast iron.",
+                "solutionHi": "Cast iron foundry melting.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Casting defects and remedies",
+            "summary": "Common defects are blowholes/porosity from gas, shrinkage cavities from inadequate feeding, cold shuts from incomplete fusion of flow fronts, misruns from incomplete filling and inclusions from foreign material.",
+            "summaryHi": "Porosity gas holes, shrinkage material contraction, misrun incomplete shape, cold shut flow fronts fuse nahi. Remedy root cause ke according, blindly ek parameter change nahi.",
+            "english": "Common defects are blowholes/porosity from gas, shrinkage cavities from inadequate feeding, cold shuts from incomplete fusion of flow fronts, misruns from incomplete filling and inclusions from foreign material. Prevention principles address gas control, sound feeding, suitable flow/thermal design and cleanliness. Diagnosis needs evidence; multiple causes may coexist.",
+            "hinglish": "Porosity gas holes, shrinkage material contraction, misrun incomplete shape, cold shut flow fronts fuse nahi. Remedy root cause ke according, blindly ek parameter change nahi.",
+            "examples": [
+              {
+                "question": "Differentiate misrun and cold shut.",
+                "solution": "Misrun is incomplete filling; cold shut is a seam from poorly joined flow fronts.",
+                "solutionHi": "Ek cavity incomplete, doosre mein meeting fronts seam.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Plastic moulding",
+            "summary": "Polymer molding forms polymer products using mold geometry.",
+            "summaryHi": "Plastic products ke shape ke hisaab se method: injection complex parts, blow hollow bottles, extrusion continuous pipe/profile. Thermoplastic remelt concept, thermoset cure permanent network.",
+            "english": "Polymer molding forms polymer products using mold geometry. Injection molding fills a cavity and solidifies; compression molding shapes material under pressure; blow molding creates hollow parts; extrusion produces continuous sections.\n\nThermoplastics can soften repeatedly, while thermosets cure into networks. Process choice depends on material and geometry.",
+            "hinglish": "Plastic products ke shape ke hisaab se method: injection complex parts, blow hollow bottles, extrusion continuous pipe/profile. Thermoplastic remelt concept, thermoset cure permanent network.",
+            "examples": [
+              {
+                "question": "Which molding family is commonly used for hollow bottles?",
+                "solution": "Blow molding.",
+                "solutionHi": "Hollow geometry blow molding ka typical use.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Lathe machine and its operations",
+            "summary": "A lathe is a machine tool in which the workpiece rotates relative to a cutting tool.",
+            "summaryHi": "Lathe mein workpiece rotate, tool relative motion se material remove. Bed support, headstock rotation, tailstock support, carriage tool positioning.",
+            "english": "A lathe is a machine tool in which the workpiece rotates relative to a cutting tool. Main assemblies include bed, headstock, tailstock and carriage; conceptual operations include turning, facing and threading.\n\nIt produces rotationally symmetric features. Rotating machinery is hazardous and must be operated only by trained people under appropriate supervision.",
+            "hinglish": "Lathe mein workpiece rotate, tool relative motion se material remove. Bed support, headstock rotation, tailstock support, carriage tool positioning. Exam principle and parts, practical operation nahi.",
+            "examples": [
+              {
+                "question": "Why is a lathe suitable for cylindrical geometry?",
+                "solution": "Rotating workpiece provides rotational symmetry for machining.",
+                "solutionHi": "Rotation axis ke around uniform profile.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Turning, facing and thread cutting",
+            "summary": "Turning conceptually reduces external diameter along the axis; facing creates a flat end surface perpendicular to axis; threading creates a helical feature with a specified pitch.",
+            "summaryHi": "Turning side cylinder, facing end face, thread helical groove. Difference final geometry aur tool-motion concept se samjho.",
+            "english": "Turning conceptually reduces external diameter along the axis; facing creates a flat end surface perpendicular to axis; threading creates a helical feature with a specified pitch. All are distinct geometry-generation operations on suitable machine tools. Dimensional accuracy depends on machine and process control.",
+            "hinglish": "Turning side cylinder, facing end face, thread helical groove. Difference final geometry aur tool-motion concept se samjho. Actual machine setup supervised training only.",
+            "examples": [
+              {
+                "question": "Which operation creates a flat end face?",
+                "solution": "Facing.",
+                "solutionHi": "End face flatten karna facing.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "CNC machining",
+            "summary": "Computer numerical control uses programmed coordinate/motion commands and machine control systems to produce parts.",
+            "summaryHi": "CNC mein computer programmed motion control karta hai. CAD shape, CAM path, controller motion, inspection quality.",
+            "english": "Computer numerical control uses programmed coordinate/motion commands and machine control systems to produce parts. CAD defines geometry, CAM may generate a toolpath, controller coordinates actuators and feedback, and inspection verifies output. Benefits include repeatability and complex paths; programming errors or setup faults remain risks.\n\nCAD defines geometry, CAM generates manufacturing representations and CNC controller coordinates machine motion. Feedback and quality inspection support repeatability. Applications include industrial automation, robotics and embedded systems.",
+            "hinglish": "CNC mein computer programmed motion control karta hai. CAD shape, CAM path, controller motion, inspection quality. Automation ka matlab error impossible nahi.\n\nCAD geometry define karta, CAM manufacturing information banata, CNC controller machine movements coordinate karta. Feedback aur inspection repeatability improve karte hain. Robotics aur embedded systems se connection.",
+            "examples": [
+              {
+                "question": "What is the difference between CAD and CAM?",
+                "solution": "CAD models the design; CAM plans manufacturing-related operations/toolpaths.",
+                "solutionHi": "CAD design, CAM manufacturing plan.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "CAD model",
+              "CAM planning",
+              "CNC controller",
+              "Motion and feedback",
+              "Inspection"
+            ]
+          },
+          {
+            "title": "Shaper and planer machines",
+            "summary": "A shaper generates flat surfaces with reciprocating tool motion relative to a generally stationary workpiece.",
+            "summaryHi": "Shaper mein tool reciprocate, planer mein workpiece table reciprocate. Large jobs ke liye planer historically suitable.",
+            "english": "A shaper generates flat surfaces with reciprocating tool motion relative to a generally stationary workpiece. A planer uses a reciprocating worktable carrying the workpiece relative to tools, suitable historically for larger work. Both use intermittent cutting and differ from milling's rotary cutter concept.",
+            "hinglish": "Shaper mein tool reciprocate, planer mein workpiece table reciprocate. Large jobs ke liye planer historically suitable. Main distinction moving member.",
+            "examples": [
+              {
+                "question": "Which machine has a reciprocating worktable as its defining feature?",
+                "solution": "Planer.",
+                "solutionHi": "Planer workpiece table move karta hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "title": "Joining and Welding",
+        "chapters": [
+          {
+            "title": "Classification of welding processes",
+            "summary": "Welding creates a permanent joint by coalescence of materials, using heat, pressure or both, with or without filler.",
+            "summaryHi": "Welding permanent joining. Fusion mein local melt, solid-state mein bulk melt nahi.",
+            "english": "Welding creates a permanent joint by coalescence of materials, using heat, pressure or both, with or without filler. Fusion welding involves local melting; solid-state welding does not require bulk melting.\n\nCompare gas, arc, resistance and solid-state categories by energy/joining principle. Real welding involves severe heat, radiation and fume hazards.",
+            "hinglish": "Welding permanent joining. Fusion mein local melt, solid-state mein bulk melt nahi.\n\nGas/arc/resistance energy mechanism categories. Exam classification theory, equipment operation trained professionals only.",
+            "examples": [
+              {
+                "question": "Does every welding process require molten base metal?",
+                "solution": "No; solid-state processes join without bulk melting.",
+                "solutionHi": "Solid-state welding mein bulk melting necessary nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Gas welding",
+            "summary": "Gas welding uses heat from a combustion flame to form a fusion joint.",
+            "summaryHi": "Gas flame heat se metal fusion concept. Heat affected zone aur filler role samjho.",
+            "english": "Gas welding uses heat from a combustion flame to form a fusion joint. Its conceptual components are fuel/oxidizer supply, flame source and joint region; filler may be used depending on process.\n\nIt is associated with portable heat sources and relatively slower localized heat compared with many arc processes. Gas-cylinder and flame operations are hazardous.",
+            "hinglish": "Gas flame heat se metal fusion concept. Heat affected zone aur filler role samjho. Cylinder, flame settings ya practical setup trained supervision ke bina nahi.",
+            "examples": [
+              {
+                "question": "What is the energy source in gas welding?",
+                "solution": "Chemical combustion heat.",
+                "solutionHi": "Combustion flame thermal energy.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Resistance welding",
+            "summary": "Resistance welding uses electrical resistance heating at contacting parts and mechanical pressure to create a joint.",
+            "summaryHi": "Contact region mein resistance heating aur pressure se join. I²Rt heating relation conceptually explain karta hai.",
+            "english": "Resistance welding uses electrical resistance heating at contacting parts and mechanical pressure to create a joint. Joule heating scales conceptually with I²Rt, where R is effective resistance and t duration; heat distribution is more complex in practice.\n\nIt is widely used in sheet-metal production. No operational settings are provided.",
+            "hinglish": "Contact region mein resistance heating aur pressure se join. I²Rt heating relation conceptually explain karta hai. Actual equipment high current/force hazards rakhta hai.",
+            "examples": [
+              {
+                "question": "Why is resistance welding associated with localized joint heating?",
+                "solution": "Electrical resistance at the interface contributes to heat generation.",
+                "solutionHi": "Contact resistance heat localize kar sakti hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "formula": "Q\\approx I^2Rt"
+          },
+          {
+            "title": "Spot and seam welding",
+            "summary": "Spot welding creates localized discrete joints, commonly represented as separate nuggets.",
+            "summaryHi": "Spot dots jaisa, seam continuous line jaisa. Dono resistance welding family.",
+            "english": "Spot welding creates localized discrete joints, commonly represented as separate nuggets. Seam welding creates a succession of overlapping or closely spaced joints along a seam, conceptually using rolling contact in common equipment. Spot suits discrete sheet attachment; seam can support continuous joint requirements depending on design.",
+            "hinglish": "Spot dots jaisa, seam continuous line jaisa. Dono resistance welding family. Application joint continuity requirement par depend.",
+            "examples": [
+              {
+                "question": "Which is more associated with a continuous seam?",
+                "solution": "Seam welding.",
+                "solutionHi": "Overlapping joint regions continuous seam bana sakte hain.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Arc welding",
+            "summary": "Arc welding uses heat from an electrical arc to form a fusion joint.",
+            "summaryHi": "Electric arc heat source. Consumable electrode filler contribute, nonconsumable mainly arc maintain.",
+            "english": "Arc welding uses heat from an electrical arc to form a fusion joint. Some variants use consumable electrodes that add filler; others use nonconsumable electrodes and separate filler if needed.\n\nShielding protects molten region from atmosphere. Arc radiation, electricity and fumes make practical welding a trained task.",
+            "hinglish": "Electric arc heat source. Consumable electrode filler contribute, nonconsumable mainly arc maintain.\n\nShielding contamination reduce. Real arc welding safety-critical hai.",
+            "examples": [
+              {
+                "question": "What is shielding intended to do?",
+                "solution": "Limit atmospheric contamination of weld region.",
+                "solutionHi": "Oxygen/nitrogen interaction control.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "TIG and MIG welding",
+            "summary": "TIG (GTAW) uses a nonconsumable tungsten electrode with shielding gas; filler, when needed, is separate.",
+            "summaryHi": "TIG tungsten nonconsumable; MIG wire consumable. TIG precision, MIG productivity typical, exact choice material/application par.",
+            "english": "TIG (GTAW) uses a nonconsumable tungsten electrode with shielding gas; filler, when needed, is separate. MIG (GMAW in inert shielding usage) uses a continuously supplied consumable wire electrode; active-gas variants are often called MAG.\n\nTIG is associated with precise control, GMAW with productivity. These are process comparisons only.\n\nTIG/GTAW uses a nonconsumable tungsten electrode; MIG/GMAW uses a consumable wire electrode. TIG is often suited to precise work; GMAW can offer higher deposition. These are theoretical comparisons; welding requires trained supervision.",
+            "hinglish": "TIG tungsten nonconsumable; MIG wire consumable. TIG precision, MIG productivity typical, exact choice material/application par. Practical parameters or setup not covered.\n\nTIG mein tungsten electrode non-consumable; MIG mein wire consumable. TIG precision ke liye, MIG higher deposition ke liye useful. Actual welding trained supervision mein hi.",
+            "examples": [
+              {
+                "question": "Which has a consumable wire electrode?",
+                "solution": "MIG/GMAW.",
+                "solutionHi": "MIG wire electrode filler bhi banta hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "table": [
+              [
+                "Feature",
+                "TIG / GTAW",
+                "MIG / GMAW"
+              ],
+              [
+                "Electrode",
+                "Nonconsumable tungsten",
+                "Consumable wire"
+              ],
+              [
+                "Filler",
+                "May be separate",
+                "Electrode provides filler"
+              ],
+              [
+                "Typical advantage",
+                "Precision",
+                "Deposition rate"
+              ]
+            ]
+          },
+          {
+            "title": "Welding equipment",
+            "summary": "Conceptual equipment categories are energy source, electrode/torch or joining head, workholding, shielding system where applicable, controls and protective/extraction systems.",
+            "summaryHi": "Welding system ko functional blocks mein samjho: energy, joining head, work support, shielding, control aur safety. Har process same equipment nahi.",
+            "english": "Conceptual equipment categories are energy source, electrode/torch or joining head, workholding, shielding system where applicable, controls and protective/extraction systems. Different processes use different combinations. PPE and engineering controls address radiation, heat, fumes and electricity; actual selection and operation require qualified professionals.",
+            "hinglish": "Welding system ko functional blocks mein samjho: energy, joining head, work support, shielding, control aur safety. Har process same equipment nahi.",
+            "examples": [
+              {
+                "question": "Why is local fume extraction an engineering control?",
+                "solution": "It reduces exposure by capturing contaminants near their source.",
+                "solutionHi": "Fumes source ke paas remove, exposure control.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Welding defects and remedies",
+            "summary": "Defects include porosity, cracks, lack of fusion, incomplete penetration, undercut and distortion.",
+            "summaryHi": "Porosity gas holes, lack of fusion bonding incomplete, undercut edge groove, distortion heat shrinkage. Defect identify aur root cause explain karo; physical repair qualified procedure se.",
+            "english": "Defects include porosity, cracks, lack of fusion, incomplete penetration, undercut and distortion. Causes may involve contamination, thermal stress, joint geometry or process instability.\n\nPrevention principles are appropriate qualified process design, clean materials, inspection and controlled thermal conditions. Cracks are particularly serious; repairs need qualified procedures.",
+            "hinglish": "Porosity gas holes, lack of fusion bonding incomplete, undercut edge groove, distortion heat shrinkage. Defect identify aur root cause explain karo; physical repair qualified procedure se.",
+            "examples": [
+              {
+                "question": "Which defect describes failure of adjoining regions to fuse?",
+                "solution": "Lack of fusion.",
+                "solutionHi": "Adjacent metal properly coalesce nahi hua.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Soldering and brazing",
+            "summary": "Both join using a molten filler with base materials generally not melted.",
+            "summaryHi": "Base metal generally solid rehta, filler melt karke joint. Brazing filler liquidus higher, soldering lower.",
+            "english": "Both join using a molten filler with base materials generally not melted. The conventional classification separates soldering below about 450°C filler liquidus and brazing above it.\n\nCapillary action often distributes filler in suitable joints. Soldering is common in electronics; brazing in stronger metal-joint applications depending on design. Practical hot-work instructions are excluded.",
+            "hinglish": "Base metal generally solid rehta, filler melt karke joint. Brazing filler liquidus higher, soldering lower.\n\nWelding fusion se different. Heat and fumes risk, supervised only.",
+            "examples": [
+              {
+                "question": "What distinguishes soldering and brazing conventionally?",
+                "solution": "Filler liquidus around 450°C threshold; soldering below, brazing above.",
+                "solutionHi": "Filler melting temperature category, base melt nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uhv",
+    "title": "Universal Human Values",
+    "code": "25HSMC-UHV-101H",
+    "semester": 1,
+    "description": "Topic-wise bilingual engineering notes • MDU H-Scheme recovered first-year syllabus. Semester allocation varies by branch.",
+    "units": [
+      {
+        "id": "u1",
+        "title": "Value Education and Human Aspirations",
+        "chapters": [
+          {
+            "title": "Understanding and need for value education",
+            "summary": "In the UHV framework, value education supports understanding what is worthwhile and how actions contribute to mutual happiness and fulfillment.",
+            "summaryHi": "Skill batati hai kaise kaam karein; values batati hain kaunsa kaam aur kis tarah meaningful hai. UHV mein apne decisions verify karna, blind memorization nahi.",
+            "english": "In the UHV framework, value education supports understanding what is worthwhile and how actions contribute to mutual happiness and fulfillment. Technical skill answers how to achieve a goal; values help evaluate whether the goal and means are appropriate. It emphasizes self-exploration rather than forced belief.",
+            "hinglish": "Skill batati hai kaise kaam karein; values batati hain kaunsa kaam aur kis tarah meaningful hai. UHV mein apne decisions verify karna, blind memorization nahi.",
+            "examples": [
+              {
+                "question": "A software engineer can build a feature that misleads users. What value question arises?",
+                "solution": "Whether the design respects users' understanding, autonomy and well-being, not merely whether it works.",
+                "solutionHi": "Feature technically works, but users ko mislead karna right hai ya nahi evaluate karo.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Basic guidelines of value education",
+            "summary": "The UHV syllabus commonly describes value education as universal, rational, naturally acceptable, verifiable through experience, all-encompassing and conducive to harmony.",
+            "summaryHi": "UHV guidelines: universal, rational, naturally acceptable, experiential verification, all-encompassing, harmony. Teacher ne bola isliye accept nahi; reason aur experience se examine karo.",
+            "english": "The UHV syllabus commonly describes value education as universal, rational, naturally acceptable, verifiable through experience, all-encompassing and conducive to harmony. These are course-framework criteria for inquiry, not assertions that every individual automatically agrees. Use reason and observation to evaluate proposals.",
+            "hinglish": "UHV guidelines: universal, rational, naturally acceptable, experiential verification, all-encompassing, harmony. Teacher ne bola isliye accept nahi; reason aur experience se examine karo.",
+            "examples": [
+              {
+                "question": "Why is rationality important?",
+                "solution": "It permits questioning and evaluating claims rather than accepting authority alone.",
+                "solutionHi": "Logic se verify, blind belief nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Self-exploration",
+            "summary": "Self-exploration in UHV is examining one's desires, assumptions, intentions and actions against natural acceptance and lived experience.",
+            "summaryHi": "Apne thoughts ko observe karo: main kya chahta, kyun, action se kya result? Proposal ko reason aur experience se test.",
+            "english": "Self-exploration in UHV is examining one's desires, assumptions, intentions and actions against natural acceptance and lived experience. A proposal is considered, tested in relationships and reflected upon. It aims at greater clarity and consistency, not suppressing questions or imposing someone else's views.",
+            "hinglish": "Apne thoughts ko observe karo: main kya chahta, kyun, action se kya result? Proposal ko reason aur experience se test. Self-exploration self-judgment nahi, clarity ka process.",
+            "examples": [
+              {
+                "question": "Give an example involving teamwork.",
+                "solution": "Consider whether sharing credit feels appropriate, act fairly, and reflect on the effect on collaboration.",
+                "solutionHi": "Credit fairly share karke relationship impact observe karo.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Examine proposal",
+              "Reflect on natural acceptance",
+              "Test in appropriate experience",
+              "Review and refine understanding"
+            ]
+          },
+          {
+            "title": "Natural acceptance",
+            "summary": "Natural acceptance is a UHV term for proposed inner recognition of what is fundamentally desirable, such as mutual respect, when examined without pressure or conditioning.",
+            "summaryHi": "Temporary liking aur deeper acceptance alag. Peer pressure se agree karna natural acceptance nahi necessarily.",
+            "english": "Natural acceptance is a UHV term for proposed inner recognition of what is fundamentally desirable, such as mutual respect, when examined without pressure or conditioning. It is distinguished from momentary liking, habit and social pressure. The course asks learners to explore and validate it; individuals may need reflection and context.",
+            "hinglish": "Temporary liking aur deeper acceptance alag. Peer pressure se agree karna natural acceptance nahi necessarily. Apne andar calmly evaluate karo, experience se check.",
+            "examples": [
+              {
+                "question": "Contrast liking praise with accepting mutual respect.",
+                "solution": "Praise may be a preference; mutual respect is a proposed relationship value to examine.",
+                "solutionHi": "Praise momentary preference; respect deeper relationship principle.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Experiential validation",
+            "summary": "Experiential validation tests a proposal against actual living and interactions.",
+            "summaryHi": "Sirf theory nahi, experience se check. Trust/respect practice ka impact observe.",
+            "english": "Experiential validation tests a proposal against actual living and interactions. In UHV it complements natural acceptance: examine a principle, apply it in appropriate circumstances, observe outcomes and revise understanding. One anecdote is not proof of universal truth; reflection should include context and effects on others.",
+            "hinglish": "Sirf theory nahi, experience se check. Trust/respect practice ka impact observe. Ek incident se sab people ke liye conclusion nahi; context consider.",
+            "examples": [
+              {
+                "question": "How could a student validate cooperation?",
+                "solution": "Share tasks fairly, observe communication and outcomes, and reflect on whether mutual fulfillment improves.",
+                "solutionHi": "Team task share, results aur relationships observe.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Basic human aspirations",
+            "summary": "UHV proposes continuous happiness and prosperity as basic aspirations.",
+            "summaryHi": "Course ke according happiness aur prosperity basic goals. Happiness sirf temporary entertainment nahi; prosperity sirf unlimited paisa nahi, adequacy ka sense.",
+            "english": "UHV proposes continuous happiness and prosperity as basic aspirations. Happiness concerns harmony in oneself and relationships; prosperity concerns the feeling of having adequate physical facilities.\n\nThe framework distinguishes these from temporary sensory pleasure or indefinite accumulation. It invites critical exploration, not a guarantee of constant positive emotion.",
+            "hinglish": "Course ke according happiness aur prosperity basic goals. Happiness sirf temporary entertainment nahi; prosperity sirf unlimited paisa nahi, adequacy ka sense. Difficult emotions normal hain.",
+            "examples": [
+              {
+                "question": "Why is wealth alone not treated as sufficient for happiness?",
+                "solution": "Material resources address physical needs but do not automatically establish understanding or harmonious relationships.",
+                "solutionHi": "Facilities helpful, but trust/clarity automatically nahi milte.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Happiness and prosperity",
+            "summary": "Happiness in UHV is associated with harmony and fulfillment; prosperity with assessing physical needs and feeling resources are adequate.",
+            "summaryHi": "Happiness = harmony concept; prosperity = enough resources ka feeling. Dono related but same nahi.",
+            "english": "Happiness in UHV is associated with harmony and fulfillment; prosperity with assessing physical needs and feeling resources are adequate. Physical facilities are important but not identical to emotional or relational well-being. The course emphasizes right understanding, relationships and facilities in appropriate balance.\n\nThe course distinguishes inner harmony (happiness) from adequacy of physical resources (prosperity). Physical resources matter but do not alone guarantee lasting well-being. This is a philosophical teaching framework, not a universal scientific law.",
+            "hinglish": "Happiness = harmony concept; prosperity = enough resources ka feeling. Dono related but same nahi. Resources ki need assess karo; relationships aur understanding bhi important.\n\nUHV mein happiness inner harmony, prosperity needs ke liye adequate facilities ka feeling hai. Laptop useful hai, but laptop alone knowledge aur relationships guarantee nahi karta. Ye course ka philosophical framework hai.",
+            "examples": [
+              {
+                "question": "Can someone have resources but lack relational fulfillment?",
+                "solution": "Yes; adequate resources do not automatically create trust or mutual understanding.",
+                "solutionHi": "Paisa available ho sakta hai, relationship harmony separate.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Human goals and priorities",
+            "summary": "UHV proposes right understanding, fulfilling relationships and adequate physical facilities as key dimensions of human fulfillment.",
+            "summaryHi": "Pehle samjho kya right/needed, phir relationships aur facilities ko accordingly manage. Resources important hain but sole goal nahi.",
+            "english": "UHV proposes right understanding, fulfilling relationships and adequate physical facilities as key dimensions of human fulfillment. The framework argues understanding should guide relationships and resource use rather than treating accumulation as sole goal. Priorities may be applied to decisions while recognizing circumstances differ.",
+            "hinglish": "Pehle samjho kya right/needed, phir relationships aur facilities ko accordingly manage. Resources important hain but sole goal nahi. Situations ke hisaab se practical decisions vary.",
+            "examples": [
+              {
+                "question": "In a group project, what balanced goals matter?",
+                "solution": "Learning, fair collaboration and appropriate access to tools/resources.",
+                "solutionHi": "Concept learning, fair teamwork, needed resources.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "title": "Harmony in the Human Being",
+        "chapters": [
+          {
+            "title": "Coexistence of Self and Body",
+            "summary": "UHV distinguishes the Self (I: desires, thoughts, expectations and understanding) from the physical body (material organism and physiological processes).",
+            "summaryHi": "UHV mein Self thinking/understanding ka aspect, Body physical organism. Dono interact karte hain: intention se action, body state se experience affect.",
+            "english": "UHV distinguishes the Self (I: desires, thoughts, expectations and understanding) from the physical body (material organism and physiological processes). It frames a human being as coexistence of both. This is a philosophical course model, not a replacement for neuroscience or medicine.",
+            "hinglish": "UHV mein Self thinking/understanding ka aspect, Body physical organism. Dono interact karte hain: intention se action, body state se experience affect. Isko philosophical framework ki tarah padho.",
+            "examples": [
+              {
+                "question": "Classify deciding to study and digestion within the course model.",
+                "solution": "Decision relates to Self; digestion to bodily physiology.",
+                "solutionHi": "Decision I ka activity, digestion body process.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Needs of Self and Body",
+            "summary": "Within UHV, needs of Self include understanding, trust, respect and happiness; body needs include food, water, rest and physical care.",
+            "summaryHi": "Body ko food/rest/care, Self ko understanding/respect jaise needs. Physical need amount/time se estimate hoti hai; relationship quality ko kg mein measure nahi karte.",
+            "english": "Within UHV, needs of Self include understanding, trust, respect and happiness; body needs include food, water, rest and physical care. The framework describes physical needs as quantifiable and periodic, relational needs as qualitative and ongoing. Both matter and should not be neglected.",
+            "hinglish": "Body ko food/rest/care, Self ko understanding/respect jaise needs. Physical need amount/time se estimate hoti hai; relationship quality ko kg mein measure nahi karte.",
+            "examples": [
+              {
+                "question": "Why cannot physical facilities alone fulfill every need?",
+                "solution": "They support bodily well-being but cannot substitute for all relational or cognitive needs.",
+                "solutionHi": "Food important, par trust ya understanding ka replacement nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Happiness and physical facilities",
+            "summary": "Physical facilities are material means such as shelter, tools and food that support the body and activities.",
+            "summaryHi": "Facilities means resources, happiness broader experience. Laptop study support karta hai but alone understanding/relationships guarantee nahi.",
+            "english": "Physical facilities are material means such as shelter, tools and food that support the body and activities. UHV distinguishes them from happiness, which it associates with harmony. Facilities can enable well-being but over- or under-allocation may create difficulties; the framework recommends assessing needs responsibly.",
+            "hinglish": "Facilities means resources, happiness broader experience. Laptop study support karta hai but alone understanding/relationships guarantee nahi. Resources ko purpose ke according use karo.",
+            "examples": [
+              {
+                "question": "How can a laptop be both useful and insufficient for learning?",
+                "solution": "It provides access to material; effort, understanding and support are also needed.",
+                "solutionHi": "Device tool hai; learning ke liye practice aur clarity bhi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Understanding activities of the Self",
+            "summary": "UHV describes activities of Self as desire (what one wants), thought (consideration and analysis) and expectation (evaluation/selection), collectively discussed as imagination.",
+            "summaryHi": "Desire: kya chahiye; thought: options ka analysis; expectation: kya choose/expect karte. Conditioning aur sensations influence kar sakte hain.",
+            "english": "UHV describes activities of Self as desire (what one wants), thought (consideration and analysis) and expectation (evaluation/selection), collectively discussed as imagination. Conditioning, sensations and natural acceptance may influence them. Awareness helps examine consistency between intentions and choices.",
+            "hinglish": "Desire: kya chahiye; thought: options ka analysis; expectation: kya choose/expect karte. Conditioning aur sensations influence kar sakte hain. Observe karke choices evaluate karo.",
+            "examples": [
+              {
+                "question": "Map choosing a project topic to desire, thought and expectation.",
+                "solution": "Desire to learn; compare topics in thought; select one with expected outcomes.",
+                "solutionHi": "Learn karna desire, options compare thought, choice expectation.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Harmony between Self and Body",
+            "summary": "In UHV, harmony means understanding bodily needs and guiding actions that support them while recognizing body as integral to daily life.",
+            "summaryHi": "Body ki signals aur needs ko respect karo. Study goals ke liye rest aur care bhi important.",
+            "english": "In UHV, harmony means understanding bodily needs and guiding actions that support them while recognizing body as integral to daily life. Appropriate rest, nourishment, movement and healthcare support functioning. The Self-body distinction is philosophical; psychological and physical experiences interact in complex ways.",
+            "hinglish": "Body ki signals aur needs ko respect karo. Study goals ke liye rest aur care bhi important. Self-body harmony ka matlab body ko force ya ignore karna nahi.",
+            "examples": [
+              {
+                "question": "Why is rest relevant to learning?",
+                "solution": "Rest supports attention and physical functioning, helping sustained study.",
+                "solutionHi": "Rest se attention aur functioning support hoti hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Self-regulation and health",
+            "summary": "Self-regulation (sanyam in the UHV context) refers to responsibility for nurturing, protecting and appropriately using the body.",
+            "summaryHi": "Sanyam ka matlab responsible body care, punishment nahi. Swasthya functioning/well-being.",
+            "english": "Self-regulation (sanyam in the UHV context) refers to responsibility for nurturing, protecting and appropriately using the body. Health (swasthya) concerns bodily functioning and well-being. The course emphasizes informed care and sustainable habits, with professional advice for medical concerns.",
+            "hinglish": "Sanyam ka matlab responsible body care, punishment nahi. Swasthya functioning/well-being. Sustainable routines aur zarurat par professional help important.",
+            "examples": [
+              {
+                "question": "Give a study-related example of self-regulation.",
+                "solution": "Plan manageable study blocks with sufficient rest and appropriate breaks.",
+                "solutionHi": "Study schedule mein manageable blocks, rest and breaks.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u3",
+        "title": "Harmony in Family and Society",
+        "chapters": [
+          {
+            "title": "Family as the basic unit of human interaction",
+            "summary": "UHV treats family as an important context where relationship values are learned and practiced.",
+            "summaryHi": "Family mein everyday interaction se values practice hoti hain: listening, care, responsibilities. Har family same structure nahi, mutual respect aur safety central.",
+            "english": "UHV treats family as an important context where relationship values are learned and practiced. Mutual care, communication and fair responsibility can contribute to harmony.\n\nFamilies vary in structure; respect and safety matter regardless of structure. The framework can extend to other supportive relationships.",
+            "hinglish": "Family mein everyday interaction se values practice hoti hain: listening, care, responsibilities. Har family same structure nahi, mutual respect aur safety central.",
+            "examples": [
+              {
+                "question": "How can fair responsibility support family harmony?",
+                "solution": "Shared responsibilities reduce avoidable conflict and recognize others' needs.",
+                "solutionHi": "Kaam fair share se cooperation aur respect.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Trust and respect",
+            "summary": "In UHV, trust (vishwas) means confidence in another's intention toward mutual happiness, while competence is ability to carry it out.",
+            "summaryHi": "Intention aur competence separate: someone help chahe but skill kam. Respect person ko fair evaluate karna, status se rank nahi.",
+            "english": "In UHV, trust (vishwas) means confidence in another's intention toward mutual happiness, while competence is ability to carry it out. Respect (samman) is right evaluation of a person rather than ranking solely by wealth, status or identity. Trust does not mean ignoring harmful behavior or abandoning boundaries.",
+            "hinglish": "Intention aur competence separate: someone help chahe but skill kam. Respect person ko fair evaluate karna, status se rank nahi. Trust ka matlab blind trust nahi; boundaries important.",
+            "examples": [
+              {
+                "question": "A teammate wants to help but lacks coding skill. How distinguish intention and competence?",
+                "solution": "Positive intention may coexist with limited ability; support training while checking work.",
+                "solutionHi": "Help intention positive, skill improve karni hai.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "mnemonic": "Intent ≠ competence; respect ≠ status."
+          },
+          {
+            "title": "Affection and care",
+            "summary": "Affection (sneha) in UHV denotes a feeling of relatedness; care (mamata) refers to responsibility for nurturing and protecting the body of a related person within appropriate boundaries.",
+            "summaryHi": "Affection relatedness ka feeling; care practical well-being support. Kisi ke liye concern ka meaning unke choices control karna nahi.",
+            "english": "Affection (sneha) in UHV denotes a feeling of relatedness; care (mamata) refers to responsibility for nurturing and protecting the body of a related person within appropriate boundaries. Both involve concern for well-being and differ from control. Respect consent and individual needs.",
+            "hinglish": "Affection relatedness ka feeling; care practical well-being support. Kisi ke liye concern ka meaning unke choices control karna nahi. Appropriate boundaries maintain.",
+            "examples": [
+              {
+                "question": "Give an example of care in a study group.",
+                "solution": "Respect a classmate's need for a break and help share missed material if welcome.",
+                "solutionHi": "Break respect karo, requested help do.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Guidance and reverence",
+            "summary": "Guidance (vatsalya in the course framework) supports another's right understanding and learning.",
+            "summaryHi": "Guidance kisi ko samajhne mein help, reverence excellence ka recognition. Good mentor answer impose nahi, reasoning aur independence support karta hai.",
+            "english": "Guidance (vatsalya in the course framework) supports another's right understanding and learning. Reverence (shraddha) recognizes excellence or commitment to right understanding. Neither implies unquestioning obedience; useful guidance allows questions and supports independent judgment.",
+            "hinglish": "Guidance kisi ko samajhne mein help, reverence excellence ka recognition. Good mentor answer impose nahi, reasoning aur independence support karta hai.",
+            "examples": [
+              {
+                "question": "What distinguishes guidance from coercion?",
+                "solution": "Guidance supports informed understanding and choice; coercion pressures compliance.",
+                "solutionHi": "Guide explanation deta hai, force nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Glory and gratitude",
+            "summary": "Glory (gaurav) in UHV is recognition of people who have made efforts toward excellence; gratitude (kritagyata) acknowledges contributions received from others.",
+            "summaryHi": "Glory meaningful efforts ka appreciation; gratitude jo help mili usko acknowledge. Thanks dena healthy reciprocity, but boundaries maintain.",
+            "english": "Glory (gaurav) in UHV is recognition of people who have made efforts toward excellence; gratitude (kritagyata) acknowledges contributions received from others. These values can motivate reciprocity without requiring unlimited obligation or idealization.",
+            "hinglish": "Glory meaningful efforts ka appreciation; gratitude jo help mili usko acknowledge. Thanks dena healthy reciprocity, but boundaries maintain.",
+            "examples": [
+              {
+                "question": "How can a student express gratitude academically?",
+                "solution": "Credit collaborators and acknowledge useful feedback or support.",
+                "solutionHi": "Team credit aur mentor feedback acknowledge.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Love",
+            "summary": "In UHV, love (prem) is presented as a complete value of relationship, extending a sense of relatedness and goodwill toward all human beings.",
+            "summaryHi": "Course mein love broader universal relatedness aur goodwill hai, romantic context tak limited nahi. Dignity respect karo, harmful behavior tolerate karna zaroori nahi.",
+            "english": "In UHV, love (prem) is presented as a complete value of relationship, extending a sense of relatedness and goodwill toward all human beings. It includes recognition of dignity and concern for mutual fulfillment. The concept is broader than romantic attachment and does not require accepting harmful actions.",
+            "hinglish": "Course mein love broader universal relatedness aur goodwill hai, romantic context tak limited nahi. Dignity respect karo, harmful behavior tolerate karna zaroori nahi.",
+            "examples": [
+              {
+                "question": "How can universal goodwill appear in engineering?",
+                "solution": "Design accessible, fair systems and consider effects on diverse users.",
+                "solutionHi": "Accessibility aur fairness users ke well-being ko recognize karte hain.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Justice in relationships",
+            "summary": "UHV defines justice (nyaya) through recognition of relationship values, their fulfillment, evaluation and resulting mutual happiness.",
+            "summaryHi": "Relationship mein value pehchano, fulfill karo, result evaluate. Fair contribution aur communication.",
+            "english": "UHV defines justice (nyaya) through recognition of relationship values, their fulfillment, evaluation and resulting mutual happiness. In practical terms, fairness includes transparent expectations, accountability and respect. It should not be confused with formal legal definitions alone.\n\nNine relationship values in UHV: trust, respect, affection, care, guidance, reverence, glory, gratitude and love. Justice involves recognition of values, fair fulfilment and evaluation of mutual well-being. Trust is not blind obedience; healthy boundaries matter.",
+            "hinglish": "Relationship mein value pehchano, fulfill karo, result evaluate. Fair contribution aur communication. Legal justice alag domain bhi hai; UHV interpersonal framework.\n\nNine values: trust, respect, affection, care, guidance, reverence, glory, gratitude, love. Justice = values recognize karna, fair fulfilment, outcome evaluate karna. Trust blind obedience nahi; dignity aur boundaries important.",
+            "examples": [
+              {
+                "question": "How can project credit demonstrate justice?",
+                "solution": "Recognize actual contributions and agree fairly on authorship.",
+                "solutionHi": "Actual effort ke according transparent credit.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Recognize relationship values",
+              "Fulfill through fair actions",
+              "Evaluate outcomes",
+              "Mutual fulfillment as goal"
+            ],
+            "table": [
+              [
+                "Value",
+                "Key meaning"
+              ],
+              [
+                "Trust",
+                "Confidence/reliability"
+              ],
+              [
+                "Respect",
+                "Right evaluation/dignity"
+              ],
+              [
+                "Affection",
+                "Relatedness"
+              ],
+              [
+                "Care",
+                "Well-being"
+              ],
+              [
+                "Guidance",
+                "Understanding"
+              ],
+              [
+                "Reverence",
+                "Excellence"
+              ],
+              [
+                "Glory",
+                "Contribution"
+              ],
+              [
+                "Gratitude",
+                "Received support"
+              ],
+              [
+                "Love",
+                "Comprehensive goodwill"
+              ]
+            ]
+          },
+          {
+            "title": "Understanding society",
+            "summary": "Society consists of interconnected people, institutions and relationships.",
+            "summaryHi": "Society sirf crowd nahi, relationships aur systems. UHV goals: individual understanding, family adequacy, social trust, nature coexistence.",
+            "english": "Society consists of interconnected people, institutions and relationships. UHV describes comprehensive human goals including right understanding in individuals, prosperity in families, trust/fearlessness in society and coexistence with nature. These are aspirational framework goals, not claims all societies already meet them.",
+            "hinglish": "Society sirf crowd nahi, relationships aur systems. UHV goals: individual understanding, family adequacy, social trust, nature coexistence. Real issues ko in goals se evaluate kar sakte hain.",
+            "examples": [
+              {
+                "question": "Why does social trust matter?",
+                "solution": "It supports cooperation and lowers uncertainty, while accountability remains important.",
+                "solutionHi": "Trust collaboration easier, accountability bhi zaroori.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Undivided society",
+            "summary": "Akhand samaj (undivided society) is a UHV ideal of recognizing shared humanity beyond narrow divisions and fostering mutually fulfilling relationships.",
+            "summaryHi": "Undivided ka matlab diversity erase nahi. Differences ke bawajood common dignity aur cooperation.",
+            "english": "Akhand samaj (undivided society) is a UHV ideal of recognizing shared humanity beyond narrow divisions and fostering mutually fulfilling relationships. It does not mean erasing cultural differences or disagreement. Inclusion, dialogue and fairness support the aspiration.",
+            "hinglish": "Undivided ka matlab diversity erase nahi. Differences ke bawajood common dignity aur cooperation. Disagreement respectful ho sakta hai.",
+            "examples": [
+              {
+                "question": "Give a campus example.",
+                "solution": "Include students across branches and backgrounds in shared resources and opportunities.",
+                "solutionHi": "Different branches ko fair access.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Universal human order",
+            "summary": "Universal human order (sarvabhaum vyavastha) is an aspirational arrangement extending harmony from family to society and nature through just relationships, appropriate production, education, health and exchange systems.",
+            "summaryHi": "Family se wider systems tak mutual fulfillment. Education, health, production aur exchange ko human well-being aur sustainability ke perspective se evaluate.",
+            "english": "Universal human order (sarvabhaum vyavastha) is an aspirational arrangement extending harmony from family to society and nature through just relationships, appropriate production, education, health and exchange systems. It is a normative UHV concept, not a single compulsory political design.",
+            "hinglish": "Family se wider systems tak mutual fulfillment. Education, health, production aur exchange ko human well-being aur sustainability ke perspective se evaluate. One fixed political model nahi.",
+            "examples": [
+              {
+                "question": "How might a resource hub reflect this ideal?",
+                "solution": "Provide equitable access, privacy-respecting design and sustainable maintenance.",
+                "solutionHi": "Fair access, privacy, maintainable system.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u4",
+        "title": "Harmony in Nature and Existence",
+        "chapters": [
+          {
+            "title": "Understanding nature",
+            "summary": "Nature comprises material, biological and other interacting processes and systems.",
+            "summaryHi": "Nature interconnected systems hai. Water/carbon cycles, plants, animals, humans interact.",
+            "english": "Nature comprises material, biological and other interacting processes and systems. UHV emphasizes observing interdependence, cycles and mutual fulfillment. Scientific ecology explains many interactions through energy flows and material cycles; not all interactions are harmonious in the ordinary sense (competition and predation also occur).",
+            "hinglish": "Nature interconnected systems hai. Water/carbon cycles, plants, animals, humans interact. UHV mutual fulfillment focus karta hai, ecology competition bhi recognize karti hai.",
+            "examples": [
+              {
+                "question": "Why are nutrient cycles important?",
+                "solution": "They recycle essential materials and support ecosystem functioning.",
+                "solutionHi": "Nutrients reuse, ecosystem support.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Four orders of nature",
+            "summary": "The UHV framework groups nature into material order (inanimate physical matter), plant/bio order (plants and related living processes), animal order and human order.",
+            "summaryHi": "UHV four orders: material, bio, animal, human. Course distinction human understanding/values emphasize karta hai; science mein humans biologically animals hain.",
+            "english": "The UHV framework groups nature into material order (inanimate physical matter), plant/bio order (plants and related living processes), animal order and human order. It highlights activities and interdependence. This philosophical grouping differs from modern biological taxonomy, where humans are animals biologically.",
+            "hinglish": "UHV four orders: material, bio, animal, human. Course distinction human understanding/values emphasize karta hai; science mein humans biologically animals hain. Framework aur taxonomy confuse mat karo.",
+            "examples": [
+              {
+                "question": "List the four orders.",
+                "solution": "Material, plant/bio, animal, human.",
+                "solutionHi": "Material, plant, animal, human.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "image": "assets/four-orders.svg",
+            "imageAlt": "Four orders of nature and their relationships"
+          },
+          {
+            "title": "Material order",
+            "summary": "Material order includes physical substances such as minerals, soil, water and air in UHV classification.",
+            "summaryHi": "Soil, minerals, water material order examples. Matter transform hota hai, organisms ko resources milte hain.",
+            "english": "Material order includes physical substances such as minerals, soil, water and air in UHV classification. Its processes include composition, decomposition and physical/chemical transformations. It provides substrates and resources for organisms; material use creates environmental responsibilities.",
+            "hinglish": "Soil, minerals, water material order examples. Matter transform hota hai, organisms ko resources milte hain. Extraction/waste effects consider.",
+            "examples": [
+              {
+                "question": "How does soil support plant order?",
+                "solution": "It provides minerals, water storage and physical anchoring, alongside biological interactions.",
+                "solutionHi": "Minerals, moisture, support.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Plant or bio order",
+            "summary": "Plant/bio order emphasizes living processes such as growth, metabolism and reproduction in plants within the UHV model.",
+            "summaryHi": "Plants grow, photosynthesize, reproduce. Material order se nutrients/water, sunlight energy.",
+            "english": "Plant/bio order emphasizes living processes such as growth, metabolism and reproduction in plants within the UHV model. Photosynthesis converts light energy into chemical energy, supporting food webs and oxygen cycling. Plants depend on water, nutrients and environmental conditions.",
+            "hinglish": "Plants grow, photosynthesize, reproduce. Material order se nutrients/water, sunlight energy. Food chains aur ecosystem mein role.",
+            "examples": [
+              {
+                "question": "What is the role of photosynthesis?",
+                "solution": "Convert light energy into chemical energy in organic compounds.",
+                "solutionHi": "Light energy stored chemical form mein.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Animal order",
+            "summary": "Animal order in UHV includes living beings with bodily needs and behavior, often described with sensation and activities.",
+            "summaryHi": "Animals food web aur ecosystem processes mein role. UHV body/sensation aspects discuss karta hai; real cognition species-wise diverse.",
+            "english": "Animal order in UHV includes living beings with bodily needs and behavior, often described with sensation and activities. Animals participate in food webs, pollination, seed dispersal and nutrient cycles. Scientific understanding recognizes diverse animal cognition and behavior.",
+            "hinglish": "Animals food web aur ecosystem processes mein role. UHV body/sensation aspects discuss karta hai; real cognition species-wise diverse. Responsible interaction essential.",
+            "examples": [
+              {
+                "question": "How do pollinators support ecosystems?",
+                "solution": "They facilitate reproduction of many plants, supporting biodiversity and food production.",
+                "solutionHi": "Pollen transfer se plant reproduction support.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Human order",
+            "summary": "Human order in UHV highlights the capacity for self-exploration, understanding and ethical responsibility in addition to physical needs.",
+            "summaryHi": "Humans decisions aur technology se nature/social systems affect karte hain. UHV understanding aur responsibility emphasize.",
+            "english": "Human order in UHV highlights the capacity for self-exploration, understanding and ethical responsibility in addition to physical needs. Human technology can greatly affect ecosystems and societies. Responsible action involves assessing consequences, fairness and sustainability.",
+            "hinglish": "Humans decisions aur technology se nature/social systems affect karte hain. UHV understanding aur responsibility emphasize. Capability ke saath accountability.",
+            "examples": [
+              {
+                "question": "What responsibility accompanies engineering capability?",
+                "solution": "Consider safety, social impact and environmental consequences.",
+                "solutionHi": "Technical power ke saath impact evaluation.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Interconnectedness and mutual fulfilment",
+            "summary": "Orders interact through material cycles, energy flows and ecological relationships.",
+            "summaryHi": "Sab orders isolated nahi: decomposers nutrients return, plants food provide, animals ecological roles. Humans waste/resource decisions se balance affect.",
+            "english": "Orders interact through material cycles, energy flows and ecological relationships. UHV interprets these as opportunities for mutual fulfillment, especially responsible human participation.\n\nExamples include decomposition returning nutrients and plants supporting food webs. Human activities can disrupt systems, so sustainability requires evidence-based choices.",
+            "hinglish": "Sab orders isolated nahi: decomposers nutrients return, plants food provide, animals ecological roles. Humans waste/resource decisions se balance affect. Mutual fulfillment ideal ko actual evidence se assess.",
+            "examples": [
+              {
+                "question": "How does composting illustrate interdependence conceptually?",
+                "solution": "Decomposition returns organic matter and nutrients to soil, supporting plant growth.",
+                "solutionHi": "Organic matter breakdown se soil nutrients support.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ],
+            "diagramFlow": [
+              "Nutrients in soil",
+              "Plant uptake",
+              "Food web and organic matter",
+              "Decomposition returns nutrients"
+            ]
+          },
+          {
+            "title": "Coexistence",
+            "summary": "UHV describes existence as coexistence of units in space and emphasizes recognizing interdependence rather than isolated existence.",
+            "summaryHi": "Coexistence = units aur systems ek shared existence mein interconnected. UHV philosophical view; science specific interactions test karti hai.",
+            "english": "UHV describes existence as coexistence of units in space and emphasizes recognizing interdependence rather than isolated existence. It is a philosophical perspective; physical and ecological sciences provide specific testable models of interaction. In ethical practice, coexistence motivates choices compatible with others and environment.",
+            "hinglish": "Coexistence = units aur systems ek shared existence mein interconnected. UHV philosophical view; science specific interactions test karti hai. Practical lesson: apne decisions ka wider impact consider.",
+            "examples": [
+              {
+                "question": "Give an example in technology.",
+                "solution": "Design devices for longer service life and responsible disposal to reduce environmental burden.",
+                "solutionHi": "Repairable design aur responsible waste handling.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Professional ethics",
+            "summary": "Professional ethics concerns responsibilities such as safety, honesty, competence, fairness, privacy, accountability and public interest.",
+            "summaryHi": "Engineer ka kaam sirf functional product nahi; safe, honest, privacy-aware aur accountable bhi. Bugs/limitations disclose karo, users mislead nahi.",
+            "english": "Professional ethics concerns responsibilities such as safety, honesty, competence, fairness, privacy, accountability and public interest. Engineers must communicate limitations, avoid deception and conflicts of interest, and follow relevant standards. UHV connects professional competence to human and environmental well-being.",
+            "hinglish": "Engineer ka kaam sirf functional product nahi; safe, honest, privacy-aware aur accountable bhi. Bugs/limitations disclose karo, users mislead nahi. Skill + values.",
+            "examples": [
+              {
+                "question": "A developer finds a serious privacy flaw. Ethical response?",
+                "solution": "Report through appropriate channels, mitigate responsibly, and avoid exploiting or concealing it.",
+                "solutionHi": "Responsible report, fix/mitigate, exploit or hide nahi.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Ethical human conduct",
+            "summary": "UHV associates ethical conduct with right understanding, values and consistent behavior that supports mutual fulfillment.",
+            "summaryHi": "Values bolna enough nahi, actions match hone chahiye. Intent good ho but harmful outcome ho to correct/learn.",
+            "english": "UHV associates ethical conduct with right understanding, values and consistent behavior that supports mutual fulfillment. It can be assessed through intentions, actions and consequences, recognizing conflicts may require reasoning and accountability. Integrity means consistency rather than merely public appearance.",
+            "hinglish": "Values bolna enough nahi, actions match hone chahiye. Intent good ho but harmful outcome ho to correct/learn. Ethical decisions context aur stakeholders consider.",
+            "examples": [
+              {
+                "question": "Why is academic honesty ethical?",
+                "solution": "It respects fair evaluation, learning and trust.",
+                "solutionHi": "Cheating avoid karna fairness aur trust preserve.",
+                "source": "Original exam-style practice — not a verified PYQ"
+              }
+            ]
+          },
+          {
+            "title": "Holistic development",
+            "summary": "Holistic development integrates intellectual learning, physical well-being, relationships, ethical reasoning, practical skills and environmental awareness.",
+            "summaryHi": "Sirf marks ya coding output se poori growth measure nahi. Concepts, skills, care, relationships, ethics aur sustainability integrate.",
+            "english": "Holistic development integrates intellectual learning, physical well-being, relationships, ethical reasoning, practical skills and environmental awareness. UHV views education as more than technical competence or grades. Balanced development is gradual and context-sensitive; no single measure captures it.",
+            "hinglish": "Sirf marks ya coding output se poori growth measure nahi. Concepts, skills, care, relationships, ethics aur sustainability integrate. Gradual manageable growth.",
+            "examples": [
+              {
+                "question": "How can a student apply holistic development?",
+                "solution": "Study concepts, build projects responsibly, maintain rest and collaborate fairly.",
+                "solutionHi": "Study + practical project + care + fair teamwork.",
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ]
@@ -1963,7 +4235,9 @@ window.SAMX_CONTENT = [
               "Memory stores program and operands",
               "CPU fetches / decodes / executes",
               "Results stored or delivered to output"
-            ]
+            ],
+            "image": "assets/computer-block.svg",
+            "imageAlt": "Input, processing, memory and output"
           },
           {
             "title": "Input and output units",
@@ -2135,8 +4409,8 @@ window.SAMX_CONTENT = [
             "title": "ASCII, BCD, EBCDIC, Excess-3 and Gray code",
             "summary": "ASCII assigns 7-bit codes to characters; EBCDIC is a distinct IBM-associated 8-bit encoding family.",
             "summaryHi": "ASCII character code, EBCDIC alternate encoding. BCD decimal digit individually, Excess-3 digit+3.",
-            "english": "ASCII assigns 7-bit codes to characters; EBCDIC is a distinct IBM-associated 8-bit encoding family. BCD encodes each decimal digit independently in 4 bits; Excess-3 adds 3 to each decimal digit before 4-bit encoding.\n\nReflected Gray code changes one bit between adjacent values; binary-to-Gray g=b XOR (b shifted right 1). Codes are not interchangeable.",
-            "hinglish": "ASCII character code, EBCDIC alternate encoding. BCD decimal digit individually, Excess-3 digit+3.\n\nGray adjacent counts one bit change, sensors mein useful. Decimal 12 BCD not ordinary binary 1100.",
+            "english": "ASCII assigns 7-bit codes to characters; EBCDIC is a distinct IBM-associated 8-bit encoding family. BCD encodes each decimal digit independently in 4 bits; Excess-3 adds 3 to each decimal digit before 4-bit encoding.\n\nReflected Gray code changes one bit between adjacent values; binary-to-Gray g=b XOR (b shifted right 1). Codes are not interchangeable.\n\nASCII A = 65. BCD encodes each decimal digit separately: 59 → 0101 1001. Excess-3 encodes each digit plus three: 5 → 1000. Reflected Gray code G=B XOR (B shifted right one); binary 1011 maps to 1110.",
+            "hinglish": "ASCII character code, EBCDIC alternate encoding. BCD decimal digit individually, Excess-3 digit+3.\n\nGray adjacent counts one bit change, sensors mein useful. Decimal 12 BCD not ordinary binary 1100.\n\nASCII A=65. BCD mein har decimal digit separately: 59 → 0101 1001. Excess-3 mein digit+3: 5→1000. Gray mein first bit same, next adjacent bits XOR. 1011→1110.",
             "examples": [
               {
                 "question": "Encode decimal 59 in BCD and Excess-3; Gray of binary 1011?",
@@ -2547,8 +4821,8 @@ window.SAMX_CONTENT = [
             "title": "For, while and do-while loops",
             "summary": "for(initialization; condition; update) suits counted iteration; while checks before each body execution; do-while checks after, so body executes at least once when reached.",
             "summaryHi": "for count known, while condition-based, do-while minimum once. Init, condition, update trace karo. i<n for n items starting zero.",
-            "english": "for(initialization; condition; update) suits counted iteration; while checks before each body execution; do-while checks after, so body executes at least once when reached. Each loop needs progress toward termination unless intentionally infinite. Inspect off-by-one and update behavior.",
-            "hinglish": "for count known, while condition-based, do-while minimum once. Init, condition, update trace karo. i<n for n items starting zero.",
+            "english": "for(initialization; condition; update) suits counted iteration; while checks before each body execution; do-while checks after, so body executes at least once when reached. Each loop needs progress toward termination unless intentionally infinite. Inspect off-by-one and update behavior.\n\nFor loop combines initialization, condition, update. While checks condition before execution; do-while checks after, so body runs at least once. For i=1 through 5, printing i produces 1 2 3 4 5. Avoid forgetting updates, off-by-one bounds or accidentally putting a semicolon immediately after loop header.",
+            "hinglish": "for count known, while condition-based, do-while minimum once. Init, condition, update trace karo. i<n for n items starting zero.\n\nfor mein initialization, condition, update ek jagah. while condition pehle; do-while baad mein, body at least once. i=1 se 5 print: 1 2 3 4 5. Update bhoolna, off-by-one aur extra semicolon common bugs.",
             "examples": [
               {
                 "question": "How many iterations of for(int i=0;i<5;i++)?",
@@ -2580,7 +4854,14 @@ window.SAMX_CONTENT = [
               ]
             ],
             "code": "#include <stdio.h>\nint main(void) {\n    int sum = 0;\n    for (int i = 1; i <= 5; i++) sum += i;\n    printf(\"%d\\n\", sum); /* 15 */\n    return 0;\n}",
-            "language": "C"
+            "language": "C",
+            "diagramFlow": [
+              "Initialize",
+              "Check condition",
+              "Execute body if true",
+              "Update",
+              "Repeat condition / exit"
+            ]
           },
           {
             "title": "Nested loops",
@@ -2654,8 +4935,8 @@ window.SAMX_CONTENT = [
             "title": "Linear search and binary search",
             "summary": "Linear search scans elements and works without sorting, worst-case O(n).",
             "summaryHi": "Unsorted list mein sequential check. Sorted list mein middle se half eliminate.",
-            "english": "Linear search scans elements and works without sorting, worst-case O(n). Binary search requires sorted data and repeatedly compares middle, discarding half, O(log n) comparisons.\n\nMaintain interval invariant, adjust bounds without infinite loops, compute mid=lo+(hi−lo)/2 to avoid addition overflow for suitable indices. Duplicate matches may need a boundary variant.",
-            "hinglish": "Unsorted list mein sequential check. Sorted list mein middle se half eliminate.\n\nBinary search magic tabhi sorted. Bounds update carefully, absent target case handle.",
+            "english": "Linear search scans elements and works without sorting, worst-case O(n). Binary search requires sorted data and repeatedly compares middle, discarding half, O(log n) comparisons.\n\nMaintain interval invariant, adjust bounds without infinite loops, compute mid=lo+(hi−lo)/2 to avoid addition overflow for suitable indices. Duplicate matches may need a boundary variant.\n\nLinear search checks each element, worst-case O(n). Binary search needs sorted data; compare target with middle, retain only left or right interval. Use mid=low+(high−low)/2 to avoid addition overflow for valid nonnegative bounds. Return −1 when not found.",
+            "hinglish": "Unsorted list mein sequential check. Sorted list mein middle se half eliminate.\n\nBinary search magic tabhi sorted. Bounds update carefully, absent target case handle.\n\nLinear search ek-ek element check O(n). Binary search sorted array chahiye: middle compare karo, half discard karo. mid=low+(high−low)/2 safer calculation. Not found par −1.",
             "examples": [
               {
                 "question": "Search 7 in sorted [1,3,5,7,9] using indices 0..4.",
@@ -2693,14 +4974,15 @@ window.SAMX_CONTENT = [
               ]
             ],
             "code": "#include <stdio.h>\nint binary_search(const int a[], int n, int target) {\n    int lo = 0, hi = n - 1;\n    while (lo <= hi) {\n        int mid = lo + (hi - lo) / 2;\n        if (a[mid] == target) return mid;\n        if (a[mid] < target) lo = mid + 1;\n        else hi = mid - 1;\n    }\n    return -1;\n}\nint main(void) {\n    int a[] = {1, 3, 5, 7, 9};\n    printf(\"%d\\n\", binary_search(a, 5, 7)); /* 3 */\n    return 0;\n}",
-            "language": "C"
+            "language": "C",
+            "simulation": "binary"
           },
           {
             "title": "Bubble sort",
             "summary": "Bubble sort repeatedly compares adjacent elements and swaps out-of-order pairs.",
             "summaryHi": "Adjacent pair compare, wrong order swap. Har pass largest bubble right.",
-            "english": "Bubble sort repeatedly compares adjacent elements and swaps out-of-order pairs. After each ascending pass, largest remaining element reaches its final right-side position.\n\nWorst/average comparisons O(n²); early-exit variant best O(n) if already sorted. Stable when equal elements are not swapped; in-place with constant auxiliary storage.",
-            "hinglish": "Adjacent pair compare, wrong order swap. Har pass largest bubble right.\n\nSwap flag false ho to stop. Small learning example, large datasets ke liye usually inefficient.",
+            "english": "Bubble sort repeatedly compares adjacent elements and swaps out-of-order pairs. After each ascending pass, largest remaining element reaches its final right-side position.\n\nWorst/average comparisons O(n²); early-exit variant best O(n) if already sorted. Stable when equal elements are not swapped; in-place with constant auxiliary storage.\n\nTrace [5,1,4,2]: compare adjacent pairs; swap to [1,5,4,2], [1,4,5,2], [1,4,2,5], then [1,2,4,5]. With an early-exit flag, best case O(n); average/worst O(n²); extra storage O(1).",
+            "hinglish": "Adjacent pair compare, wrong order swap. Har pass largest bubble right.\n\nSwap flag false ho to stop. Small learning example, large datasets ke liye usually inefficient.\n\n[5,1,4,2] par adjacent values compare/swap karo: [1,5,4,2]→[1,4,5,2]→[1,4,2,5]→[1,2,4,5]. Early-exit optimized best O(n), worst O(n²), auxiliary O(1).",
             "examples": [
               {
                 "question": "First pass on [4,1,3,2]?",
@@ -2710,7 +4992,8 @@ window.SAMX_CONTENT = [
               }
             ],
             "code": "#include <stdio.h>\nint main(void) {\n    int a[] = {4, 1, 3, 2};\n    int n = 4;\n    for (int pass = 0; pass < n - 1; pass++) {\n        int swapped = 0;\n        for (int j = 0; j < n - 1 - pass; j++) {\n            if (a[j] > a[j + 1]) {\n                int temp = a[j]; a[j] = a[j + 1]; a[j + 1] = temp;\n                swapped = 1;\n            }\n        }\n        if (!swapped) break;\n    }\n    for (int j = 0; j < n; j++) printf(\"%d \", a[j]);\n    return 0;\n}",
-            "language": "C"
+            "language": "C",
+            "simulation": "bubble"
           }
         ]
       },
@@ -2793,8 +5076,8 @@ window.SAMX_CONTENT = [
             "title": "Factorial and Fibonacci using recursion",
             "summary": "For n≥0, factorial F(0)=1 and F(n)=nF(n−1).",
             "summaryHi": "Factorial base 0!=1, multiply smaller. Fibonacci two base cases, last two sum.",
-            "english": "For n≥0, factorial F(0)=1 and F(n)=nF(n−1). Fibonacci f(0)=0, f(1)=1, f(n)=f(n−1)+f(n−2).\n\nNaive factorial recursion O(n) time/stack; naive Fibonacci repeats subproblems and exponential time, improved by memoization/iteration. Validate nonnegative input and integer overflow.",
-            "hinglish": "Factorial base 0!=1, multiply smaller. Fibonacci two base cases, last two sum.\n\nNaive Fibonacci repeatedly same calls, slow; loop or memoization better. Large numbers integer overflow.",
+            "english": "For n≥0, factorial F(0)=1 and F(n)=nF(n−1). Fibonacci f(0)=0, f(1)=1, f(n)=f(n−1)+f(n−2).\n\nNaive factorial recursion O(n) time/stack; naive Fibonacci repeats subproblems and exponential time, improved by memoization/iteration. Validate nonnegative input and integer overflow.\n\nFactorial recurrence f(n)=n f(n−1), f(0)=1. For n=5, expansion gives 5×4×3×2×1=120. Fibonacci F(n)=F(n−1)+F(n−2), F(0)=0,F(1)=1. Naive recursive Fibonacci repeats computations and has exponential runtime. Integer overflow limits input range.",
+            "hinglish": "Factorial base 0!=1, multiply smaller. Fibonacci two base cases, last two sum.\n\nNaive Fibonacci repeatedly same calls, slow; loop or memoization better. Large numbers integer overflow.\n\nFactorial n×factorial(n−1), base 0!=1. 5!=5×4×3×2×1=120. Fibonacci F(n)=F(n−1)+F(n−2), F(0)=0,F(1)=1. Naive recursion same values repeatedly calculate karti hai. Large n par overflow possible.",
             "examples": [
               {
                 "question": "Compute 4! and Fibonacci f(5).",
@@ -2857,8 +5140,8 @@ window.SAMX_CONTENT = [
             "title": "Pointers and pointer arithmetic",
             "summary": "A pointer value refers to an object/function or has a special null value. & obtains object address; * accesses pointed-to object when valid.",
             "summaryHi": "Pointer address store karta; & address, * dereference. int* p+1 next int element, byte size implementation-dependent. One-past allowed comparison/iteration but dereference nahi.",
-            "english": "A pointer value refers to an object/function or has a special null value. & obtains object address; * accesses pointed-to object when valid. Adding k to a pointer advances by k elements within the same array (or one past end), not k bytes.\n\nDereferencing null, dangling or out-of-bounds pointers is undefined. Pointer lifetime and bounds matter.",
-            "hinglish": "Pointer address store karta; & address, * dereference. int* p+1 next int element, byte size implementation-dependent. One-past allowed comparison/iteration but dereference nahi. Null/dangling avoid.",
+            "english": "A pointer value refers to an object/function or has a special null value. & obtains object address; * accesses pointed-to object when valid. Adding k to a pointer advances by k elements within the same array (or one past end), not k bytes.\n\nDereferencing null, dangling or out-of-bounds pointers is undefined. Pointer lifetime and bounds matter.\n\nPointer arithmetic is valid only within the same array and one past its end. Never dereference a one-past or null pointer. In an int array, p+1 advances to the next int element, not necessarily one byte.",
+            "hinglish": "Pointer address store karta; & address, * dereference. int* p+1 next int element, byte size implementation-dependent. One-past allowed comparison/iteration but dereference nahi. Null/dangling avoid.\n\nPointer arithmetic same array aur one-past tak valid. Null aur one-past pointer dereference mat karo. int array mein p+1 next int ko point karta hai, next byte zaroori nahi.",
             "examples": [
               {
                 "question": "If p=&a[0], what does *(p+2) mean for a length≥3 array?",
@@ -2868,7 +5151,9 @@ window.SAMX_CONTENT = [
               }
             ],
             "code": "#include <stdio.h>\nint main(void) {\n    int a[] = {10, 20, 30};\n    int *p = a;\n    printf(\"%d\\n\", *(p + 2)); /* 30 */\n    return 0;\n}",
-            "language": "C"
+            "language": "C",
+            "image": "assets/pointer.svg",
+            "imageAlt": "Pointer and its referenced variable"
           },
           {
             "title": "Pointers with arrays and functions",
@@ -2936,7 +5221,9 @@ window.SAMX_CONTENT = [
               "NULL"
             ],
             "code": "#include <stdio.h>\nstruct Node { int value; struct Node *next; };\nint main(void) {\n    struct Node second = {20, NULL};\n    struct Node first = {10, &second};\n    for (struct Node *p = &first; p != NULL; p = p->next)\n        printf(\"%d \", p->value);\n    return 0;\n}",
-            "language": "C"
+            "language": "C",
+            "image": "assets/linked-list.svg",
+            "imageAlt": "Singly linked list nodes and next pointers"
           },
           {
             "title": "File handling",
@@ -2991,8 +5278,8 @@ window.SAMX_CONTENT = [
             "title": "Time and space complexity",
             "summary": "Complexity describes resource growth with input size n, independent of exact hardware constants.",
             "summaryHi": "n grow hone par time/memory ka growth. O(1) constant, O(log n) half repeatedly, O(n) scan, O(n²) pair loops.",
-            "english": "Complexity describes resource growth with input size n, independent of exact hardware constants. O(g(n)) is asymptotic upper bound, Θ tight order, Ω lower bound.\n\nAnalyze loops, recursion and dominant terms; distinguish worst/average/best cases and auxiliary versus total space. Nested independent loops often multiply counts.",
-            "hinglish": "n grow hone par time/memory ka growth. O(1) constant, O(log n) half repeatedly, O(n) scan, O(n²) pair loops. Constants/drop lower terms for asymptotic growth; actual time hardware dependent.",
+            "english": "Complexity describes resource growth with input size n, independent of exact hardware constants. O(g(n)) is asymptotic upper bound, Θ tight order, Ω lower bound.\n\nAnalyze loops, recursion and dominant terms; distinguish worst/average/best cases and auxiliary versus total space. Nested independent loops often multiply counts.\n\nBig-O is an asymptotic upper bound, not exact runtime. Array indexing O(1), binary search O(log n), linear search O(n), merge sort O(n log n), bubble sort worst O(n²). Distinguish auxiliary space from total input storage.",
+            "hinglish": "n grow hone par time/memory ka growth. O(1) constant, O(log n) half repeatedly, O(n) scan, O(n²) pair loops. Constants/drop lower terms for asymptotic growth; actual time hardware dependent.\n\nBig-O growth bound hai, exact seconds nahi. Index O(1), binary search O(log n), linear O(n), merge O(n log n), bubble worst O(n²). Auxiliary memory aur total memory different.",
             "examples": [
               {
                 "question": "A loop n times, each performs n constant operations; complexity?",
@@ -3007,1974 +5294,8 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "T(n)=\\Theta(n^2)"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "chem",
-    "title": "Engineering Chemistry",
-    "code": "25BSC-CH-101H",
-    "semester": 1,
-    "description": "Topic-wise bilingual engineering notes • MDU H-Scheme recovered first-year syllabus. Semester allocation varies by branch.",
-    "units": [
-      {
-        "id": "u1",
-        "title": "Atomic and Molecular Structure",
-        "chapters": [
-          {
-            "title": "Atomic structure and quantum numbers",
-            "summary": "Atoms have a positively charged nucleus and electrons in quantum states.",
-            "summaryHi": "Atom mein nucleus aur electrons; electron ki fixed planetary orbit nahi hoti. n shell, l orbital type s/p/d/f, m_l orientation, m_s spin. Ek orbital mein maximum 2 opposite spins.",
-            "english": "Atoms have a positively charged nucleus and electrons in quantum states. Four quantum numbers describe a one-electron orbital/state: n≥1 (shell), l=0…n−1 (subshell), m_l=−l…l (orientation), m_s=±1/2 (spin). Each orbital admits at most two opposite-spin electrons by Pauli exclusion.",
-            "hinglish": "Atom mein nucleus aur electrons; electron ki fixed planetary orbit nahi hoti. n shell, l orbital type s/p/d/f, m_l orientation, m_s spin. Ek orbital mein maximum 2 opposite spins.",
-            "examples": [
-              {
-                "question": "For n=3, what l values and maximum shell electrons?",
-                "solution": "l=0,1,2; capacity 2n²=18.",
-                "solutionHi": "3s,3p,3d; 2×9=18.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "N_{\\mathrm{max}}=2n^2"
-          },
-          {
-            "title": "Electronic configuration",
-            "summary": "Electron configuration distributes electrons among orbitals.",
-            "summaryHi": "Orbitals ko rooms samjho: lower energy pehle, max 2 per room, equal-energy rooms mein pehle single occupants. Cr aur Cu exceptions yaad rakho.",
-            "english": "Electron configuration distributes electrons among orbitals. Aufbau fills lower-energy orbitals first as a useful guide; Pauli forbids identical four quantum numbers, and Hund fills degenerate orbitals singly before pairing.\n\nActual configurations can differ from simple filling order (e.g. Cr, Cu). For transition-metal cations, outer ns electrons are generally removed before (n−1)d.",
-            "hinglish": "Orbitals ko rooms samjho: lower energy pehle, max 2 per room, equal-energy rooms mein pehle single occupants. Cr aur Cu exceptions yaad rakho. Ions banne par 4s usually 3d se pehle remove.",
-            "examples": [
-              {
-                "question": "Write configuration of Na (Z=11).",
-                "solution": "1s²2s²2p⁶3s¹; one valence electron.",
-                "solutionHi": "2+2+6=10, last electron 3s.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Effective nuclear charge",
-            "summary": "Effective nuclear charge Z_eff describes the net attraction an electron experiences after shielding by other electrons.",
-            "summaryHi": "Nucleus ka full positive pull inner electrons shield karte hain. Electron ko felt pull Z_eff.",
-            "english": "Effective nuclear charge Z_eff describes the net attraction an electron experiences after shielding by other electrons. A simple model is Z_eff≈Z−S, where S is shielding.\n\nAcross a period nuclear charge rises while same-shell shielding is incomplete; Z_eff often increases. It depends on orbital penetration and is not simply the formal ionic charge.",
-            "hinglish": "Nucleus ka full positive pull inner electrons shield karte hain. Electron ko felt pull Z_eff. Period mein protons increase, shielding comparatively kam increase, so outer electron stronger attract.",
-            "examples": [
-              {
-                "question": "Why is Na larger than Cl in the same period?",
-                "solution": "Cl has greater effective nuclear attraction on its valence shell, generally contracting the radius.",
-                "solutionHi": "Same shell but Cl mein stronger pull, radius chhota.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "Z_{eff}\\approx Z-S"
-          },
-          {
-            "title": "Atomic and ionic radii",
-            "summary": "Atomic radius is an operational measure, e.g. half internuclear distance in a bond; electron clouds have no sharp edge.",
-            "summaryHi": "Atom ka exact boundary nahi; bond distance se radius estimate karte hain. New shell down group = bigger.",
-            "english": "Atomic radius is an operational measure, e.g. half internuclear distance in a bond; electron clouds have no sharp edge. Generally radius decreases across a period and increases down a group.\n\nCations tend to be smaller than their parent atoms, anions larger. In an isoelectronic series more protons usually yield smaller radius.",
-            "hinglish": "Atom ka exact boundary nahi; bond distance se radius estimate karte hain. New shell down group = bigger.\n\nElectron lose karke cation smaller; gain karke anion larger. Same electron count mein greater nuclear charge means smaller.",
-            "examples": [
-              {
-                "question": "Order Na⁺ and F⁻ by size.",
-                "solution": "Both have 10 electrons; Na⁺ has 11 protons versus 9, so Na⁺ is smaller.",
-                "solutionHi": "Same electrons, Na+ ka pull stronger.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Ionization energy and electron affinity",
-            "summary": "First ionization energy is energy required to remove an electron from isolated gaseous neutral atom.",
-            "summaryHi": "Ionization = electron nikalna, energy deni padti hai. Affinity = electron add karne ka energy change; sign convention check.",
-            "english": "First ionization energy is energy required to remove an electron from isolated gaseous neutral atom. Electron affinity concerns energy change when adding an electron; specify whether using released-energy positive or enthalpy-change negative convention. Ionization generally rises across a period and falls down a group, with subshell/pairing exceptions.",
-            "hinglish": "Ionization = electron nikalna, energy deni padti hai. Affinity = electron add karne ka energy change; sign convention check. Trends shielding, shell size aur orbital stability se explain karo.",
-            "examples": [
-              {
-                "question": "Why is first ionization energy of Mg generally above Na?",
-                "solution": "Greater effective nuclear charge and filled 3s subshell increase binding.",
-                "solutionHi": "Mg ka nuclear pull zyada, filled 3s bhi stable.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Electronegativity and polarizability",
-            "summary": "Electronegativity measures tendency of a bonded atom to attract shared electron density; it is a relative scale, unlike isolated-atom electron affinity.",
-            "summaryHi": "Bond mein shared electrons ko kheenchna electronegativity. Cloud ko distort karna polarizability.",
-            "english": "Electronegativity measures tendency of a bonded atom to attract shared electron density; it is a relative scale, unlike isolated-atom electron affinity. Polarizability is ease of distorting an electron cloud by an electric field; larger diffuse clouds tend to be more polarizable. Both help explain bond polarity and dispersion interactions.",
-            "hinglish": "Bond mein shared electrons ko kheenchna electronegativity. Cloud ko distort karna polarizability. Large diffuse cloud easily distort; electronegativity high hona same thing nahi.",
-            "examples": [
-              {
-                "question": "Which is more polarizable, Ne or Xe?",
-                "solution": "Xe has a larger, more diffuse electron cloud.",
-                "solutionHi": "Xe bada aur diffuse, easier distort.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Oxidation states",
-            "summary": "Oxidation state is a formal electron-accounting number assigning bond electrons to the more electronegative atom.",
-            "summaryHi": "Real partial charge nahi, bookkeeping number hai. Rules lagao aur sum species charge ke equal.",
-            "english": "Oxidation state is a formal electron-accounting number assigning bond electrons to the more electronegative atom. Elemental form is 0, monatomic ion equals charge, sum equals species charge.\n\nOxygen usually −2 and hydrogen usually +1, with exceptions. Oxidation is increase and reduction decrease of oxidation state.",
-            "hinglish": "Real partial charge nahi, bookkeeping number hai. Rules lagao aur sum species charge ke equal. Oxidation number increase = oxidation; decrease = reduction.",
-            "examples": [
-              {
-                "question": "Find S oxidation state in SO₄²⁻.",
-                "solution": "x+4(−2)=−2, x=+6.",
-                "solutionHi": "x−8=−2, x=+6.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Molecular Orbital Theory",
-            "summary": "Molecular orbitals extend over a molecule, formed by linear combinations of compatible atomic orbitals.",
-            "summaryHi": "Valence bond localized picture ke badle MO electrons whole molecule mein spread. Constructive combination bonding, destructive antibonding.",
-            "english": "Molecular orbitals extend over a molecule, formed by linear combinations of compatible atomic orbitals. Combining two produces bonding and antibonding orbitals.\n\nFill according to energy, Pauli and Hund. Bond order=(bonding electrons−antibonding electrons)/2; unpaired electrons predict paramagnetism.",
-            "hinglish": "Valence bond localized picture ke badle MO electrons whole molecule mein spread. Constructive combination bonding, destructive antibonding. Occupancies se bond order aur magnetic nature predict.",
-            "examples": [
-              {
-                "question": "For H₂, two electrons occupy σ1s. Bond order?",
-                "solution": "(2−0)/2=1, diamagnetic (paired).",
-                "solutionHi": "Bonding 2, antibonding 0, order 1.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "BO=\\frac{N_b-N_a}{2}",
-            "diagramFlow": [
-              "Atomic orbital combinations",
-              "Bonding and antibonding MOs",
-              "Fill by energy and spin rules",
-              "Calculate bond order and magnetism"
-            ]
-          },
-          {
-            "title": "Bonding and antibonding orbitals",
-            "summary": "Constructive overlap concentrates electron density between nuclei and usually lowers energy, producing a bonding MO.",
-            "summaryHi": "Waves same phase overlap = nuclei ke beech density high, bonding. Opposite phase = node, antibonding.",
-            "english": "Constructive overlap concentrates electron density between nuclei and usually lowers energy, producing a bonding MO. Destructive overlap creates a node between nuclei, raising energy and producing an antibonding MO marked *.\n\nOccupying antibonding orbitals reduces net bond order. Nonbonding orbitals contribute little to bond order.",
-            "hinglish": "Waves same phase overlap = nuclei ke beech density high, bonding. Opposite phase = node, antibonding. Star (*) excited state ka label nahi, antibonding orbital ka label hai.",
-            "examples": [
-              {
-                "question": "What happens to bond order if one electron is added to an antibonding MO?",
-                "solution": "It decreases by 1/2, all else equal.",
-                "solutionHi": "Formula mein antibonding count +1, order −0.5.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Molecular orbital energy diagrams",
-            "summary": "An MO diagram places parent atomic levels on sides and molecular levels in the centre, with energy increasing upward.",
-            "summaryHi": "Energy vertical axis, left/right atoms, centre molecule levels. O₂ aur N₂ ka 2p ordering blindly same mat lo.",
-            "english": "An MO diagram places parent atomic levels on sides and molecular levels in the centre, with energy increasing upward. For second-period homonuclear diatomics, σ2p and π2p ordering differs between early and later elements due to s-p mixing. Fill electrons, count bonding/antibonding and unpaired electrons; label degeneracy and orbital symmetry.",
-            "hinglish": "Energy vertical axis, left/right atoms, centre molecule levels. O₂ aur N₂ ka 2p ordering blindly same mat lo. Fill arrows Hund-Pauli ke according, bond order aur magnetism nikalo.",
-            "examples": [
-              {
-                "question": "Why is O₂ paramagnetic?",
-                "solution": "Its two π*2p orbitals each contain one unpaired electron.",
-                "solutionHi": "Degenerate π* orbitals mein single unpaired electrons, paramagnetic.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Homonuclear and heteronuclear molecules",
-            "summary": "Homonuclear diatomics have identical atoms and symmetric atomic-level energies; heteronuclear molecules have different energies, typically lower on the more electronegative atom.",
-            "summaryHi": "Same atoms H₂, N₂ = homonuclear. Different atoms CO, HF = heteronuclear.",
-            "english": "Homonuclear diatomics have identical atoms and symmetric atomic-level energies; heteronuclear molecules have different energies, typically lower on the more electronegative atom. Their MOs may be polarized toward one atom.\n\nSymmetry labels g/u apply only when inversion symmetry exists. Bond order remains useful but bonding character depends on orbital composition.",
-            "hinglish": "Same atoms H₂, N₂ = homonuclear. Different atoms CO, HF = heteronuclear. Atomic orbital energies unequal hone se electron density unequal. g/u labels har molecule par mat lagao.",
-            "examples": [
-              {
-                "question": "Is HF homonuclear?",
-                "solution": "No; H and F differ, and bonding is polar.",
-                "solutionHi": "Different elements, heteronuclear and polar.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Molecular orbitals of butadiene and benzene",
-            "summary": "Conjugated molecules have adjacent p orbitals overlapping into delocalized π MOs.",
-            "summaryHi": "Alternating bonds mein p orbitals continuous overlap. Butadiene 4 π electrons, benzene 6.",
-            "english": "Conjugated molecules have adjacent p orbitals overlapping into delocalized π MOs. Butadiene has four p orbitals, four π MOs and four π electrons occupying the two lowest.\n\nBenzene has six π electrons in three bonding π MOs of a cyclic system, consistent with aromatic 4n+2 rule for a planar fully conjugated ring. Delocalization stabilizes the system.",
-            "hinglish": "Alternating bonds mein p orbitals continuous overlap. Butadiene 4 π electrons, benzene 6. Benzene electrons single double bond mein locked nahi; ring mein delocalized, equalized bond lengths.",
-            "examples": [
-              {
-                "question": "How many occupied bonding π MOs does benzene have?",
-                "solution": "Three, each holding two electrons.",
-                "solutionHi": "6 π electrons /2=3 occupied bonding orbitals.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Crystal Field Theory and crystal field splitting",
-            "summary": "Crystal field theory treats ligands as electrostatic sources splitting metal d orbitals.",
-            "summaryHi": "Ligands approach karte hain aur direction-dependent repulsion se d orbitals equal energy nahi rehte. Octahedral mein t2g lower, eg higher.",
-            "english": "Crystal field theory treats ligands as electrostatic sources splitting metal d orbitals. In octahedral geometry, t₂g lies lower and e_g higher; splitting Δ_o competes with pairing energy, producing high- or low-spin configurations.\n\nTetrahedral splitting reverses order (e below t₂) and is often smaller. It explains color and magnetic trends but omits covalency details.",
-            "hinglish": "Ligands approach karte hain aur direction-dependent repulsion se d orbitals equal energy nahi rehte. Octahedral mein t2g lower, eg higher.\n\nΔ vs pairing decide spin. Tetrahedral ordering reverse.",
-            "examples": [
-              {
-                "question": "Octahedral d⁶ low-spin configuration?",
-                "solution": "t₂g⁶e_g⁰, all paired.",
-                "solutionHi": "Large splitting mein lower orbitals fill+pair before eg.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Band theory of solids",
-            "summary": "Many interacting atomic orbitals split into dense bands.",
-            "summaryHi": "Solid mein bahut orbitals milkar energy bands. Metal mein available nearby states, semiconductor small gap, insulator usually large gap.",
-            "english": "Many interacting atomic orbitals split into dense bands. Partially filled bands or band overlap favor metallic conduction; filled valence and empty conduction bands separated by a gap give semiconducting or insulating behavior. Thermal excitation and doping alter occupation, not merely the existence of bands.",
-            "hinglish": "Solid mein bahut orbitals milkar energy bands. Metal mein available nearby states, semiconductor small gap, insulator usually large gap. Carrier occupancy conduction ko control karti hai.",
-            "examples": [
-              {
-                "question": "Why can doping alter semiconductor conductivity greatly?",
-                "solution": "It changes electron or hole concentration via impurity states.",
-                "solutionHi": "Dopant carrier count change karta hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Doping and point defects",
-            "summary": "Doping introduces controlled impurities to alter carrier concentration or material properties.",
-            "summaryHi": "Crystal lattice mein missing seat vacancy, extra between seats interstitial, replacement substitutional. Doping intentional controlled impurity.",
-            "english": "Doping introduces controlled impurities to alter carrier concentration or material properties. Point defects are localized disruptions: vacancy (missing atom), interstitial (extra atom between sites), substitutional (different atom on a site). Schottky defects involve charge-balanced vacancies in ionic solids; Frenkel defects involve an ion displaced to an interstitial site.",
-            "hinglish": "Crystal lattice mein missing seat vacancy, extra between seats interstitial, replacement substitutional. Doping intentional controlled impurity. Ionic crystal mein charge neutrality maintain hoti hai.",
-            "examples": [
-              {
-                "question": "Differentiate Schottky and Frenkel defects.",
-                "solution": "Schottky creates paired charge-compensating vacancies; Frenkel creates vacancy-interstitial pair of same ion.",
-                "solutionHi": "Schottky missing ions; Frenkel ion apni seat se interstitial mein shift.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u2",
-        "title": "Stereochemistry and Organic Reactions",
-        "chapters": [
-          {
-            "title": "Molecular representation",
-            "summary": "Structural formula shows connectivity; wedge-dash notation displays 3D bonds (solid wedge toward viewer, dashed away, line in plane).",
-            "summaryHi": "2D paper par 3D molecule dikhana hai. Wedge bahar, dash peeche.",
-            "english": "Structural formula shows connectivity; wedge-dash notation displays 3D bonds (solid wedge toward viewer, dashed away, line in plane). Fischer projections use horizontal bonds toward and vertical away; Newman projections look along a bond. Representations must preserve connectivity and configuration under allowed rotations.",
-            "hinglish": "2D paper par 3D molecule dikhana hai. Wedge bahar, dash peeche.\n\nFischer horizontal towards viewer, vertical away. Newman bond axis se dekhne jaisa.",
-            "examples": [
-              {
-                "question": "What does a solid wedge mean?",
-                "solution": "Bond projects toward observer.",
-                "solutionHi": "Viewer ki taraf bond.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Structural isomerism and stereoisomerism",
-            "summary": "Isomers have same molecular formula.",
-            "summaryHi": "Same atoms count but arrangement different. Connectivity change = structural; connectivity same but 3D different = stereo.",
-            "english": "Isomers have same molecular formula. Structural (constitutional) isomers differ in atom connectivity, such as chain, position and functional isomerism.\n\nStereoisomers share connectivity but differ spatially, including configurations and conformations. Compare connectivity first before classifying stereoisomers.",
-            "hinglish": "Same atoms count but arrangement different. Connectivity change = structural; connectivity same but 3D different = stereo. Chain isomer aur mirror isomer mix mat karo.",
-            "examples": [
-              {
-                "question": "Ethanol and dimethyl ether (C₂H₆O): type?",
-                "solution": "Functional constitutional isomers.",
-                "solutionHi": "Alcohol vs ether connectivity different.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Configuration and symmetry",
-            "summary": "Configuration is spatial arrangement that cannot be changed by simple conformational rotation without changing the relevant stereochemical identity.",
-            "summaryHi": "Configuration fixed 3D identity, conformation bond rotation se change. Mirror symmetry ho to molecule achiral ho sakta hai even stereocentres present.",
-            "english": "Configuration is spatial arrangement that cannot be changed by simple conformational rotation without changing the relevant stereochemical identity. Symmetry elements (mirror plane, inversion centre, improper axis) help identify achirality. A stereocentre does not guarantee overall chirality because meso compounds can have internal symmetry.",
-            "hinglish": "Configuration fixed 3D identity, conformation bond rotation se change. Mirror symmetry ho to molecule achiral ho sakta hai even stereocentres present. Whole molecule dekho.",
-            "examples": [
-              {
-                "question": "Can a molecule with two stereocentres be achiral?",
-                "solution": "Yes, a meso form may have internal symmetry.",
-                "solutionHi": "Meso compound internal symmetry se achiral.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Chirality and optical activity",
-            "summary": "A chiral object is nonsuperimposable on its mirror image.",
-            "summaryHi": "Left-right hands mirror but superimpose nahi. Chiral compounds optical rotation dikha sakte hain; equal mixture rotations cancel.",
-            "english": "A chiral object is nonsuperimposable on its mirror image. Chiral molecules may rotate plane-polarized light; enantiomers have equal opposite rotations in same conditions. A racemate gives zero net rotation; an individual chiral molecule's R/S label does not predict rotation sign.",
-            "hinglish": "Left-right hands mirror but superimpose nahi. Chiral compounds optical rotation dikha sakte hain; equal mixture rotations cancel. R ka meaning right optical rotation nahi.",
-            "examples": [
-              {
-                "question": "Why is racemic mixture optically inactive?",
-                "solution": "Equal opposite enantiomer rotations cancel.",
-                "solutionHi": "50:50 rotation net zero.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Enantiomers and diastereomers",
-            "summary": "Enantiomers are nonsuperimposable mirror-image stereoisomers; in achiral environments many physical properties match except optical rotation.",
-            "summaryHi": "Mirror pair enantiomers. Same connectivity but not mirror pair = diastereomers.",
-            "english": "Enantiomers are nonsuperimposable mirror-image stereoisomers; in achiral environments many physical properties match except optical rotation. Diastereomers are stereoisomers not mirror images, often with differing physical properties. Epimers differ at one of multiple stereocentres; geometric isomers are another diastereomer category.",
-            "hinglish": "Mirror pair enantiomers. Same connectivity but not mirror pair = diastereomers. Multiple stereocentres mein sirf ek invert ho to usually epimer; all invert often enantiomer unless symmetry changes classification.",
-            "examples": [
-              {
-                "question": "For nonsymmetric two-centre molecule, compare (R,R) and (R,S).",
-                "solution": "They differ at one centre and are diastereomers.",
-                "solutionHi": "One centre change, mirror pair nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "R/S configuration",
-            "summary": "Cahn–Ingold–Prelog priority ranks directly attached atoms by atomic number, breaking ties by comparing next layers; multiple bonds use duplicate-atom convention.",
-            "summaryHi": "Priority atomic number se; tie ho to next attached atoms compare. Priority 4 peeche, 1-2-3 clockwise R, anticlockwise S.",
-            "english": "Cahn–Ingold–Prelog priority ranks directly attached atoms by atomic number, breaking ties by comparing next layers; multiple bonds use duplicate-atom convention. Orient lowest priority away and read 1→2→3: clockwise R, counterclockwise S.\n\nIf lowest points toward viewer, reverse result. Isotopes rank by mass number.",
-            "hinglish": "Priority atomic number se; tie ho to next attached atoms compare. Priority 4 peeche, 1-2-3 clockwise R, anticlockwise S. 4 saamne hai to result flip.",
-            "examples": [
-              {
-                "question": "If 4 points away and 1→2→3 is anticlockwise, configuration?",
-                "solution": "S.",
-                "solutionHi": "Anticlockwise with lowest away = S.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Rank four substituents (CIP)",
-              "Orient lowest priority away",
-              "Trace 1 → 2 → 3",
-              "Clockwise R / anticlockwise S"
-            ],
-            "mnemonic": "4 away: right turn R, anticlockwise S."
-          },
-          {
-            "title": "Conformational analysis of ethane, propane and butane",
-            "summary": "Conformations interconvert by rotation about single bonds.",
-            "summaryHi": "Bond axis se Newman view. Eclipsed groups overlap, staggered offset.",
-            "english": "Conformations interconvert by rotation about single bonds. Newman diagrams reveal eclipsed (higher torsional strain) versus staggered (lower). Ethane staggered forms equivalent; propane has methyl–hydrogen interactions; butane anti has methyl groups 180° apart, gauche 60° and higher steric energy, fully eclipsed usually highest.",
-            "hinglish": "Bond axis se Newman view. Eclipsed groups overlap, staggered offset.\n\nButane anti methyl far apart lowest; gauche closer; eclipsed strain high. Configuration break ki zaroorat nahi rotation ke liye.",
-            "examples": [
-              {
-                "question": "Which is lower energy, anti or gauche butane?",
-                "solution": "Anti, because methyl groups are farther apart.",
-                "solutionHi": "Anti 180°, steric repulsion lower.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Substitution, addition and elimination reactions",
-            "summary": "Substitution replaces one atom/group by another; addition adds groups across a multiple bond, decreasing unsaturation; elimination removes groups to form a multiple bond.",
-            "summaryHi": "Substitution seat replacement, addition double bond par groups add, elimination groups remove aur multiple bond form. Net bond changes se reaction type identify karo.",
-            "english": "Substitution replaces one atom/group by another; addition adds groups across a multiple bond, decreasing unsaturation; elimination removes groups to form a multiple bond. Classify by net structural change. Mechanisms depend on substrate, reaction environment and energetics; overview here is conceptual rather than laboratory synthesis.",
-            "hinglish": "Substitution seat replacement, addition double bond par groups add, elimination groups remove aur multiple bond form. Net bond changes se reaction type identify karo.",
-            "examples": [
-              {
-                "question": "Classify conceptual conversion alkene to saturated product by addition of two atoms.",
-                "solution": "Addition; π bond replaced by two new σ bonds.",
-                "solutionHi": "Double bond open, new groups attach, addition.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Oxidation, reduction and cyclization",
-            "summary": "Organic oxidation often increases bonds from carbon to electronegative atoms or decreases C–H bonds; reduction generally reverses that trend.",
-            "summaryHi": "Carbon ke oxygen-type bonds badhe to often oxidation; hydrogen bonds increase to reduction. Cyclization chain ko ring structure mein convert karta hai.",
-            "english": "Organic oxidation often increases bonds from carbon to electronegative atoms or decreases C–H bonds; reduction generally reverses that trend. Cyclization forms a ring through new intramolecular bonds. These labels describe net transformation, not a unique mechanism or synthesis recipe.",
-            "hinglish": "Carbon ke oxygen-type bonds badhe to often oxidation; hydrogen bonds increase to reduction. Cyclization chain ko ring structure mein convert karta hai. Reaction label net structure se samjho.",
-            "examples": [
-              {
-                "question": "Alcohol to corresponding carbonyl conceptually: oxidation or reduction?",
-                "solution": "Oxidation, carbon loses hydrogen/increases bond order to oxygen.",
-                "solutionHi": "C–O bonding increase, oxidation.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Chemistry of aspirin and paracetamol",
-            "summary": "Aspirin (acetylsalicylic acid) has a carboxylic acid and ester group; paracetamol (acetaminophen) has phenol and amide groups.",
-            "summaryHi": "Aspirin mein acid + ester, paracetamol mein phenol + amide. Functional groups identify karne se properties samajh aati hain.",
-            "english": "Aspirin (acetylsalicylic acid) has a carboxylic acid and ester group; paracetamol (acetaminophen) has phenol and amide groups. Functional groups influence polarity, hydrogen bonding and chemical reactivity.\n\nBoth are medicinal compounds, but their biological mechanisms and safety profiles differ. This is structural chemistry, not medication advice or synthesis instructions.",
-            "hinglish": "Aspirin mein acid + ester, paracetamol mein phenol + amide. Functional groups identify karne se properties samajh aati hain. Dono medicines same compound nahi aur inka use clinician/label guidance se related hai.",
-            "examples": [
-              {
-                "question": "Identify the nitrogen-containing functional group in paracetamol.",
-                "solution": "An amide.",
-                "solutionHi": "Nitrogen carbonyl ke saath linked, amide.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u3",
-        "title": "Intermolecular Forces, Water and Corrosion",
-        "chapters": [
-          {
-            "title": "Ionic and dipole-dipole interactions",
-            "summary": "Ion–ion attraction occurs between opposite full charges and depends on distance and medium.",
-            "summaryHi": "Full charges strong electrostatic interaction. Polar molecules ke positive-negative ends align ho sakte hain.",
-            "english": "Ion–ion attraction occurs between opposite full charges and depends on distance and medium. Dipole–dipole attraction occurs between permanent partial-charge ends of polar molecules; orientation matters.\n\nIon–dipole interaction helps explain hydration of dissolved ions in water. These forces influence solubility and boiling behavior.",
-            "hinglish": "Full charges strong electrostatic interaction. Polar molecules ke positive-negative ends align ho sakte hain. Water dipoles ions ko surround karte hain, dissolution mein help.",
-            "examples": [
-              {
-                "question": "Which interaction hydrates Na⁺ in water?",
-                "solution": "Ion–dipole attraction between Na⁺ and oxygen-rich negative end of water.",
-                "solutionHi": "Water oxygen side partial negative, Na+ attract.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Van der Waals forces",
-            "summary": "Van der Waals interactions include London dispersion and often permanent/induced dipole attractions.",
-            "summaryHi": "Nonpolar molecules mein bhi instantaneous dipoles bante hain. Ek cloud fluctuate kare to neighbor induce hota hai.",
-            "english": "Van der Waals interactions include London dispersion and often permanent/induced dipole attractions. Dispersion arises from correlated instantaneous fluctuations in electron clouds and exists even in nonpolar species.\n\nLarger polarizable clouds and greater contact area often strengthen dispersion. Pairwise dispersion falls roughly as r⁻⁶ at suitable separations.",
-            "hinglish": "Nonpolar molecules mein bhi instantaneous dipoles bante hain. Ek cloud fluctuate kare to neighbor induce hota hai. Larger polarizability aur surface contact generally attraction increase.",
-            "examples": [
-              {
-                "question": "Why does I₂ have stronger dispersion than F₂?",
-                "solution": "I₂ has more electrons and a more polarizable cloud.",
-                "solutionHi": "Iodine cloud larger, easy distort.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Hydrogen bonding",
-            "summary": "A hydrogen bond is an attractive directional interaction involving H bonded to an electronegative donor and an acceptor with available electron density, often N/O/F.",
-            "summaryHi": "O–H, N–H jaise donor ka H dusre acceptor se attract hota hai. Direction matters.",
-            "english": "A hydrogen bond is an attractive directional interaction involving H bonded to an electronegative donor and an acceptor with available electron density, often N/O/F. It may be intermolecular or intramolecular. It affects water structure, boiling points and biomolecular folding; it is not ordinary covalent sharing between the two molecules.",
-            "hinglish": "O–H, N–H jaise donor ka H dusre acceptor se attract hota hai. Direction matters. Water ka high boiling point network hydrogen bonding se linked hai.",
-            "examples": [
-              {
-                "question": "Why does water boil at higher temperature than H₂S?",
-                "solution": "Water has much stronger intermolecular hydrogen bonding.",
-                "solutionHi": "Water network break karne ko zyada energy.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Real gases and real gas equations",
-            "summary": "Ideal gas PV=nRT neglects molecular volume and attraction.",
-            "summaryHi": "Ideal particles point-like aur no attraction. Real gas mein molecules space lete aur attract karte hain. a attraction correction, b excluded volume.",
-            "english": "Ideal gas PV=nRT neglects molecular volume and attraction. Van der Waals equation (P+a n²/V²)(V−nb)=nRT corrects attractive pressure (a) and excluded volume (b).\n\nCompressibility factor Z=PV/(nRT) quantifies deviation. Real gases approach ideal behavior at sufficiently low density and high temperature.",
-            "hinglish": "Ideal particles point-like aur no attraction. Real gas mein molecules space lete aur attract karte hain. a attraction correction, b excluded volume. Low pressure/high T often ideal ke near.",
-            "examples": [
-              {
-                "question": "What does Z=1 mean?",
-                "solution": "PV=nRT at that state, though interactions may still exist.",
-                "solutionHi": "Us state par ideal relation satisfy, necessarily no interactions nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "\\left(P+\\frac{an^2}{V^2}\\right)(V-nb)=nRT"
-          },
-          {
-            "title": "Critical phenomena",
-            "summary": "At the liquid–gas critical point the distinction between liquid and vapor vanishes.",
-            "summaryHi": "Critical point par liquid aur gas boundary disappear. T_c ke upar separate liquid-gas transition compression se nahi.",
-            "english": "At the liquid–gas critical point the distinction between liquid and vapor vanishes. Above critical temperature ordinary compression alone cannot create a separate liquid phase; supercritical fluid properties vary continuously. For van der Waals model, the critical isotherm has first and second derivatives of P with respect to molar volume zero.",
-            "hinglish": "Critical point par liquid aur gas boundary disappear. T_c ke upar separate liquid-gas transition compression se nahi. P-V graph ka flat inflection theoretical critical condition.",
-            "examples": [
-              {
-                "question": "At T>T_c can gas condense by pressure alone into a distinct liquid phase?",
-                "solution": "No distinct first-order liquid–gas transition above critical temperature.",
-                "solutionHi": "Critical temperature cross ho gayi, separate phases nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Temporary and permanent hardness of water",
-            "summary": "Hardness is mainly caused by dissolved Ca²⁺ and Mg²⁺, expressed as mg/L CaCO₃ equivalent.",
-            "summaryHi": "Soap lather kam aur scaling Ca/Mg se. Bicarbonate temporary, chloride/sulfate permanent.",
-            "english": "Hardness is mainly caused by dissolved Ca²⁺ and Mg²⁺, expressed as mg/L CaCO₃ equivalent. Temporary (carbonate) hardness is associated with bicarbonates and can be reduced by boiling; permanent (noncarbonate) hardness involves salts such as sulfates and chlorides and is not removed by ordinary boiling. Hardness differs from total dissolved solids.",
-            "hinglish": "Soap lather kam aur scaling Ca/Mg se. Bicarbonate temporary, chloride/sulfate permanent.\n\nUnits CaCO3 equivalent mein compare karte hain. Hard water aur unsafe water same concept nahi.",
-            "examples": [
-              {
-                "question": "Convert 40 mg/L Ca²⁺ to CaCO₃ equivalent (approximate).",
-                "solution": "40×(50/20)=100 mg/L as CaCO₃.",
-                "solutionHi": "Equivalent weights calcium 20, CaCO3 50, ratio 2.5.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "table": [
-              [
-                "Property",
-                "Temporary",
-                "Permanent"
-              ],
-              [
-                "Typical salts",
-                "Bicarbonates",
-                "Sulfates / chlorides"
-              ],
-              [
-                "Ordinary boiling",
-                "Can reduce",
-                "Does not remove"
-              ],
-              [
-                "Common ions",
-                "Ca²⁺ and Mg²⁺",
-                "Ca²⁺ and Mg²⁺"
-              ]
-            ]
-          },
-          {
-            "title": "EDTA method",
-            "summary": "Complexometric titration estimates Ca/Mg hardness because EDTA forms approximately 1:1 metal complexes.",
-            "summaryHi": "EDTA metal ions ko chelate karta hai, 1 EDTA per metal ion. Given titration data se moles aur CaCO3 equivalent nikalo.",
-            "english": "Complexometric titration estimates Ca/Mg hardness because EDTA forms approximately 1:1 metal complexes. Under appropriate analytical pH and indicator conditions, the endpoint signals metal binding by EDTA.\n\nGiven standardized EDTA molarity M and volume V, moles hardness ions≈MV. Report as CaCO₃ equivalent with sample volume accounted for.",
-            "hinglish": "EDTA metal ions ko chelate karta hai, 1 EDTA per metal ion. Given titration data se moles aur CaCO3 equivalent nikalo. Indicator endpoint color change concept hai; actual reagent handling supervised lab ka kaam.",
-            "examples": [
-              {
-                "question": "10 mL 0.01 M EDTA corresponds to how much CaCO₃?",
-                "solution": "0.0001 mol×100 g/mol=0.010 g=10 mg CaCO₃ equivalent.",
-                "solutionHi": "0.01×0.010=10⁻⁴ mol, ×100 gives 0.01 g.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              },
-              {
-                "question": "A 50 mL water sample corresponds to 0.00005 mol hardness ions. Express hardness as CaCO₃.",
-                "solution": "Mass equivalent=0.00005×100 g=0.005 g=5 mg. Divide by sample volume 0.050 L: 100 mg/L.",
-                "solutionHi": "CaCO3 mass 5 mg; sample 0.05 L; 5/0.05=100 mg/L.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Given standardized EDTA data",
-              "Calculate moles of EDTA",
-              "1:1 metal equivalents",
-              "Convert to CaCO₃ equivalent"
-            ]
-          },
-          {
-            "title": "Lime-soda and zeolite processes",
-            "summary": "Lime-soda softening uses precipitation chemistry to convert dissolved calcium and magnesium hardness into separable solids.",
-            "summaryHi": "Lime-soda mein hardness ions insoluble form mein separate, zeolite mein ions swap. Zeolite softens but all dissolved salts remove nahi karta.",
-            "english": "Lime-soda softening uses precipitation chemistry to convert dissolved calcium and magnesium hardness into separable solids. Zeolite softening uses ion exchange, replacing Ca²⁺/Mg²⁺ with Na⁺ on exchanger sites. Precipitation produces sludge; ion exchange needs regeneration and does not necessarily remove dissolved anions.",
-            "hinglish": "Lime-soda mein hardness ions insoluble form mein separate, zeolite mein ions swap. Zeolite softens but all dissolved salts remove nahi karta. Dono ka principle aur limitation compare karo.",
-            "examples": [
-              {
-                "question": "Does sodium-zeolite softening fully demineralize water?",
-                "solution": "No; it exchanges hardness cations for sodium, leaving dissolved ions.",
-                "solutionHi": "Na+ replace karta hai, total mineral removal nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Demineralisation",
-            "summary": "Demineralization removes dissolved ionic species rather than only hardness.",
-            "summaryHi": "Softening sirf Ca/Mg target; demineralization broader ions remove. Cation/anion exchanger complementary, RO membrane separation.",
-            "english": "Demineralization removes dissolved ionic species rather than only hardness. Cation exchangers exchange cations for H⁺ and anion exchangers anions for OH⁻; the released ions combine to form water.\n\nReverse osmosis uses a selective membrane and pressure difference to reject many dissolved salts. Water quality still requires monitoring.",
-            "hinglish": "Softening sirf Ca/Mg target; demineralization broader ions remove. Cation/anion exchanger complementary, RO membrane separation. Pure-looking water necessarily microbiologically safe nahi.",
-            "examples": [
-              {
-                "question": "Contrast softening with demineralization.",
-                "solution": "Softening targets hardness; demineralization targets dissolved ionic minerals generally.",
-                "solutionHi": "Hardness remove vs broader ionic removal.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Dry and wet corrosion",
-            "summary": "Dry corrosion involves direct chemical interaction of metal with gases, often oxidation at elevated temperatures.",
-            "summaryHi": "Dry mein gas-metal reaction, wet mein moisture/electrolyte aur electrochemical cells. Rust wet corrosion ka example.",
-            "english": "Dry corrosion involves direct chemical interaction of metal with gases, often oxidation at elevated temperatures. Wet corrosion occurs electrochemically in presence of an electrolyte; anodic metal dissolution and cathodic reduction are coupled. Oxide layers can be protective or porous depending on material and conditions.",
-            "hinglish": "Dry mein gas-metal reaction, wet mein moisture/electrolyte aur electrochemical cells. Rust wet corrosion ka example. Har oxide layer protective nahi.",
-            "examples": [
-              {
-                "question": "Which type commonly describes rusting of iron in moist air?",
-                "solution": "Wet electrochemical corrosion.",
-                "solutionHi": "Moisture electrolyte provide karti hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Electrochemical corrosion",
-            "summary": "At anodic regions metal oxidizes, e.g.",
-            "summaryHi": "Metal surface par tiny anode-cathode regions ban sakte hain. Anode metal ions release; electrons metal mein cathode tak; electrolyte ion path.",
-            "english": "At anodic regions metal oxidizes, e.g. Fe→Fe²⁺+2e⁻; electrons travel through metal to cathodic regions, where an oxidant such as dissolved oxygen is reduced.\n\nIonic transport through electrolyte closes the cell. Differential aeration and galvanic coupling can localize attack. Corrosion is driven by thermodynamics but rate depends on kinetics and environment.",
-            "hinglish": "Metal surface par tiny anode-cathode regions ban sakte hain. Anode metal ions release; electrons metal mein cathode tak; electrolyte ion path. Oxygen difference ya dissimilar metals corrosion localize kar sakte hain.",
-            "examples": [
-              {
-                "question": "Which region loses metal during corrosion?",
-                "solution": "Anodic region, where metal oxidation occurs.",
-                "solutionHi": "Anode par metal ion ban kar dissolve.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Anodic oxidation releases electrons",
-              "Electron transfer through metal",
-              "Cathodic reduction",
-              "Ionic transport closes electrochemical cell"
-            ]
-          },
-          {
-            "title": "Corrosion prevention and protective coatings",
-            "summary": "Protection strategies include barrier coatings that isolate metal, corrosion-resistant materials, environmental control, inhibitors and engineered cathodic protection.",
-            "summaryHi": "Water/oxygen contact block karo ya corrosion electrochemistry control. Paint barrier, zinc coating sacrificial role, stainless steel passive film.",
-            "english": "Protection strategies include barrier coatings that isolate metal, corrosion-resistant materials, environmental control, inhibitors and engineered cathodic protection. Galvanizing provides zinc barrier and sacrificial behavior; passive films may protect alloys. Select by environment, material and inspection needs; industrial protection is an engineering task.",
-            "hinglish": "Water/oxygen contact block karo ya corrosion electrochemistry control. Paint barrier, zinc coating sacrificial role, stainless steel passive film. Damage aur maintenance important.",
-            "examples": [
-              {
-                "question": "Why can zinc coating protect steel beyond simple barrier action?",
-                "solution": "Zinc is typically anodic to steel and may preferentially corrode in suitable environments.",
-                "solutionHi": "Zinc sacrificially corrode ho sakta hai, steel protect.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u4",
-        "title": "Spectroscopic Techniques",
-        "chapters": [
-          {
-            "title": "Electromagnetic radiation",
-            "summary": "Electromagnetic radiation consists of oscillating electric and magnetic fields.",
-            "summaryHi": "Wave wavelength λ, frequency ν; vacuum speed c fixed. Wavelength small means frequency energy high.",
-            "english": "Electromagnetic radiation consists of oscillating electric and magnetic fields. In vacuum c=λν and photon energy E=hν; shorter wavelength means higher frequency and photon energy.\n\nSpectrum ranges from radio to gamma radiation. Spectroscopy selects energy ranges matching material transitions.",
-            "hinglish": "Wave wavelength λ, frequency ν; vacuum speed c fixed. Wavelength small means frequency energy high. Different spectrum regions different molecular processes probe karte hain.",
-            "examples": [
-              {
-                "question": "Compare IR and visible photon energy.",
-                "solution": "Typical visible photons have higher frequency and energy than IR.",
-                "solutionHi": "Visible wavelength shorter, E=hν larger.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "E=h\\nu=hc/\\lambda"
-          },
-          {
-            "title": "Interaction of radiation with matter",
-            "summary": "Matter can absorb radiation when photon energy matches allowed transitions, emit after excitation, scatter or transmit it.",
-            "summaryHi": "Photon energy levels ke gap se match kare to absorption possible. Har transition allowed nahi.",
-            "english": "Matter can absorb radiation when photon energy matches allowed transitions, emit after excitation, scatter or transmit it. Selection rules constrain transitions; intensity depends on transition probability and population. Spectra encode electronic, vibrational, rotational or spin states depending on energy range.",
-            "hinglish": "Photon energy levels ke gap se match kare to absorption possible. Har transition allowed nahi.\n\nExcited state emission bhi de sakta hai. Spectrum peaks material ka fingerprint.",
-            "examples": [
-              {
-                "question": "What condition relates absorbed photon to energy-level gap?",
-                "solution": "ΔE=hν for resonant transition, subject to selection rules.",
-                "solutionHi": "Photon energy gap equal, selection rules bhi valid.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "UV-Visible spectroscopy",
-            "summary": "UV–Vis probes electronic transitions such as π→π* and n→π*.",
-            "summaryHi": "UV-visible light electrons ko higher state excite karti hai. Absorbance concentration ke proportional under conditions.",
-            "english": "UV–Vis probes electronic transitions such as π→π* and n→π*. Beer–Lambert law A=log₁₀(I₀/I)=εlc relates absorbance to concentration c for suitable dilute homogeneous samples and monochromatic light.\n\nConjugation often shifts absorption toward longer wavelengths by reducing transition energy. Chromophores are absorbing groups.",
-            "hinglish": "UV-visible light electrons ko higher state excite karti hai. Absorbance concentration ke proportional under conditions. Conjugation gap reduce kar sakti hai, wavelength increase.",
-            "examples": [
-              {
-                "question": "ε=100 L mol⁻¹ cm⁻¹, l=1 cm, c=0.002 M. Absorbance?",
-                "solution": "A=100×1×0.002=0.2.",
-                "solutionHi": "Beer law direct, A=0.2.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "A=\\varepsilon lc"
-          },
-          {
-            "title": "IR spectroscopy and molecular vibrations",
-            "summary": "Infrared absorption probes vibrations that change molecular dipole moment.",
-            "summaryHi": "Molecule bonds spring jaise vibrate. Stretch length change, bend angle change.",
-            "english": "Infrared absorption probes vibrations that change molecular dipole moment. Stretching changes bond length; bending changes angle.\n\nIn harmonic oscillator model wavenumber is (1/2πc)√(k/μ), with force constant k and reduced mass μ. Stronger bonds tend to higher frequencies, heavier atoms lower. Functional-group bands aid identification.",
-            "hinglish": "Molecule bonds spring jaise vibrate. Stretch length change, bend angle change.\n\nIR active tab dipole change ho. Heavy mass slower vibration, stiff bond faster.",
-            "examples": [
-              {
-                "question": "Why does replacing H with D generally lower stretching frequency?",
-                "solution": "Reduced mass increases; frequency varies inversely with its square root.",
-                "solutionHi": "D heavier, reduced mass increase, frequency decrease.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "\\tilde\\nu=\\frac1{2\\pi c}\\sqrt{\\frac{k}{\\mu}}"
-          },
-          {
-            "title": "NMR spectroscopy and chemical shifts",
-            "summary": "NMR detects transitions of nuclei with suitable spin in a magnetic field using radiofrequency radiation.",
-            "summaryHi": "Magnetic field mein spin energy levels split. Local electron shielding resonance shift karta hai.",
-            "english": "NMR detects transitions of nuclei with suitable spin in a magnetic field using radiofrequency radiation. Electronic shielding alters local field and resonance; chemical shift δ=(ν_sample−ν_ref)/ν₀×10⁶ ppm. Proton NMR integration relates to proton counts under suitable conditions; spin-spin coupling gives splitting patterns.",
-            "hinglish": "Magnetic field mein spin energy levels split. Local electron shielding resonance shift karta hai.\n\nδ ppm relative reference hai. Peaks environment, integration amount, splitting neighboring coupling ki info.",
-            "examples": [
-              {
-                "question": "A resonance is 400 Hz from reference on 400 MHz instrument. Shift?",
-                "solution": "400/(400×10⁶)×10⁶=1 ppm.",
-                "solutionHi": "Hz divide by MHz converted, 1 ppm.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "\\delta=\\frac{\\nu-\\nu_{ref}}{\\nu_0}\\times10^6\\ \\mathrm{ppm}"
-          },
-          {
-            "title": "MRI fundamentals",
-            "summary": "MRI applies nuclear magnetic resonance principles, mainly to hydrogen nuclei in tissue.",
-            "summaryHi": "MRI body ke hydrogen signal se image reconstruct karta hai. Gradient location encode, relaxation tissue contrast.",
-            "english": "MRI applies nuclear magnetic resonance principles, mainly to hydrogen nuclei in tissue. Magnetic field gradients encode position; RF signals and relaxation behavior provide contrast, reconstructed into images. It does not use ionizing X-rays, but strong magnetic fields and device compatibility require professional screening.",
-            "hinglish": "MRI body ke hydrogen signal se image reconstruct karta hai. Gradient location encode, relaxation tissue contrast. X-ray ionizing radiation nahi, par strong magnet safety important.",
-            "examples": [
-              {
-                "question": "How does MRI differ from a conventional X-ray image?",
-                "solution": "MRI uses magnetic resonance and RF signals; X-rays use ionizing radiation attenuation.",
-                "solutionHi": "Different physical signal, MRI X-ray attenuation nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Flame photometry",
-            "summary": "Flame emission photometry measures characteristic light emitted by excited atoms, commonly alkali and alkaline-earth elements.",
-            "summaryHi": "Atoms excited state se lower state par aate hain aur characteristic wavelength emit. Calibrated intensity se concentration estimate.",
-            "english": "Flame emission photometry measures characteristic light emitted by excited atoms, commonly alkali and alkaline-earth elements. Emission intensity can correlate with concentration after calibration, subject to interferences and operating conditions. It differs from absorption spectroscopy by measuring emitted rather than transmitted light.",
-            "hinglish": "Atoms excited state se lower state par aate hain aur characteristic wavelength emit. Calibrated intensity se concentration estimate. Actual flame instrument supervised lab ke liye hai.",
-            "examples": [
-              {
-                "question": "Why is calibration needed?",
-                "solution": "Intensity depends on concentration and instrument/sample conditions; standards establish the relation.",
-                "solutionHi": "Signal ko known standards se compare karna hota hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Applications of spectroscopy",
-            "summary": "UV–Vis measures absorbing species concentration; IR identifies functional groups; NMR reveals molecular environments/connectivity; emission methods estimate elemental content; MRI maps tissue signals.",
-            "summaryHi": "Question ye hai kya jaana hai: concentration UV-Vis, functional group IR, structure NMR, element emission, tissue MRI. Ek peak alone full identity guarantee nahi karta.",
-            "english": "UV–Vis measures absorbing species concentration; IR identifies functional groups; NMR reveals molecular environments/connectivity; emission methods estimate elemental content; MRI maps tissue signals. Choose technique by transition energy, sample type and information needed. Combining independent spectra reduces ambiguity.",
-            "hinglish": "Question ye hai kya jaana hai: concentration UV-Vis, functional group IR, structure NMR, element emission, tissue MRI. Ek peak alone full identity guarantee nahi karta.",
-            "examples": [
-              {
-                "question": "Which method is most directly suited to identifying carbonyl stretching?",
-                "solution": "IR spectroscopy.",
-                "solutionHi": "C=O vibration IR band mein characteristic signal.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "wt",
-    "title": "Workshop Technology",
-    "code": "25ESC-ME-102H",
-    "semester": 1,
-    "description": "Topic-wise bilingual engineering notes • MDU H-Scheme recovered first-year syllabus. Semester allocation varies by branch.",
-    "units": [
-      {
-        "id": "u1",
-        "title": "Manufacturing Processes and Safety",
-        "chapters": [
-          {
-            "title": "Introduction and classification of manufacturing processes",
-            "summary": "Manufacturing transforms raw material into useful products with specified geometry, properties and quality.",
-            "summaryHi": "Raw material ko desired product banane ka process manufacturing. Casting shape from fluid, forming shape without major removal, machining material remove, joining parts combine.",
-            "english": "Manufacturing transforms raw material into useful products with specified geometry, properties and quality. Major classes are primary shaping (casting, molding), forming (plastic deformation), material removal (machining), joining, surface finishing and additive manufacturing. Selection depends on material, tolerance, volume, cost and safety.",
-            "hinglish": "Raw material ko desired product banane ka process manufacturing. Casting shape from fluid, forming shape without major removal, machining material remove, joining parts combine. Process choose by quality/cost/material.",
-            "examples": [
-              {
-                "question": "Classify turning and casting.",
-                "solution": "Turning is material removal; casting is primary shaping.",
-                "solutionHi": "Turning material remove, casting initial shape.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Product requirements",
-              "Select shaping / forming / removal / joining / additive class",
-              "Industrial processing",
-              "Inspection and quality evaluation"
-            ]
-          },
-          {
-            "title": "Conventional and non-conventional manufacturing",
-            "summary": "Conventional machining typically uses mechanical cutting with a harder tool; non-conventional processes use other energy modes such as electrical, chemical or concentrated thermal effects.",
-            "summaryHi": "Traditional cutting tool chip remove karta hai. Nonconventional mein other energy mechanisms material remove kar sakte hain.",
-            "english": "Conventional machining typically uses mechanical cutting with a harder tool; non-conventional processes use other energy modes such as electrical, chemical or concentrated thermal effects. They can address difficult materials or complex geometries, but may have lower removal rates, special equipment or surface effects. Compare principles rather than operating procedures.",
-            "hinglish": "Traditional cutting tool chip remove karta hai. Nonconventional mein other energy mechanisms material remove kar sakte hain. Hard materials/complex shapes mein useful, but cost aur surface quality tradeoffs.",
-            "examples": [
-              {
-                "question": "Why might a non-conventional process be selected?",
-                "solution": "For geometry or material difficult to machine mechanically, subject to cost and quality constraints.",
-                "solutionHi": "Hard/complex feature ke liye alternate mechanism helpful.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Additive manufacturing",
-            "summary": "Additive manufacturing creates objects from digital geometry by adding material layer by layer, unlike subtractive machining.",
-            "summaryHi": "3D printing mein layers add hoti hain, material cut nahi. CAD model ko layer representation mein convert karte hain.",
-            "english": "Additive manufacturing creates objects from digital geometry by adding material layer by layer, unlike subtractive machining. Broad workflow is digital model, sliced representation, layer formation and finishing/inspection. It allows complex geometry and prototyping but has material, anisotropy, surface finish and speed limitations.",
-            "hinglish": "3D printing mein layers add hoti hain, material cut nahi. CAD model ko layer representation mein convert karte hain. Prototype fast, but strength direction-dependent aur finish limits ho sakti hain.",
-            "examples": [
-              {
-                "question": "Compare additive and subtractive material use.",
-                "solution": "Additive builds required geometry; subtractive removes stock, often producing chips. Both may create waste.",
-                "solutionHi": "Add vs remove; waste zero guaranteed nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Digital geometry",
-              "Layer representation",
-              "Add material conceptually",
-              "Inspect finished geometry"
-            ]
-          },
-          {
-            "title": "Industrial and workshop safety",
-            "summary": "Safety is systematic hazard identification and risk reduction.",
-            "summaryHi": "Safety sirf PPE nahi. Pehle hazard eliminate, phir guard/engineering, training/rules, last PPE.",
-            "english": "Safety is systematic hazard identification and risk reduction. A hierarchy favors elimination/substitution, engineering controls, administrative measures and then personal protective equipment.\n\nMachine guards, trained supervision, housekeeping and reporting help prevent injury. Students should not operate hazardous machinery without qualified supervision.",
-            "hinglish": "Safety sirf PPE nahi. Pehle hazard eliminate, phir guard/engineering, training/rules, last PPE. Workshop mein supervision aur clear walkways essential.",
-            "examples": [
-              {
-                "question": "Why are guards preferred to relying only on PPE?",
-                "solution": "Guards control exposure at source; PPE is a last layer of protection.",
-                "solutionHi": "Hazard source isolate better than only personal protection.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Types and causes of industrial accidents",
-            "summary": "Accidents may involve slips, falls, caught-in hazards, electrical exposure, fire, chemical exposure or ergonomic strain.",
-            "summaryHi": "Accident ek single mistake se nahi, multiple system failures se bhi. Unsafe condition, missing guard, poor housekeeping, unclear training causes.",
-            "english": "Accidents may involve slips, falls, caught-in hazards, electrical exposure, fire, chemical exposure or ergonomic strain. Causes include unsafe conditions, inadequate safeguards, poor training, maintenance failures and organizational pressures. Root-cause analysis asks what system allowed the incident rather than blaming individuals alone.",
-            "hinglish": "Accident ek single mistake se nahi, multiple system failures se bhi. Unsafe condition, missing guard, poor housekeeping, unclear training causes. Near-miss report future accident prevent kar sakta hai.",
-            "examples": [
-              {
-                "question": "Why investigate a near miss?",
-                "solution": "It reveals hazards before injury occurs and supports preventive action.",
-                "solutionHi": "Warning signal mila; root cause fix kar sakte hain.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Accident prevention and first aid",
-            "summary": "Prevention uses risk assessment, guarding, training, maintenance and emergency planning.",
-            "summaryHi": "Prevention pehle; accident mein khud ko risk mein mat daalo. Supervisor aur emergency help ko alert karo, trained first-aid protocol follow.",
-            "english": "Prevention uses risk assessment, guarding, training, maintenance and emergency planning. If an incident occurs, prioritize scene safety, alert a supervisor/emergency service and follow trained first-aid guidance; do not expose yourself to a live electrical, heat or chemical hazard. First aid is immediate support pending professional care, not a substitute for treatment.",
-            "hinglish": "Prevention pehle; accident mein khud ko risk mein mat daalo. Supervisor aur emergency help ko alert karo, trained first-aid protocol follow. Serious injury professional care maangti hai.",
-            "examples": [
-              {
-                "question": "Why should an untrained student not approach an active electrical hazard?",
-                "solution": "They may become another casualty; trained responders must make the scene safe.",
-                "solutionHi": "Live hazard approach unsafe, qualified help zaroori.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Plant layout and its types",
-            "summary": "Plant layout arranges equipment, workstations and material flow.",
-            "summaryHi": "Factory map optimize karna plant layout. Assembly line product layout, similar machines grouped process layout, ship-type large product fixed position, families cells.",
-            "english": "Plant layout arranges equipment, workstations and material flow. Product layout follows sequential operations for high-volume standardized products; process layout groups similar machines for varied jobs; fixed-position layout keeps large product stationary; cellular layout groups resources for product families. Objectives include flow, safety, flexibility and space use.",
-            "hinglish": "Factory map optimize karna plant layout. Assembly line product layout, similar machines grouped process layout, ship-type large product fixed position, families cells. Volume-variety decide.",
-            "examples": [
-              {
-                "question": "Which layout suits a standardized high-volume assembly line?",
-                "solution": "Product layout.",
-                "solutionHi": "Operations sequence fixed, product layout.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u2",
-        "title": "Forming, Carpentry and Fitting",
-        "chapters": [
-          {
-            "title": "Hot and cold working",
-            "summary": "Metal forming changes shape by plastic deformation.",
-            "summaryHi": "Hot vs cold ka criterion room temperature nahi, recrystallization temperature hai. Hot mein grains renew aur force lower; cold mein strain hardening, strength increase but ductility lower.",
-            "english": "Metal forming changes shape by plastic deformation. Hot working occurs above recrystallization temperature, allowing recovery and lower flow stress; cold working below it increases work hardening, often improving surface finish and dimensional accuracy. Hot work can produce scale; cold work needs higher forces and may reduce ductility.",
-            "hinglish": "Hot vs cold ka criterion room temperature nahi, recrystallization temperature hai. Hot mein grains renew aur force lower; cold mein strain hardening, strength increase but ductility lower.",
-            "examples": [
-              {
-                "question": "Why does cold working usually increase strength?",
-                "solution": "Dislocation density increases and motion becomes harder.",
-                "solutionHi": "Dislocations ek dusre ka motion block karte hain.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Rolling, extrusion, forging and drawing",
-            "summary": "Rolling compresses material between rolls to reduce thickness; extrusion conceptually forces material through a die for a constant cross-section; forging shapes by compressive deformation; drawing pulls material through a die to reduce cross-section.",
-            "summaryHi": "Rolling sheets, extrusion long profiles, forging compressive shape, drawing reduced rods/wires. Extrusion push concept, drawing pull.",
-            "english": "Rolling compresses material between rolls to reduce thickness; extrusion conceptually forces material through a die for a constant cross-section; forging shapes by compressive deformation; drawing pulls material through a die to reduce cross-section. Compare force type, typical product and grain flow. Practical metal forming requires industrial equipment and supervision.",
-            "hinglish": "Rolling sheets, extrusion long profiles, forging compressive shape, drawing reduced rods/wires. Extrusion push concept, drawing pull. Exam mein principle-product comparison useful hai.",
-            "examples": [
-              {
-                "question": "Which processes are typical for sheets and constant-section profiles?",
-                "solution": "Rolling for sheets; extrusion for profiles.",
-                "solutionHi": "Rolling thickness reduce, extrusion uniform profile.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Wire drawing and spinning",
-            "summary": "Wire drawing reduces cross-section by tensile passage through a die, with deformation resistance and possible work hardening.",
-            "summaryHi": "Wire drawing se diameter reduce; spinning sheet ko rotationally symmetric shape deta hai. Dono material deformation se shape banate hain.",
-            "english": "Wire drawing reduces cross-section by tensile passage through a die, with deformation resistance and possible work hardening. Metal spinning forms axisymmetric sheet shapes against a rotating form using localized deformation.\n\nBoth are forming rather than cutting processes. Actual machine operation is outside these conceptual notes.",
-            "hinglish": "Wire drawing se diameter reduce; spinning sheet ko rotationally symmetric shape deta hai. Dono material deformation se shape banate hain.",
-            "examples": [
-              {
-                "question": "Which process is associated with axisymmetric hollow shapes?",
-                "solution": "Metal spinning.",
-                "solutionHi": "Rotational symmetry spinning ka typical output.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Sheet metal operations",
-            "summary": "Sheet metal processing includes shearing/cutting, bending and drawing/forming.",
-            "summaryHi": "Thin sheet ko cut, bend ya form karte hain. Bending ke baad elastic recovery se angle change = springback.",
-            "english": "Sheet metal processing includes shearing/cutting, bending and drawing/forming. Cutting separates material along a boundary; bending produces angular deformation; deep drawing forms cup-like geometry.\n\nElastic springback can alter final angle after unloading. Tool design and material ductility influence defects.",
-            "hinglish": "Thin sheet ko cut, bend ya form karte hain. Bending ke baad elastic recovery se angle change = springback. Deep drawing sheet ko hollow shape deta hai.",
-            "examples": [
-              {
-                "question": "What is springback?",
-                "solution": "Elastic recovery after unloading changes the formed shape.",
-                "solutionHi": "Load hataane par thoda shape wapas recover.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Shearing, punching, blanking, piercing and bending",
-            "summary": "Shearing separates sheet by shear deformation.",
-            "summaryHi": "Blanking mein cut-out piece useful; punching mein hole useful. Piercing hole formation.",
-            "english": "Shearing separates sheet by shear deformation. In blanking the removed piece is desired product; in punching/piercing the hole is the desired feature and removed slug is usually scrap.\n\nBending changes angle without intentionally separating material. These definitions distinguish output geometry and deformation mode.",
-            "hinglish": "Blanking mein cut-out piece useful; punching mein hole useful. Piercing hole formation. Bending mein sheet tootna intended nahi, angle change.",
-            "examples": [
-              {
-                "question": "For a round metal disk cut from sheet, which operation names the disk as product?",
-                "solution": "Blanking.",
-                "solutionHi": "Removed disk product hai, blanking.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "mnemonic": "Blank is product; punched hole is feature."
-          },
-          {
-            "title": "Timber properties, types and defects",
-            "summary": "Timber is anisotropic, with properties differing along and across grain.",
-            "summaryHi": "Wood grain direction se strength change. Hardwood/softwood species classification, always hard/soft nahi.",
-            "english": "Timber is anisotropic, with properties differing along and across grain. Hardwood and softwood are botanical categories, not guaranteed hardness rankings.\n\nMoisture affects dimensions and strength; seasoning controls moisture. Defects include knots, checks, splits, warping and biological decay, influencing usability.",
-            "hinglish": "Wood grain direction se strength change. Hardwood/softwood species classification, always hard/soft nahi.\n\nMoisture shrinkage/warping cause. Knots grain disrupt kar sakte hain.",
-            "examples": [
-              {
-                "question": "Why does grain direction matter?",
-                "solution": "Wood is anisotropic; mechanical properties vary with direction.",
-                "solutionHi": "Along/across grain strength different.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Carpentry tools and operations",
-            "summary": "Carpentry shapes and joins timber.",
-            "summaryHi": "Tool ka function yaad karo: measure, mark, cut, shape, hold. Joints wooden members connect karte hain.",
-            "english": "Carpentry shapes and joins timber. Tool categories include measuring/marking (rule, square), cutting (saw), shaping (plane, chisel) and holding devices.\n\nJoints such as butt, lap and mortise-and-tenon transfer loads differently. Learn purpose and diagrams; practical sharp-tool use requires trained supervision.",
-            "hinglish": "Tool ka function yaad karo: measure, mark, cut, shape, hold. Joints wooden members connect karte hain. Exam diagrams mein joint geometry aur purpose important.",
-            "examples": [
-              {
-                "question": "Which instrument checks a right angle in carpentry?",
-                "solution": "Try square.",
-                "solutionHi": "Try square 90° check karta hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Fitting tools and operations",
-            "summary": "Fitting refers to finishing and assembling components to required dimensional fit.",
-            "summaryHi": "Fitting ka goal accurate size/assembly. Measurement check, marking reference, finishing dimensions refine.",
-            "english": "Fitting refers to finishing and assembling components to required dimensional fit. Measuring tools include calipers and micrometers; marking tools establish reference geometry; files conceptually remove small material amounts; holding tools secure work. Fits may be clearance, transition or interference depending on size tolerance.",
-            "hinglish": "Fitting ka goal accurate size/assembly. Measurement check, marking reference, finishing dimensions refine.\n\nClearance fit gap, interference tight, transition either. Actual sharp-tool operation supervised.",
-            "examples": [
-              {
-                "question": "Which fit permits guaranteed positive clearance?",
-                "solution": "Clearance fit, within specified tolerance limits.",
-                "solutionHi": "Hole minimum shaft maximum se bada.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Glass cutting",
-            "summary": "Glass is brittle and fractures by crack propagation.",
-            "summaryHi": "Glass plastic bend nahi karta, cracks propagate. Surface defect fracture path influence kar sakta hai.",
-            "english": "Glass is brittle and fractures by crack propagation. Conceptually, controlled surface scoring localizes fracture along a desired boundary, while edge quality and residual stresses matter.\n\nTempered glass behaves differently and is not treated like ordinary annealed sheet. Actual cutting is hazardous and requires trained personnel.",
-            "hinglish": "Glass plastic bend nahi karta, cracks propagate. Surface defect fracture path influence kar sakta hai.\n\nTempered aur ordinary glass alag. Exam mein brittle-fracture principle samjho, practical cutting trained lab only.",
-            "examples": [
-              {
-                "question": "Why is glass sensitive to surface flaws?",
-                "solution": "Stress concentrates at crack tips, facilitating brittle fracture.",
-                "solutionHi": "Crack tip par stress concentration.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u3",
-        "title": "Casting and Machine Tools",
-        "chapters": [
-          {
-            "title": "Casting fundamentals and processes",
-            "summary": "Casting forms a solid part by solidification of material in a mold cavity.",
-            "summaryHi": "Casting mein cavity ki shape final solid ko define karti hai. Sand mold expendable, permanent mold reusable.",
-            "english": "Casting forms a solid part by solidification of material in a mold cavity. Broad stages are mold preparation, filling, solidification, removal and inspection in industrial settings.\n\nSand, permanent-mold and investment casting differ in mold material, accuracy and production economics. Shrinkage, porosity and solidification affect quality.",
-            "hinglish": "Casting mein cavity ki shape final solid ko define karti hai. Sand mold expendable, permanent mold reusable.\n\nSolidification shrinkage aur trapped gas defects create kar sakte hain. Industrial process theory only.",
-            "examples": [
-              {
-                "question": "Why is casting useful for complex shapes?",
-                "solution": "Mold cavities can reproduce internal/external geometry that may be difficult to machine.",
-                "solutionHi": "Mold shape complex features represent kar sakti hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Mold geometry",
-              "Industrial filling",
-              "Solidification",
-              "Part inspection"
-            ]
-          },
-          {
-            "title": "Patterns and pattern allowances",
-            "summary": "A pattern represents the desired casting geometry while accounting for process differences.",
-            "summaryHi": "Pattern exact final part copy nahi. Cooling contraction, finishing material, mold removal draft aur distortion consider.",
-            "english": "A pattern represents the desired casting geometry while accounting for process differences. Shrinkage allowance compensates for dimensional contraction, machining allowance provides material for finishing, draft facilitates pattern removal, distortion allowance anticipates warping and shake allowance may account for mold enlargement. Allowances depend on material/process.",
-            "hinglish": "Pattern exact final part copy nahi. Cooling contraction, finishing material, mold removal draft aur distortion consider. Allowance sign reason ke saath samjho.",
-            "examples": [
-              {
-                "question": "Why is machining allowance provided?",
-                "solution": "To leave stock for later dimensional/surface finishing.",
-                "solutionHi": "Final precision ke liye extra material.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Moulding sand and its properties",
-            "summary": "Molding sand must retain cavity shape yet permit gas escape and release of casting.",
-            "summaryHi": "Sand ko shape hold, heat tolerate aur gases escape allow karna hai. Strength too low cavity collapse; permeability low gas defects.",
-            "english": "Molding sand must retain cavity shape yet permit gas escape and release of casting. Properties include refractoriness (heat resistance), permeability (gas passage), strength/cohesiveness, flowability and collapsibility.\n\nMoisture/binder balance influences these properties. Foundry preparation is a supervised industrial activity.",
-            "hinglish": "Sand ko shape hold, heat tolerate aur gases escape allow karna hai. Strength too low cavity collapse; permeability low gas defects. Collapsibility solidification contraction accommodate karti hai.",
-            "examples": [
-              {
-                "question": "Which property helps gases leave a mold?",
-                "solution": "Permeability.",
-                "solutionHi": "Pores se gas pass.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Gating systems and risers",
-            "summary": "A gating system conceptually guides molten material to a mold cavity; terms include pouring basin, sprue, runner and ingate.",
-            "summaryHi": "Gating delivery path, riser extra feed reservoir. Dono same role nahi: gating cavity fill, riser solidification contraction compensate.",
-            "english": "A gating system conceptually guides molten material to a mold cavity; terms include pouring basin, sprue, runner and ingate. A riser is a feed reservoir intended to compensate solidification shrinkage.\n\nGating controls flow-related defects; risers address feeding. Design and handling hot metal are professional foundry tasks.",
-            "hinglish": "Gating delivery path, riser extra feed reservoir. Dono same role nahi: gating cavity fill, riser solidification contraction compensate. Labelled conceptual flow exam mein useful.",
-            "examples": [
-              {
-                "question": "What is the main function of a riser?",
-                "solution": "Feed material during solidification shrinkage.",
-                "solutionHi": "Shrinkage ke void reduce karne ke liye feed.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Metal melting and cupola furnace",
-            "summary": "A cupola is a vertical shaft furnace historically used for melting cast iron.",
-            "summaryHi": "Cupola vertical furnace, cast iron melting context. Upper charge heating, lower melting/collection zones.",
-            "english": "A cupola is a vertical shaft furnace historically used for melting cast iron. Conceptual zones include charge preheating, melting and lower collection, with combustion air and exhaust paths.\n\nIt is valued for continuous foundry melting but presents emissions, thermal and safety challenges. No furnace operation instructions are included.",
-            "hinglish": "Cupola vertical furnace, cast iron melting context. Upper charge heating, lower melting/collection zones. Diagram mein functional zones label karo, actual hot-metal work professionals only.",
-            "examples": [
-              {
-                "question": "What is a traditional cupola furnace mainly associated with?",
-                "solution": "Foundry melting of cast iron.",
-                "solutionHi": "Cast iron foundry melting.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Casting defects and remedies",
-            "summary": "Common defects are blowholes/porosity from gas, shrinkage cavities from inadequate feeding, cold shuts from incomplete fusion of flow fronts, misruns from incomplete filling and inclusions from foreign material.",
-            "summaryHi": "Porosity gas holes, shrinkage material contraction, misrun incomplete shape, cold shut flow fronts fuse nahi. Remedy root cause ke according, blindly ek parameter change nahi.",
-            "english": "Common defects are blowholes/porosity from gas, shrinkage cavities from inadequate feeding, cold shuts from incomplete fusion of flow fronts, misruns from incomplete filling and inclusions from foreign material. Prevention principles address gas control, sound feeding, suitable flow/thermal design and cleanliness. Diagnosis needs evidence; multiple causes may coexist.",
-            "hinglish": "Porosity gas holes, shrinkage material contraction, misrun incomplete shape, cold shut flow fronts fuse nahi. Remedy root cause ke according, blindly ek parameter change nahi.",
-            "examples": [
-              {
-                "question": "Differentiate misrun and cold shut.",
-                "solution": "Misrun is incomplete filling; cold shut is a seam from poorly joined flow fronts.",
-                "solutionHi": "Ek cavity incomplete, doosre mein meeting fronts seam.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Plastic moulding",
-            "summary": "Polymer molding forms polymer products using mold geometry.",
-            "summaryHi": "Plastic products ke shape ke hisaab se method: injection complex parts, blow hollow bottles, extrusion continuous pipe/profile. Thermoplastic remelt concept, thermoset cure permanent network.",
-            "english": "Polymer molding forms polymer products using mold geometry. Injection molding fills a cavity and solidifies; compression molding shapes material under pressure; blow molding creates hollow parts; extrusion produces continuous sections.\n\nThermoplastics can soften repeatedly, while thermosets cure into networks. Process choice depends on material and geometry.",
-            "hinglish": "Plastic products ke shape ke hisaab se method: injection complex parts, blow hollow bottles, extrusion continuous pipe/profile. Thermoplastic remelt concept, thermoset cure permanent network.",
-            "examples": [
-              {
-                "question": "Which molding family is commonly used for hollow bottles?",
-                "solution": "Blow molding.",
-                "solutionHi": "Hollow geometry blow molding ka typical use.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Lathe machine and its operations",
-            "summary": "A lathe is a machine tool in which the workpiece rotates relative to a cutting tool.",
-            "summaryHi": "Lathe mein workpiece rotate, tool relative motion se material remove. Bed support, headstock rotation, tailstock support, carriage tool positioning.",
-            "english": "A lathe is a machine tool in which the workpiece rotates relative to a cutting tool. Main assemblies include bed, headstock, tailstock and carriage; conceptual operations include turning, facing and threading.\n\nIt produces rotationally symmetric features. Rotating machinery is hazardous and must be operated only by trained people under appropriate supervision.",
-            "hinglish": "Lathe mein workpiece rotate, tool relative motion se material remove. Bed support, headstock rotation, tailstock support, carriage tool positioning. Exam principle and parts, practical operation nahi.",
-            "examples": [
-              {
-                "question": "Why is a lathe suitable for cylindrical geometry?",
-                "solution": "Rotating workpiece provides rotational symmetry for machining.",
-                "solutionHi": "Rotation axis ke around uniform profile.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Turning, facing and thread cutting",
-            "summary": "Turning conceptually reduces external diameter along the axis; facing creates a flat end surface perpendicular to axis; threading creates a helical feature with a specified pitch.",
-            "summaryHi": "Turning side cylinder, facing end face, thread helical groove. Difference final geometry aur tool-motion concept se samjho.",
-            "english": "Turning conceptually reduces external diameter along the axis; facing creates a flat end surface perpendicular to axis; threading creates a helical feature with a specified pitch. All are distinct geometry-generation operations on suitable machine tools. Dimensional accuracy depends on machine and process control.",
-            "hinglish": "Turning side cylinder, facing end face, thread helical groove. Difference final geometry aur tool-motion concept se samjho. Actual machine setup supervised training only.",
-            "examples": [
-              {
-                "question": "Which operation creates a flat end face?",
-                "solution": "Facing.",
-                "solutionHi": "End face flatten karna facing.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "CNC machining",
-            "summary": "Computer numerical control uses programmed coordinate/motion commands and machine control systems to produce parts.",
-            "summaryHi": "CNC mein computer programmed motion control karta hai. CAD shape, CAM path, controller motion, inspection quality.",
-            "english": "Computer numerical control uses programmed coordinate/motion commands and machine control systems to produce parts. CAD defines geometry, CAM may generate a toolpath, controller coordinates actuators and feedback, and inspection verifies output. Benefits include repeatability and complex paths; programming errors or setup faults remain risks.",
-            "hinglish": "CNC mein computer programmed motion control karta hai. CAD shape, CAM path, controller motion, inspection quality. Automation ka matlab error impossible nahi.",
-            "examples": [
-              {
-                "question": "What is the difference between CAD and CAM?",
-                "solution": "CAD models the design; CAM plans manufacturing-related operations/toolpaths.",
-                "solutionHi": "CAD design, CAM manufacturing plan.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "CAD model",
-              "CAM planning",
-              "CNC controller",
-              "Industrial machining and inspection"
-            ]
-          },
-          {
-            "title": "Shaper and planer machines",
-            "summary": "A shaper generates flat surfaces with reciprocating tool motion relative to a generally stationary workpiece.",
-            "summaryHi": "Shaper mein tool reciprocate, planer mein workpiece table reciprocate. Large jobs ke liye planer historically suitable.",
-            "english": "A shaper generates flat surfaces with reciprocating tool motion relative to a generally stationary workpiece. A planer uses a reciprocating worktable carrying the workpiece relative to tools, suitable historically for larger work. Both use intermittent cutting and differ from milling's rotary cutter concept.",
-            "hinglish": "Shaper mein tool reciprocate, planer mein workpiece table reciprocate. Large jobs ke liye planer historically suitable. Main distinction moving member.",
-            "examples": [
-              {
-                "question": "Which machine has a reciprocating worktable as its defining feature?",
-                "solution": "Planer.",
-                "solutionHi": "Planer workpiece table move karta hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u4",
-        "title": "Joining and Welding",
-        "chapters": [
-          {
-            "title": "Classification of welding processes",
-            "summary": "Welding creates a permanent joint by coalescence of materials, using heat, pressure or both, with or without filler.",
-            "summaryHi": "Welding permanent joining. Fusion mein local melt, solid-state mein bulk melt nahi.",
-            "english": "Welding creates a permanent joint by coalescence of materials, using heat, pressure or both, with or without filler. Fusion welding involves local melting; solid-state welding does not require bulk melting.\n\nCompare gas, arc, resistance and solid-state categories by energy/joining principle. Real welding involves severe heat, radiation and fume hazards.",
-            "hinglish": "Welding permanent joining. Fusion mein local melt, solid-state mein bulk melt nahi.\n\nGas/arc/resistance energy mechanism categories. Exam classification theory, equipment operation trained professionals only.",
-            "examples": [
-              {
-                "question": "Does every welding process require molten base metal?",
-                "solution": "No; solid-state processes join without bulk melting.",
-                "solutionHi": "Solid-state welding mein bulk melting necessary nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Gas welding",
-            "summary": "Gas welding uses heat from a combustion flame to form a fusion joint.",
-            "summaryHi": "Gas flame heat se metal fusion concept. Heat affected zone aur filler role samjho.",
-            "english": "Gas welding uses heat from a combustion flame to form a fusion joint. Its conceptual components are fuel/oxidizer supply, flame source and joint region; filler may be used depending on process.\n\nIt is associated with portable heat sources and relatively slower localized heat compared with many arc processes. Gas-cylinder and flame operations are hazardous.",
-            "hinglish": "Gas flame heat se metal fusion concept. Heat affected zone aur filler role samjho. Cylinder, flame settings ya practical setup trained supervision ke bina nahi.",
-            "examples": [
-              {
-                "question": "What is the energy source in gas welding?",
-                "solution": "Chemical combustion heat.",
-                "solutionHi": "Combustion flame thermal energy.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Resistance welding",
-            "summary": "Resistance welding uses electrical resistance heating at contacting parts and mechanical pressure to create a joint.",
-            "summaryHi": "Contact region mein resistance heating aur pressure se join. I²Rt heating relation conceptually explain karta hai.",
-            "english": "Resistance welding uses electrical resistance heating at contacting parts and mechanical pressure to create a joint. Joule heating scales conceptually with I²Rt, where R is effective resistance and t duration; heat distribution is more complex in practice.\n\nIt is widely used in sheet-metal production. No operational settings are provided.",
-            "hinglish": "Contact region mein resistance heating aur pressure se join. I²Rt heating relation conceptually explain karta hai. Actual equipment high current/force hazards rakhta hai.",
-            "examples": [
-              {
-                "question": "Why is resistance welding associated with localized joint heating?",
-                "solution": "Electrical resistance at the interface contributes to heat generation.",
-                "solutionHi": "Contact resistance heat localize kar sakti hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "formula": "Q\\approx I^2Rt"
-          },
-          {
-            "title": "Spot and seam welding",
-            "summary": "Spot welding creates localized discrete joints, commonly represented as separate nuggets.",
-            "summaryHi": "Spot dots jaisa, seam continuous line jaisa. Dono resistance welding family.",
-            "english": "Spot welding creates localized discrete joints, commonly represented as separate nuggets. Seam welding creates a succession of overlapping or closely spaced joints along a seam, conceptually using rolling contact in common equipment. Spot suits discrete sheet attachment; seam can support continuous joint requirements depending on design.",
-            "hinglish": "Spot dots jaisa, seam continuous line jaisa. Dono resistance welding family. Application joint continuity requirement par depend.",
-            "examples": [
-              {
-                "question": "Which is more associated with a continuous seam?",
-                "solution": "Seam welding.",
-                "solutionHi": "Overlapping joint regions continuous seam bana sakte hain.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Arc welding",
-            "summary": "Arc welding uses heat from an electrical arc to form a fusion joint.",
-            "summaryHi": "Electric arc heat source. Consumable electrode filler contribute, nonconsumable mainly arc maintain.",
-            "english": "Arc welding uses heat from an electrical arc to form a fusion joint. Some variants use consumable electrodes that add filler; others use nonconsumable electrodes and separate filler if needed.\n\nShielding protects molten region from atmosphere. Arc radiation, electricity and fumes make practical welding a trained task.",
-            "hinglish": "Electric arc heat source. Consumable electrode filler contribute, nonconsumable mainly arc maintain.\n\nShielding contamination reduce. Real arc welding safety-critical hai.",
-            "examples": [
-              {
-                "question": "What is shielding intended to do?",
-                "solution": "Limit atmospheric contamination of weld region.",
-                "solutionHi": "Oxygen/nitrogen interaction control.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "TIG and MIG welding",
-            "summary": "TIG (GTAW) uses a nonconsumable tungsten electrode with shielding gas; filler, when needed, is separate.",
-            "summaryHi": "TIG tungsten nonconsumable; MIG wire consumable. TIG precision, MIG productivity typical, exact choice material/application par.",
-            "english": "TIG (GTAW) uses a nonconsumable tungsten electrode with shielding gas; filler, when needed, is separate. MIG (GMAW in inert shielding usage) uses a continuously supplied consumable wire electrode; active-gas variants are often called MAG.\n\nTIG is associated with precise control, GMAW with productivity. These are process comparisons only.",
-            "hinglish": "TIG tungsten nonconsumable; MIG wire consumable. TIG precision, MIG productivity typical, exact choice material/application par. Practical parameters or setup not covered.",
-            "examples": [
-              {
-                "question": "Which has a consumable wire electrode?",
-                "solution": "MIG/GMAW.",
-                "solutionHi": "MIG wire electrode filler bhi banta hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "table": [
-              [
-                "Feature",
-                "TIG / GTAW",
-                "MIG / GMAW"
-              ],
-              [
-                "Electrode",
-                "Nonconsumable tungsten",
-                "Consumable wire"
-              ],
-              [
-                "Filler",
-                "Separate if required",
-                "Wire supplies filler"
-              ],
-              [
-                "Typical emphasis",
-                "Precision",
-                "Productivity"
-              ]
-            ]
-          },
-          {
-            "title": "Welding equipment",
-            "summary": "Conceptual equipment categories are energy source, electrode/torch or joining head, workholding, shielding system where applicable, controls and protective/extraction systems.",
-            "summaryHi": "Welding system ko functional blocks mein samjho: energy, joining head, work support, shielding, control aur safety. Har process same equipment nahi.",
-            "english": "Conceptual equipment categories are energy source, electrode/torch or joining head, workholding, shielding system where applicable, controls and protective/extraction systems. Different processes use different combinations. PPE and engineering controls address radiation, heat, fumes and electricity; actual selection and operation require qualified professionals.",
-            "hinglish": "Welding system ko functional blocks mein samjho: energy, joining head, work support, shielding, control aur safety. Har process same equipment nahi.",
-            "examples": [
-              {
-                "question": "Why is local fume extraction an engineering control?",
-                "solution": "It reduces exposure by capturing contaminants near their source.",
-                "solutionHi": "Fumes source ke paas remove, exposure control.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Welding defects and remedies",
-            "summary": "Defects include porosity, cracks, lack of fusion, incomplete penetration, undercut and distortion.",
-            "summaryHi": "Porosity gas holes, lack of fusion bonding incomplete, undercut edge groove, distortion heat shrinkage. Defect identify aur root cause explain karo; physical repair qualified procedure se.",
-            "english": "Defects include porosity, cracks, lack of fusion, incomplete penetration, undercut and distortion. Causes may involve contamination, thermal stress, joint geometry or process instability.\n\nPrevention principles are appropriate qualified process design, clean materials, inspection and controlled thermal conditions. Cracks are particularly serious; repairs need qualified procedures.",
-            "hinglish": "Porosity gas holes, lack of fusion bonding incomplete, undercut edge groove, distortion heat shrinkage. Defect identify aur root cause explain karo; physical repair qualified procedure se.",
-            "examples": [
-              {
-                "question": "Which defect describes failure of adjoining regions to fuse?",
-                "solution": "Lack of fusion.",
-                "solutionHi": "Adjacent metal properly coalesce nahi hua.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Soldering and brazing",
-            "summary": "Both join using a molten filler with base materials generally not melted.",
-            "summaryHi": "Base metal generally solid rehta, filler melt karke joint. Brazing filler liquidus higher, soldering lower.",
-            "english": "Both join using a molten filler with base materials generally not melted. The conventional classification separates soldering below about 450°C filler liquidus and brazing above it.\n\nCapillary action often distributes filler in suitable joints. Soldering is common in electronics; brazing in stronger metal-joint applications depending on design. Practical hot-work instructions are excluded.",
-            "hinglish": "Base metal generally solid rehta, filler melt karke joint. Brazing filler liquidus higher, soldering lower.\n\nWelding fusion se different. Heat and fumes risk, supervised only.",
-            "examples": [
-              {
-                "question": "What distinguishes soldering and brazing conventionally?",
-                "solution": "Filler liquidus around 450°C threshold; soldering below, brazing above.",
-                "solutionHi": "Filler melting temperature category, base melt nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "uhv",
-    "title": "Universal Human Values",
-    "code": "25HSMC-UHV-101H",
-    "semester": 1,
-    "description": "Topic-wise bilingual engineering notes • MDU H-Scheme recovered first-year syllabus. Semester allocation varies by branch.",
-    "units": [
-      {
-        "id": "u1",
-        "title": "Value Education and Human Aspirations",
-        "chapters": [
-          {
-            "title": "Understanding and need for value education",
-            "summary": "In the UHV framework, value education supports understanding what is worthwhile and how actions contribute to mutual happiness and fulfillment.",
-            "summaryHi": "Skill batati hai kaise kaam karein; values batati hain kaunsa kaam aur kis tarah meaningful hai. UHV mein apne decisions verify karna, blind memorization nahi.",
-            "english": "In the UHV framework, value education supports understanding what is worthwhile and how actions contribute to mutual happiness and fulfillment. Technical skill answers how to achieve a goal; values help evaluate whether the goal and means are appropriate. It emphasizes self-exploration rather than forced belief.",
-            "hinglish": "Skill batati hai kaise kaam karein; values batati hain kaunsa kaam aur kis tarah meaningful hai. UHV mein apne decisions verify karna, blind memorization nahi.",
-            "examples": [
-              {
-                "question": "A software engineer can build a feature that misleads users. What value question arises?",
-                "solution": "Whether the design respects users' understanding, autonomy and well-being, not merely whether it works.",
-                "solutionHi": "Feature technically works, but users ko mislead karna right hai ya nahi evaluate karo.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Basic guidelines of value education",
-            "summary": "The UHV syllabus commonly describes value education as universal, rational, naturally acceptable, verifiable through experience, all-encompassing and conducive to harmony.",
-            "summaryHi": "UHV guidelines: universal, rational, naturally acceptable, experiential verification, all-encompassing, harmony. Teacher ne bola isliye accept nahi; reason aur experience se examine karo.",
-            "english": "The UHV syllabus commonly describes value education as universal, rational, naturally acceptable, verifiable through experience, all-encompassing and conducive to harmony. These are course-framework criteria for inquiry, not assertions that every individual automatically agrees. Use reason and observation to evaluate proposals.",
-            "hinglish": "UHV guidelines: universal, rational, naturally acceptable, experiential verification, all-encompassing, harmony. Teacher ne bola isliye accept nahi; reason aur experience se examine karo.",
-            "examples": [
-              {
-                "question": "Why is rationality important?",
-                "solution": "It permits questioning and evaluating claims rather than accepting authority alone.",
-                "solutionHi": "Logic se verify, blind belief nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Self-exploration",
-            "summary": "Self-exploration in UHV is examining one's desires, assumptions, intentions and actions against natural acceptance and lived experience.",
-            "summaryHi": "Apne thoughts ko observe karo: main kya chahta, kyun, action se kya result? Proposal ko reason aur experience se test.",
-            "english": "Self-exploration in UHV is examining one's desires, assumptions, intentions and actions against natural acceptance and lived experience. A proposal is considered, tested in relationships and reflected upon. It aims at greater clarity and consistency, not suppressing questions or imposing someone else's views.",
-            "hinglish": "Apne thoughts ko observe karo: main kya chahta, kyun, action se kya result? Proposal ko reason aur experience se test. Self-exploration self-judgment nahi, clarity ka process.",
-            "examples": [
-              {
-                "question": "Give an example involving teamwork.",
-                "solution": "Consider whether sharing credit feels appropriate, act fairly, and reflect on the effect on collaboration.",
-                "solutionHi": "Credit fairly share karke relationship impact observe karo.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Examine proposal",
-              "Reflect on natural acceptance",
-              "Test in appropriate experience",
-              "Review and refine understanding"
-            ]
-          },
-          {
-            "title": "Natural acceptance",
-            "summary": "Natural acceptance is a UHV term for proposed inner recognition of what is fundamentally desirable, such as mutual respect, when examined without pressure or conditioning.",
-            "summaryHi": "Temporary liking aur deeper acceptance alag. Peer pressure se agree karna natural acceptance nahi necessarily.",
-            "english": "Natural acceptance is a UHV term for proposed inner recognition of what is fundamentally desirable, such as mutual respect, when examined without pressure or conditioning. It is distinguished from momentary liking, habit and social pressure. The course asks learners to explore and validate it; individuals may need reflection and context.",
-            "hinglish": "Temporary liking aur deeper acceptance alag. Peer pressure se agree karna natural acceptance nahi necessarily. Apne andar calmly evaluate karo, experience se check.",
-            "examples": [
-              {
-                "question": "Contrast liking praise with accepting mutual respect.",
-                "solution": "Praise may be a preference; mutual respect is a proposed relationship value to examine.",
-                "solutionHi": "Praise momentary preference; respect deeper relationship principle.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Experiential validation",
-            "summary": "Experiential validation tests a proposal against actual living and interactions.",
-            "summaryHi": "Sirf theory nahi, experience se check. Trust/respect practice ka impact observe.",
-            "english": "Experiential validation tests a proposal against actual living and interactions. In UHV it complements natural acceptance: examine a principle, apply it in appropriate circumstances, observe outcomes and revise understanding. One anecdote is not proof of universal truth; reflection should include context and effects on others.",
-            "hinglish": "Sirf theory nahi, experience se check. Trust/respect practice ka impact observe. Ek incident se sab people ke liye conclusion nahi; context consider.",
-            "examples": [
-              {
-                "question": "How could a student validate cooperation?",
-                "solution": "Share tasks fairly, observe communication and outcomes, and reflect on whether mutual fulfillment improves.",
-                "solutionHi": "Team task share, results aur relationships observe.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Basic human aspirations",
-            "summary": "UHV proposes continuous happiness and prosperity as basic aspirations.",
-            "summaryHi": "Course ke according happiness aur prosperity basic goals. Happiness sirf temporary entertainment nahi; prosperity sirf unlimited paisa nahi, adequacy ka sense.",
-            "english": "UHV proposes continuous happiness and prosperity as basic aspirations. Happiness concerns harmony in oneself and relationships; prosperity concerns the feeling of having adequate physical facilities.\n\nThe framework distinguishes these from temporary sensory pleasure or indefinite accumulation. It invites critical exploration, not a guarantee of constant positive emotion.",
-            "hinglish": "Course ke according happiness aur prosperity basic goals. Happiness sirf temporary entertainment nahi; prosperity sirf unlimited paisa nahi, adequacy ka sense. Difficult emotions normal hain.",
-            "examples": [
-              {
-                "question": "Why is wealth alone not treated as sufficient for happiness?",
-                "solution": "Material resources address physical needs but do not automatically establish understanding or harmonious relationships.",
-                "solutionHi": "Facilities helpful, but trust/clarity automatically nahi milte.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Happiness and prosperity",
-            "summary": "Happiness in UHV is associated with harmony and fulfillment; prosperity with assessing physical needs and feeling resources are adequate.",
-            "summaryHi": "Happiness = harmony concept; prosperity = enough resources ka feeling. Dono related but same nahi.",
-            "english": "Happiness in UHV is associated with harmony and fulfillment; prosperity with assessing physical needs and feeling resources are adequate. Physical facilities are important but not identical to emotional or relational well-being. The course emphasizes right understanding, relationships and facilities in appropriate balance.",
-            "hinglish": "Happiness = harmony concept; prosperity = enough resources ka feeling. Dono related but same nahi. Resources ki need assess karo; relationships aur understanding bhi important.",
-            "examples": [
-              {
-                "question": "Can someone have resources but lack relational fulfillment?",
-                "solution": "Yes; adequate resources do not automatically create trust or mutual understanding.",
-                "solutionHi": "Paisa available ho sakta hai, relationship harmony separate.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Human goals and priorities",
-            "summary": "UHV proposes right understanding, fulfilling relationships and adequate physical facilities as key dimensions of human fulfillment.",
-            "summaryHi": "Pehle samjho kya right/needed, phir relationships aur facilities ko accordingly manage. Resources important hain but sole goal nahi.",
-            "english": "UHV proposes right understanding, fulfilling relationships and adequate physical facilities as key dimensions of human fulfillment. The framework argues understanding should guide relationships and resource use rather than treating accumulation as sole goal. Priorities may be applied to decisions while recognizing circumstances differ.",
-            "hinglish": "Pehle samjho kya right/needed, phir relationships aur facilities ko accordingly manage. Resources important hain but sole goal nahi. Situations ke hisaab se practical decisions vary.",
-            "examples": [
-              {
-                "question": "In a group project, what balanced goals matter?",
-                "solution": "Learning, fair collaboration and appropriate access to tools/resources.",
-                "solutionHi": "Concept learning, fair teamwork, needed resources.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u2",
-        "title": "Harmony in the Human Being",
-        "chapters": [
-          {
-            "title": "Coexistence of Self and Body",
-            "summary": "UHV distinguishes the Self (I: desires, thoughts, expectations and understanding) from the physical body (material organism and physiological processes).",
-            "summaryHi": "UHV mein Self thinking/understanding ka aspect, Body physical organism. Dono interact karte hain: intention se action, body state se experience affect.",
-            "english": "UHV distinguishes the Self (I: desires, thoughts, expectations and understanding) from the physical body (material organism and physiological processes). It frames a human being as coexistence of both. This is a philosophical course model, not a replacement for neuroscience or medicine.",
-            "hinglish": "UHV mein Self thinking/understanding ka aspect, Body physical organism. Dono interact karte hain: intention se action, body state se experience affect. Isko philosophical framework ki tarah padho.",
-            "examples": [
-              {
-                "question": "Classify deciding to study and digestion within the course model.",
-                "solution": "Decision relates to Self; digestion to bodily physiology.",
-                "solutionHi": "Decision I ka activity, digestion body process.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Needs of Self and Body",
-            "summary": "Within UHV, needs of Self include understanding, trust, respect and happiness; body needs include food, water, rest and physical care.",
-            "summaryHi": "Body ko food/rest/care, Self ko understanding/respect jaise needs. Physical need amount/time se estimate hoti hai; relationship quality ko kg mein measure nahi karte.",
-            "english": "Within UHV, needs of Self include understanding, trust, respect and happiness; body needs include food, water, rest and physical care. The framework describes physical needs as quantifiable and periodic, relational needs as qualitative and ongoing. Both matter and should not be neglected.",
-            "hinglish": "Body ko food/rest/care, Self ko understanding/respect jaise needs. Physical need amount/time se estimate hoti hai; relationship quality ko kg mein measure nahi karte.",
-            "examples": [
-              {
-                "question": "Why cannot physical facilities alone fulfill every need?",
-                "solution": "They support bodily well-being but cannot substitute for all relational or cognitive needs.",
-                "solutionHi": "Food important, par trust ya understanding ka replacement nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Happiness and physical facilities",
-            "summary": "Physical facilities are material means such as shelter, tools and food that support the body and activities.",
-            "summaryHi": "Facilities means resources, happiness broader experience. Laptop study support karta hai but alone understanding/relationships guarantee nahi.",
-            "english": "Physical facilities are material means such as shelter, tools and food that support the body and activities. UHV distinguishes them from happiness, which it associates with harmony. Facilities can enable well-being but over- or under-allocation may create difficulties; the framework recommends assessing needs responsibly.",
-            "hinglish": "Facilities means resources, happiness broader experience. Laptop study support karta hai but alone understanding/relationships guarantee nahi. Resources ko purpose ke according use karo.",
-            "examples": [
-              {
-                "question": "How can a laptop be both useful and insufficient for learning?",
-                "solution": "It provides access to material; effort, understanding and support are also needed.",
-                "solutionHi": "Device tool hai; learning ke liye practice aur clarity bhi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Understanding activities of the Self",
-            "summary": "UHV describes activities of Self as desire (what one wants), thought (consideration and analysis) and expectation (evaluation/selection), collectively discussed as imagination.",
-            "summaryHi": "Desire: kya chahiye; thought: options ka analysis; expectation: kya choose/expect karte. Conditioning aur sensations influence kar sakte hain.",
-            "english": "UHV describes activities of Self as desire (what one wants), thought (consideration and analysis) and expectation (evaluation/selection), collectively discussed as imagination. Conditioning, sensations and natural acceptance may influence them. Awareness helps examine consistency between intentions and choices.",
-            "hinglish": "Desire: kya chahiye; thought: options ka analysis; expectation: kya choose/expect karte. Conditioning aur sensations influence kar sakte hain. Observe karke choices evaluate karo.",
-            "examples": [
-              {
-                "question": "Map choosing a project topic to desire, thought and expectation.",
-                "solution": "Desire to learn; compare topics in thought; select one with expected outcomes.",
-                "solutionHi": "Learn karna desire, options compare thought, choice expectation.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Harmony between Self and Body",
-            "summary": "In UHV, harmony means understanding bodily needs and guiding actions that support them while recognizing body as integral to daily life.",
-            "summaryHi": "Body ki signals aur needs ko respect karo. Study goals ke liye rest aur care bhi important.",
-            "english": "In UHV, harmony means understanding bodily needs and guiding actions that support them while recognizing body as integral to daily life. Appropriate rest, nourishment, movement and healthcare support functioning. The Self-body distinction is philosophical; psychological and physical experiences interact in complex ways.",
-            "hinglish": "Body ki signals aur needs ko respect karo. Study goals ke liye rest aur care bhi important. Self-body harmony ka matlab body ko force ya ignore karna nahi.",
-            "examples": [
-              {
-                "question": "Why is rest relevant to learning?",
-                "solution": "Rest supports attention and physical functioning, helping sustained study.",
-                "solutionHi": "Rest se attention aur functioning support hoti hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Self-regulation and health",
-            "summary": "Self-regulation (sanyam in the UHV context) refers to responsibility for nurturing, protecting and appropriately using the body.",
-            "summaryHi": "Sanyam ka matlab responsible body care, punishment nahi. Swasthya functioning/well-being.",
-            "english": "Self-regulation (sanyam in the UHV context) refers to responsibility for nurturing, protecting and appropriately using the body. Health (swasthya) concerns bodily functioning and well-being. The course emphasizes informed care and sustainable habits, with professional advice for medical concerns.",
-            "hinglish": "Sanyam ka matlab responsible body care, punishment nahi. Swasthya functioning/well-being. Sustainable routines aur zarurat par professional help important.",
-            "examples": [
-              {
-                "question": "Give a study-related example of self-regulation.",
-                "solution": "Plan manageable study blocks with sufficient rest and appropriate breaks.",
-                "solutionHi": "Study schedule mein manageable blocks, rest and breaks.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u3",
-        "title": "Harmony in Family and Society",
-        "chapters": [
-          {
-            "title": "Family as the basic unit of human interaction",
-            "summary": "UHV treats family as an important context where relationship values are learned and practiced.",
-            "summaryHi": "Family mein everyday interaction se values practice hoti hain: listening, care, responsibilities. Har family same structure nahi, mutual respect aur safety central.",
-            "english": "UHV treats family as an important context where relationship values are learned and practiced. Mutual care, communication and fair responsibility can contribute to harmony.\n\nFamilies vary in structure; respect and safety matter regardless of structure. The framework can extend to other supportive relationships.",
-            "hinglish": "Family mein everyday interaction se values practice hoti hain: listening, care, responsibilities. Har family same structure nahi, mutual respect aur safety central.",
-            "examples": [
-              {
-                "question": "How can fair responsibility support family harmony?",
-                "solution": "Shared responsibilities reduce avoidable conflict and recognize others' needs.",
-                "solutionHi": "Kaam fair share se cooperation aur respect.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Trust and respect",
-            "summary": "In UHV, trust (vishwas) means confidence in another's intention toward mutual happiness, while competence is ability to carry it out.",
-            "summaryHi": "Intention aur competence separate: someone help chahe but skill kam. Respect person ko fair evaluate karna, status se rank nahi.",
-            "english": "In UHV, trust (vishwas) means confidence in another's intention toward mutual happiness, while competence is ability to carry it out. Respect (samman) is right evaluation of a person rather than ranking solely by wealth, status or identity. Trust does not mean ignoring harmful behavior or abandoning boundaries.",
-            "hinglish": "Intention aur competence separate: someone help chahe but skill kam. Respect person ko fair evaluate karna, status se rank nahi. Trust ka matlab blind trust nahi; boundaries important.",
-            "examples": [
-              {
-                "question": "A teammate wants to help but lacks coding skill. How distinguish intention and competence?",
-                "solution": "Positive intention may coexist with limited ability; support training while checking work.",
-                "solutionHi": "Help intention positive, skill improve karni hai.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "mnemonic": "Intent ≠ competence; respect ≠ status."
-          },
-          {
-            "title": "Affection and care",
-            "summary": "Affection (sneha) in UHV denotes a feeling of relatedness; care (mamata) refers to responsibility for nurturing and protecting the body of a related person within appropriate boundaries.",
-            "summaryHi": "Affection relatedness ka feeling; care practical well-being support. Kisi ke liye concern ka meaning unke choices control karna nahi.",
-            "english": "Affection (sneha) in UHV denotes a feeling of relatedness; care (mamata) refers to responsibility for nurturing and protecting the body of a related person within appropriate boundaries. Both involve concern for well-being and differ from control. Respect consent and individual needs.",
-            "hinglish": "Affection relatedness ka feeling; care practical well-being support. Kisi ke liye concern ka meaning unke choices control karna nahi. Appropriate boundaries maintain.",
-            "examples": [
-              {
-                "question": "Give an example of care in a study group.",
-                "solution": "Respect a classmate's need for a break and help share missed material if welcome.",
-                "solutionHi": "Break respect karo, requested help do.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Guidance and reverence",
-            "summary": "Guidance (vatsalya in the course framework) supports another's right understanding and learning.",
-            "summaryHi": "Guidance kisi ko samajhne mein help, reverence excellence ka recognition. Good mentor answer impose nahi, reasoning aur independence support karta hai.",
-            "english": "Guidance (vatsalya in the course framework) supports another's right understanding and learning. Reverence (shraddha) recognizes excellence or commitment to right understanding. Neither implies unquestioning obedience; useful guidance allows questions and supports independent judgment.",
-            "hinglish": "Guidance kisi ko samajhne mein help, reverence excellence ka recognition. Good mentor answer impose nahi, reasoning aur independence support karta hai.",
-            "examples": [
-              {
-                "question": "What distinguishes guidance from coercion?",
-                "solution": "Guidance supports informed understanding and choice; coercion pressures compliance.",
-                "solutionHi": "Guide explanation deta hai, force nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Glory and gratitude",
-            "summary": "Glory (gaurav) in UHV is recognition of people who have made efforts toward excellence; gratitude (kritagyata) acknowledges contributions received from others.",
-            "summaryHi": "Glory meaningful efforts ka appreciation; gratitude jo help mili usko acknowledge. Thanks dena healthy reciprocity, but boundaries maintain.",
-            "english": "Glory (gaurav) in UHV is recognition of people who have made efforts toward excellence; gratitude (kritagyata) acknowledges contributions received from others. These values can motivate reciprocity without requiring unlimited obligation or idealization.",
-            "hinglish": "Glory meaningful efforts ka appreciation; gratitude jo help mili usko acknowledge. Thanks dena healthy reciprocity, but boundaries maintain.",
-            "examples": [
-              {
-                "question": "How can a student express gratitude academically?",
-                "solution": "Credit collaborators and acknowledge useful feedback or support.",
-                "solutionHi": "Team credit aur mentor feedback acknowledge.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Love",
-            "summary": "In UHV, love (prem) is presented as a complete value of relationship, extending a sense of relatedness and goodwill toward all human beings.",
-            "summaryHi": "Course mein love broader universal relatedness aur goodwill hai, romantic context tak limited nahi. Dignity respect karo, harmful behavior tolerate karna zaroori nahi.",
-            "english": "In UHV, love (prem) is presented as a complete value of relationship, extending a sense of relatedness and goodwill toward all human beings. It includes recognition of dignity and concern for mutual fulfillment. The concept is broader than romantic attachment and does not require accepting harmful actions.",
-            "hinglish": "Course mein love broader universal relatedness aur goodwill hai, romantic context tak limited nahi. Dignity respect karo, harmful behavior tolerate karna zaroori nahi.",
-            "examples": [
-              {
-                "question": "How can universal goodwill appear in engineering?",
-                "solution": "Design accessible, fair systems and consider effects on diverse users.",
-                "solutionHi": "Accessibility aur fairness users ke well-being ko recognize karte hain.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Justice in relationships",
-            "summary": "UHV defines justice (nyaya) through recognition of relationship values, their fulfillment, evaluation and resulting mutual happiness.",
-            "summaryHi": "Relationship mein value pehchano, fulfill karo, result evaluate. Fair contribution aur communication.",
-            "english": "UHV defines justice (nyaya) through recognition of relationship values, their fulfillment, evaluation and resulting mutual happiness. In practical terms, fairness includes transparent expectations, accountability and respect. It should not be confused with formal legal definitions alone.",
-            "hinglish": "Relationship mein value pehchano, fulfill karo, result evaluate. Fair contribution aur communication. Legal justice alag domain bhi hai; UHV interpersonal framework.",
-            "examples": [
-              {
-                "question": "How can project credit demonstrate justice?",
-                "solution": "Recognize actual contributions and agree fairly on authorship.",
-                "solutionHi": "Actual effort ke according transparent credit.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Recognize relationship values",
-              "Fulfill through fair actions",
-              "Evaluate outcomes",
-              "Mutual fulfillment as goal"
-            ]
-          },
-          {
-            "title": "Understanding society",
-            "summary": "Society consists of interconnected people, institutions and relationships.",
-            "summaryHi": "Society sirf crowd nahi, relationships aur systems. UHV goals: individual understanding, family adequacy, social trust, nature coexistence.",
-            "english": "Society consists of interconnected people, institutions and relationships. UHV describes comprehensive human goals including right understanding in individuals, prosperity in families, trust/fearlessness in society and coexistence with nature. These are aspirational framework goals, not claims all societies already meet them.",
-            "hinglish": "Society sirf crowd nahi, relationships aur systems. UHV goals: individual understanding, family adequacy, social trust, nature coexistence. Real issues ko in goals se evaluate kar sakte hain.",
-            "examples": [
-              {
-                "question": "Why does social trust matter?",
-                "solution": "It supports cooperation and lowers uncertainty, while accountability remains important.",
-                "solutionHi": "Trust collaboration easier, accountability bhi zaroori.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Undivided society",
-            "summary": "Akhand samaj (undivided society) is a UHV ideal of recognizing shared humanity beyond narrow divisions and fostering mutually fulfilling relationships.",
-            "summaryHi": "Undivided ka matlab diversity erase nahi. Differences ke bawajood common dignity aur cooperation.",
-            "english": "Akhand samaj (undivided society) is a UHV ideal of recognizing shared humanity beyond narrow divisions and fostering mutually fulfilling relationships. It does not mean erasing cultural differences or disagreement. Inclusion, dialogue and fairness support the aspiration.",
-            "hinglish": "Undivided ka matlab diversity erase nahi. Differences ke bawajood common dignity aur cooperation. Disagreement respectful ho sakta hai.",
-            "examples": [
-              {
-                "question": "Give a campus example.",
-                "solution": "Include students across branches and backgrounds in shared resources and opportunities.",
-                "solutionHi": "Different branches ko fair access.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Universal human order",
-            "summary": "Universal human order (sarvabhaum vyavastha) is an aspirational arrangement extending harmony from family to society and nature through just relationships, appropriate production, education, health and exchange systems.",
-            "summaryHi": "Family se wider systems tak mutual fulfillment. Education, health, production aur exchange ko human well-being aur sustainability ke perspective se evaluate.",
-            "english": "Universal human order (sarvabhaum vyavastha) is an aspirational arrangement extending harmony from family to society and nature through just relationships, appropriate production, education, health and exchange systems. It is a normative UHV concept, not a single compulsory political design.",
-            "hinglish": "Family se wider systems tak mutual fulfillment. Education, health, production aur exchange ko human well-being aur sustainability ke perspective se evaluate. One fixed political model nahi.",
-            "examples": [
-              {
-                "question": "How might a resource hub reflect this ideal?",
-                "solution": "Provide equitable access, privacy-respecting design and sustainable maintenance.",
-                "solutionHi": "Fair access, privacy, maintainable system.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "u4",
-        "title": "Harmony in Nature and Existence",
-        "chapters": [
-          {
-            "title": "Understanding nature",
-            "summary": "Nature comprises material, biological and other interacting processes and systems.",
-            "summaryHi": "Nature interconnected systems hai. Water/carbon cycles, plants, animals, humans interact.",
-            "english": "Nature comprises material, biological and other interacting processes and systems. UHV emphasizes observing interdependence, cycles and mutual fulfillment. Scientific ecology explains many interactions through energy flows and material cycles; not all interactions are harmonious in the ordinary sense (competition and predation also occur).",
-            "hinglish": "Nature interconnected systems hai. Water/carbon cycles, plants, animals, humans interact. UHV mutual fulfillment focus karta hai, ecology competition bhi recognize karti hai.",
-            "examples": [
-              {
-                "question": "Why are nutrient cycles important?",
-                "solution": "They recycle essential materials and support ecosystem functioning.",
-                "solutionHi": "Nutrients reuse, ecosystem support.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Four orders of nature",
-            "summary": "The UHV framework groups nature into material order (inanimate physical matter), plant/bio order (plants and related living processes), animal order and human order.",
-            "summaryHi": "UHV four orders: material, bio, animal, human. Course distinction human understanding/values emphasize karta hai; science mein humans biologically animals hain.",
-            "english": "The UHV framework groups nature into material order (inanimate physical matter), plant/bio order (plants and related living processes), animal order and human order. It highlights activities and interdependence. This philosophical grouping differs from modern biological taxonomy, where humans are animals biologically.",
-            "hinglish": "UHV four orders: material, bio, animal, human. Course distinction human understanding/values emphasize karta hai; science mein humans biologically animals hain. Framework aur taxonomy confuse mat karo.",
-            "examples": [
-              {
-                "question": "List the four orders.",
-                "solution": "Material, plant/bio, animal, human.",
-                "solutionHi": "Material, plant, animal, human.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Material order",
-            "summary": "Material order includes physical substances such as minerals, soil, water and air in UHV classification.",
-            "summaryHi": "Soil, minerals, water material order examples. Matter transform hota hai, organisms ko resources milte hain.",
-            "english": "Material order includes physical substances such as minerals, soil, water and air in UHV classification. Its processes include composition, decomposition and physical/chemical transformations. It provides substrates and resources for organisms; material use creates environmental responsibilities.",
-            "hinglish": "Soil, minerals, water material order examples. Matter transform hota hai, organisms ko resources milte hain. Extraction/waste effects consider.",
-            "examples": [
-              {
-                "question": "How does soil support plant order?",
-                "solution": "It provides minerals, water storage and physical anchoring, alongside biological interactions.",
-                "solutionHi": "Minerals, moisture, support.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Plant or bio order",
-            "summary": "Plant/bio order emphasizes living processes such as growth, metabolism and reproduction in plants within the UHV model.",
-            "summaryHi": "Plants grow, photosynthesize, reproduce. Material order se nutrients/water, sunlight energy.",
-            "english": "Plant/bio order emphasizes living processes such as growth, metabolism and reproduction in plants within the UHV model. Photosynthesis converts light energy into chemical energy, supporting food webs and oxygen cycling. Plants depend on water, nutrients and environmental conditions.",
-            "hinglish": "Plants grow, photosynthesize, reproduce. Material order se nutrients/water, sunlight energy. Food chains aur ecosystem mein role.",
-            "examples": [
-              {
-                "question": "What is the role of photosynthesis?",
-                "solution": "Convert light energy into chemical energy in organic compounds.",
-                "solutionHi": "Light energy stored chemical form mein.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Animal order",
-            "summary": "Animal order in UHV includes living beings with bodily needs and behavior, often described with sensation and activities.",
-            "summaryHi": "Animals food web aur ecosystem processes mein role. UHV body/sensation aspects discuss karta hai; real cognition species-wise diverse.",
-            "english": "Animal order in UHV includes living beings with bodily needs and behavior, often described with sensation and activities. Animals participate in food webs, pollination, seed dispersal and nutrient cycles. Scientific understanding recognizes diverse animal cognition and behavior.",
-            "hinglish": "Animals food web aur ecosystem processes mein role. UHV body/sensation aspects discuss karta hai; real cognition species-wise diverse. Responsible interaction essential.",
-            "examples": [
-              {
-                "question": "How do pollinators support ecosystems?",
-                "solution": "They facilitate reproduction of many plants, supporting biodiversity and food production.",
-                "solutionHi": "Pollen transfer se plant reproduction support.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Human order",
-            "summary": "Human order in UHV highlights the capacity for self-exploration, understanding and ethical responsibility in addition to physical needs.",
-            "summaryHi": "Humans decisions aur technology se nature/social systems affect karte hain. UHV understanding aur responsibility emphasize.",
-            "english": "Human order in UHV highlights the capacity for self-exploration, understanding and ethical responsibility in addition to physical needs. Human technology can greatly affect ecosystems and societies. Responsible action involves assessing consequences, fairness and sustainability.",
-            "hinglish": "Humans decisions aur technology se nature/social systems affect karte hain. UHV understanding aur responsibility emphasize. Capability ke saath accountability.",
-            "examples": [
-              {
-                "question": "What responsibility accompanies engineering capability?",
-                "solution": "Consider safety, social impact and environmental consequences.",
-                "solutionHi": "Technical power ke saath impact evaluation.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Interconnectedness and mutual fulfilment",
-            "summary": "Orders interact through material cycles, energy flows and ecological relationships.",
-            "summaryHi": "Sab orders isolated nahi: decomposers nutrients return, plants food provide, animals ecological roles. Humans waste/resource decisions se balance affect.",
-            "english": "Orders interact through material cycles, energy flows and ecological relationships. UHV interprets these as opportunities for mutual fulfillment, especially responsible human participation.\n\nExamples include decomposition returning nutrients and plants supporting food webs. Human activities can disrupt systems, so sustainability requires evidence-based choices.",
-            "hinglish": "Sab orders isolated nahi: decomposers nutrients return, plants food provide, animals ecological roles. Humans waste/resource decisions se balance affect. Mutual fulfillment ideal ko actual evidence se assess.",
-            "examples": [
-              {
-                "question": "How does composting illustrate interdependence conceptually?",
-                "solution": "Decomposition returns organic matter and nutrients to soil, supporting plant growth.",
-                "solutionHi": "Organic matter breakdown se soil nutrients support.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ],
-            "diagramFlow": [
-              "Nutrients in soil",
-              "Plant uptake",
-              "Food web and organic matter",
-              "Decomposition returns nutrients"
-            ]
-          },
-          {
-            "title": "Coexistence",
-            "summary": "UHV describes existence as coexistence of units in space and emphasizes recognizing interdependence rather than isolated existence.",
-            "summaryHi": "Coexistence = units aur systems ek shared existence mein interconnected. UHV philosophical view; science specific interactions test karti hai.",
-            "english": "UHV describes existence as coexistence of units in space and emphasizes recognizing interdependence rather than isolated existence. It is a philosophical perspective; physical and ecological sciences provide specific testable models of interaction. In ethical practice, coexistence motivates choices compatible with others and environment.",
-            "hinglish": "Coexistence = units aur systems ek shared existence mein interconnected. UHV philosophical view; science specific interactions test karti hai. Practical lesson: apne decisions ka wider impact consider.",
-            "examples": [
-              {
-                "question": "Give an example in technology.",
-                "solution": "Design devices for longer service life and responsible disposal to reduce environmental burden.",
-                "solutionHi": "Repairable design aur responsible waste handling.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Professional ethics",
-            "summary": "Professional ethics concerns responsibilities such as safety, honesty, competence, fairness, privacy, accountability and public interest.",
-            "summaryHi": "Engineer ka kaam sirf functional product nahi; safe, honest, privacy-aware aur accountable bhi. Bugs/limitations disclose karo, users mislead nahi.",
-            "english": "Professional ethics concerns responsibilities such as safety, honesty, competence, fairness, privacy, accountability and public interest. Engineers must communicate limitations, avoid deception and conflicts of interest, and follow relevant standards. UHV connects professional competence to human and environmental well-being.",
-            "hinglish": "Engineer ka kaam sirf functional product nahi; safe, honest, privacy-aware aur accountable bhi. Bugs/limitations disclose karo, users mislead nahi. Skill + values.",
-            "examples": [
-              {
-                "question": "A developer finds a serious privacy flaw. Ethical response?",
-                "solution": "Report through appropriate channels, mitigate responsibly, and avoid exploiting or concealing it.",
-                "solutionHi": "Responsible report, fix/mitigate, exploit or hide nahi.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Ethical human conduct",
-            "summary": "UHV associates ethical conduct with right understanding, values and consistent behavior that supports mutual fulfillment.",
-            "summaryHi": "Values bolna enough nahi, actions match hone chahiye. Intent good ho but harmful outcome ho to correct/learn.",
-            "english": "UHV associates ethical conduct with right understanding, values and consistent behavior that supports mutual fulfillment. It can be assessed through intentions, actions and consequences, recognizing conflicts may require reasoning and accountability. Integrity means consistency rather than merely public appearance.",
-            "hinglish": "Values bolna enough nahi, actions match hone chahiye. Intent good ho but harmful outcome ho to correct/learn. Ethical decisions context aur stakeholders consider.",
-            "examples": [
-              {
-                "question": "Why is academic honesty ethical?",
-                "solution": "It respects fair evaluation, learning and trust.",
-                "solutionHi": "Cheating avoid karna fairness aur trust preserve.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
-          },
-          {
-            "title": "Holistic development",
-            "summary": "Holistic development integrates intellectual learning, physical well-being, relationships, ethical reasoning, practical skills and environmental awareness.",
-            "summaryHi": "Sirf marks ya coding output se poori growth measure nahi. Concepts, skills, care, relationships, ethics aur sustainability integrate.",
-            "english": "Holistic development integrates intellectual learning, physical well-being, relationships, ethical reasoning, practical skills and environmental awareness. UHV views education as more than technical competence or grades. Balanced development is gradual and context-sensitive; no single measure captures it.",
-            "hinglish": "Sirf marks ya coding output se poori growth measure nahi. Concepts, skills, care, relationships, ethics aur sustainability integrate. Gradual manageable growth.",
-            "examples": [
-              {
-                "question": "How can a student apply holistic development?",
-                "solution": "Study concepts, build projects responsibly, maintain rest and collaborate fairly.",
-                "solutionHi": "Study + practical project + care + fair teamwork.",
-                "source": "Original exam-style practice — not a verified PYQ"
-              }
-            ]
+            "formula": "T(n)=\\Theta(n^2)",
+            "simulation": "complexity"
           }
         ]
       }
@@ -5062,8 +5383,8 @@ window.SAMX_CONTENT = [
             "title": "OSI and TCP/IP models",
             "summary": "OSI has seven conceptual layers: physical, data link, network, transport, session, presentation, application.",
             "summaryHi": "OSI bottom se Physical, Data Link, Network, Transport, Session, Presentation, Application. TCP/IP practical stack fewer layers.",
-            "english": "OSI has seven conceptual layers: physical, data link, network, transport, session, presentation, application. TCP/IP commonly uses link, internet, transport and application (some texts split physical/link).\n\nIP provides addressing/routing; TCP reliable ordered byte stream, UDP datagrams without built-in delivery guarantee; application protocols provide user-level services. Mapping is approximate.",
-            "hinglish": "OSI bottom se Physical, Data Link, Network, Transport, Session, Presentation, Application. TCP/IP practical stack fewer layers.\n\nIP route, TCP reliable stream, UDP datagrams, HTTP app protocol. OSI vs TCP/IP one-to-one exact nahi.",
+            "english": "OSI has seven conceptual layers: physical, data link, network, transport, session, presentation, application. TCP/IP commonly uses link, internet, transport and application (some texts split physical/link).\n\nIP provides addressing/routing; TCP reliable ordered byte stream, UDP datagrams without built-in delivery guarantee; application protocols provide user-level services. Mapping is approximate.\n\nOSI layers top to bottom: Application, Presentation, Session, Transport, Network, Data Link, Physical. TCP/IP groups top three as application, then transport, internet, network access. Mnemonic: All People Seem To Need Data Processing.",
+            "hinglish": "OSI bottom se Physical, Data Link, Network, Transport, Session, Presentation, Application. TCP/IP practical stack fewer layers.\n\nIP route, TCP reliable stream, UDP datagrams, HTTP app protocol. OSI vs TCP/IP one-to-one exact nahi.\n\nOSI top se: Application, Presentation, Session, Transport, Network, Data Link, Physical. TCP/IP top 3 ko application mein group karta; transport, internet, network access remaining. Mnemonic All People Seem To Need Data Processing.",
             "examples": [
               {
                 "question": "At which layer does IP primarily operate?",
@@ -5075,26 +5396,33 @@ window.SAMX_CONTENT = [
             "table": [
               [
                 "OSI",
-                "TCP/IP (approximate)"
+                "TCP/IP",
+                "Example role"
               ],
               [
-                "Application / Presentation / Session",
-                "Application"
+                "Application/Presentation/Session",
+                "Application",
+                "HTTP/MQTT"
               ],
               [
                 "Transport",
-                "Transport"
+                "Transport",
+                "TCP/UDP"
               ],
               [
                 "Network",
-                "Internet"
+                "Internet",
+                "IP routing"
               ],
               [
-                "Data link / Physical",
-                "Link"
+                "Data Link/Physical",
+                "Network access",
+                "Ethernet/Wi-Fi"
               ]
             ],
-            "mnemonic": "Please Do Not Throw Sausage Pizza Away (bottom to top)."
+            "mnemonic": "Please Do Not Throw Sausage Pizza Away (bottom to top).",
+            "image": "assets/osi-tcp.svg",
+            "imageAlt": "OSI and TCP/IP layers"
           },
           {
             "title": "Evolution of IoT",
@@ -5196,14 +5524,20 @@ window.SAMX_CONTENT = [
             "title": "Sensor characteristics and selection",
             "summary": "Range is measurable interval; sensitivity output change/input change; resolution smallest distinguishable change; accuracy closeness to reference; precision repeatability; response time tracks dynamics; drift changes output over time.",
             "summaryHi": "Sensor choose karte waqt range, accuracy, precision, sensitivity, resolution, response, drift. Accurate target ke near, precise repeats close.",
-            "english": "Range is measurable interval; sensitivity output change/input change; resolution smallest distinguishable change; accuracy closeness to reference; precision repeatability; response time tracks dynamics; drift changes output over time. Selection also considers calibration, environment, power, interface and cost. High resolution does not guarantee accuracy.",
-            "hinglish": "Sensor choose karte waqt range, accuracy, precision, sensitivity, resolution, response, drift. Accurate target ke near, precise repeats close.\n\nHigh digits display means necessarily accurate nahi. Environment aur calibration check.",
+            "english": "Range is measurable interval; sensitivity output change/input change; resolution smallest distinguishable change; accuracy closeness to reference; precision repeatability; response time tracks dynamics; drift changes output over time. Selection also considers calibration, environment, power, interface and cost. High resolution does not guarantee accuracy.\n\nSensitivity is output change per input change. Accuracy means closeness to reference; precision means repeatability. Resolution is the smallest distinguishable change. Drift is change over time. Choose range, calibration, environment, energy and connectivity based on requirements.",
+            "hinglish": "Sensor choose karte waqt range, accuracy, precision, sensitivity, resolution, response, drift. Accurate target ke near, precise repeats close.\n\nHigh digits display means necessarily accurate nahi. Environment aur calibration check.\n\nSensitivity = output change/input change. Accuracy true/reference ke close; precision repeated readings close. Resolution smallest detectable change. Drift time ke saath shift. Range, calibration, environment aur energy ko requirements ke hisaab se choose karo.",
             "examples": [
               {
                 "question": "A sensor repeats 30.0 consistently when reference is 28.0. Accurate or precise?",
                 "solution": "Precise but inaccurate relative to reference; likely systematic bias.",
                 "solutionHi": "Repeatability good, true reference se 2 off.",
                 "source": "Original exam-style practice — not a verified PYQ"
+              },
+              {
+                "question": "0.2 V change for 10°C: sensitivity?",
+                "solution": "S=0.2/10=0.02 V/°C.",
+                "solutionHi": "0.2 ko 10 se divide karo: 0.02 V/°C.",
+                "source": "Original worked example — not a verified PYQ"
               }
             ]
           },
@@ -5236,7 +5570,9 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "mnemonic": "Sensor senses; actuator acts."
+            "mnemonic": "Sensor senses; actuator acts.",
+            "image": "assets/sensor-actuator.svg",
+            "imageAlt": "Sensor-controller-actuator feedback loop"
           }
         ]
       },
@@ -5315,8 +5651,8 @@ window.SAMX_CONTENT = [
             "title": "Edge, fog and cloud processing",
             "summary": "Edge processing occurs at or near devices, enabling low latency and local operation.",
             "summaryHi": "Edge device ke paas, fog intermediate gateway/local server, cloud remote scalable data centre. Fast local alerts edge, multiple rooms aggregation fog, long-term analytics cloud.",
-            "english": "Edge processing occurs at or near devices, enabling low latency and local operation. Fog commonly refers to intermediate distributed computing between edge and cloud, such as gateways/local clusters.\n\nCloud offers centralized elastic resources and cross-device analytics. Boundaries vary by terminology; compare placement, latency, connectivity and capacity.",
-            "hinglish": "Edge device ke paas, fog intermediate gateway/local server, cloud remote scalable data centre. Fast local alerts edge, multiple rooms aggregation fog, long-term analytics cloud. Labels architecture-specific ho sakte hain.",
+            "english": "Edge processing occurs at or near devices, enabling low latency and local operation. Fog commonly refers to intermediate distributed computing between edge and cloud, such as gateways/local clusters.\n\nCloud offers centralized elastic resources and cross-device analytics. Boundaries vary by terminology; compare placement, latency, connectivity and capacity.\n\nEdge processes near source for low latency; fog aggregates at intermediate nodes; cloud handles elastic remote analytics. Example: local camera counts objects, gateway aggregates counts, cloud analyzes long-term trends.",
+            "hinglish": "Edge device ke paas, fog intermediate gateway/local server, cloud remote scalable data centre. Fast local alerts edge, multiple rooms aggregation fog, long-term analytics cloud. Labels architecture-specific ho sakte hain.\n\nEdge source ke paas low latency; fog middle gateway par aggregation; cloud remote large analytics. Example camera count local, gateway combine, cloud long-term trends.",
             "examples": [
               {
                 "question": "Where should a time-sensitive offline-capable safety alert be evaluated conceptually?",
@@ -5332,27 +5668,33 @@ window.SAMX_CONTENT = [
             ],
             "table": [
               [
-                "Placement",
-                "Typical role",
-                "Trade-off"
-              ],
-              [
+                "Feature",
                 "Edge",
-                "Near-source processing",
-                "Limited capacity"
-              ],
-              [
                 "Fog",
-                "Local aggregation",
-                "Distributed management"
+                "Cloud"
               ],
               [
-                "Cloud",
-                "Large-scale analytics",
-                "Network dependence"
+                "Location",
+                "Device/nearby",
+                "Intermediate",
+                "Remote"
+              ],
+              [
+                "Latency",
+                "Typically low",
+                "Intermediate",
+                "Network-dependent"
+              ],
+              [
+                "Role",
+                "Local decisions",
+                "Aggregation",
+                "Long-term analytics"
               ]
             ],
-            "meme": "Edge: “I can answer locally.” Cloud: “Send the historical data, then.”"
+            "meme": "Edge: “I can answer locally.” Cloud: “Send the historical data, then.”",
+            "image": "assets/edge-fog-cloud.svg",
+            "imageAlt": "Edge, fog and cloud architecture"
           },
           {
             "title": "IoT device design",
@@ -5587,8 +5929,8 @@ window.SAMX_CONTENT = [
             "title": "Service Level Agreements (SLA)",
             "summary": "An SLA is an agreement defining service commitments, measurement methods, exclusions, responsibilities and remedies.",
             "summaryHi": "SLA provider-customer commitment. SLI actual measured metric, SLO target, SLA agreement/remedy.",
-            "english": "An SLA is an agreement defining service commitments, measurement methods, exclusions, responsibilities and remedies. Metrics may include availability, latency or support response.\n\nSLI is measured indicator; SLO target; SLA contractual commitment. Availability percent depends on time window and allowed exclusions. 99.9% over 30 days corresponds arithmetically to 43.2 minutes downtime if all downtime counted.",
-            "hinglish": "SLA provider-customer commitment. SLI actual measured metric, SLO target, SLA agreement/remedy.\n\n99.9% ka remaining 0.1% time downtime budget. Exclusions/window check karo.",
+            "english": "An SLA is an agreement defining service commitments, measurement methods, exclusions, responsibilities and remedies. Metrics may include availability, latency or support response.\n\nSLI is measured indicator; SLO target; SLA contractual commitment. Availability percent depends on time window and allowed exclusions. 99.9% over 30 days corresponds arithmetically to 43.2 minutes downtime if all downtime counted.\n\nAvailability = (total time−downtime)/total time ×100. For 30 days total 43,200 minutes. At 99.9% availability, equivalent downtime is 43.2 minutes, subject to SLA exclusions and measurement windows.",
+            "hinglish": "SLA provider-customer commitment. SLI actual measured metric, SLO target, SLA agreement/remedy.\n\n99.9% ka remaining 0.1% time downtime budget. Exclusions/window check karo.\n\n30 days = 43,200 min. 99.9% availability par 0.1% downtime = 43.2 min. Actual SLA contract ki exclusions/measurement period check karna chahiye.",
             "examples": [
               {
                 "question": "Calculate allowable downtime for 99.9% in 30 days, no exclusions.",
@@ -5603,7 +5945,8 @@ window.SAMX_CONTENT = [
                 "source": "Original exam-style practice — not a verified PYQ"
               }
             ],
-            "formula": "D=T\\left(1-\\frac{A}{100}\\right)"
+            "formula": "A=\\frac{T-D}{T}\\times100\\%",
+            "simulation": "sla"
           },
           {
             "title": "Sensor-cloud architecture",
@@ -5844,8 +6187,8 @@ window.SAMX_CONTENT = [
             "title": "Data collection and analysis",
             "summary": "Collect data with documented sampling, schema, units, timestamps, consent and quality checks.",
             "summaryHi": "Data collect planned schema, time/unit, permission. Clean missing/outliers with reason, explore graph/statistics, model validate.",
-            "english": "Collect data with documented sampling, schema, units, timestamps, consent and quality checks. Clean duplicates/missing values transparently, explore distributions and time trends, choose appropriate statistics/models, validate and communicate uncertainty.\n\nPreserve provenance and avoid leakage between training and testing. Analysis should answer a defined question.",
-            "hinglish": "Data collect planned schema, time/unit, permission. Clean missing/outliers with reason, explore graph/statistics, model validate.\n\nTraining/test leak avoid. Insight with limitations report.",
+            "english": "Collect data with documented sampling, schema, units, timestamps, consent and quality checks. Clean duplicates/missing values transparently, explore distributions and time trends, choose appropriate statistics/models, validate and communicate uncertainty.\n\nPreserve provenance and avoid leakage between training and testing. Analysis should answer a defined question.\n\nIllustrative temperature readings: 22,24,26,29,31,32,31,28 °C. Sum 223, count 8, mean 27.875°C. Analytics may also detect anomalies, visualize trends and model future behaviour.",
+            "hinglish": "Data collect planned schema, time/unit, permission. Clean missing/outliers with reason, explore graph/statistics, model validate.\n\nTraining/test leak avoid. Insight with limitations report.\n\nExample readings 22,24,26,29,31,32,31,28 °C. Sum 223, n=8, mean 27.875°C. Ye illustrative data hai, real sensor readings nahi.",
             "examples": [
               {
                 "question": "Given readings 20,22,24, find mean; what is limitation?",
@@ -5861,7 +6204,8 @@ window.SAMX_CONTENT = [
               "Explore and analyze",
               "Validate findings",
               "Communicate limitations"
-            ]
+            ],
+            "simulation": "temperature"
           }
         ]
       }
@@ -5972,8 +6316,8 @@ window.SAMX_CONTENT = [
             "title": "Subject-verb agreement",
             "summary": "A finite verb agrees with subject in person/number where English marks it: he works, they work; singular is/has, plural are/have.",
             "summaryHi": "Verb actual subject se match, nearest noun hamesha subject nahi. 'List of topics is' because list singular. Each/everyone singular.",
-            "english": "A finite verb agrees with subject in person/number where English marks it: he works, they work; singular is/has, plural are/have. Ignore intervening phrases.\n\nSubjects joined by and usually plural; with or/nor, standard classroom conventions often agree with nearer subject, though rewrite awkward cases. Indefinite pronouns such as each/everyone usually singular.",
-            "hinglish": "Verb actual subject se match, nearest noun hamesha subject nahi. 'List of topics is' because list singular. Each/everyone singular.\n\nAnd usually plural. Complex or/nor sentence rewrite for clarity.",
+            "english": "A finite verb agrees with subject in person/number where English marks it: he works, they work; singular is/has, plural are/have. Ignore intervening phrases.\n\nSubjects joined by and usually plural; with or/nor, standard classroom conventions often agree with nearer subject, though rewrite awkward cases. Indefinite pronouns such as each/everyone usually singular.\n\nThird-person singular simple present generally takes -s/-es: he works. Each/every normally takes singular agreement. A number of students are; the number of students is. Information is uncountable. With as well as, agree with the main subject.",
+            "hinglish": "Verb actual subject se match, nearest noun hamesha subject nahi. 'List of topics is' because list singular. Each/everyone singular.\n\nAnd usually plural. Complex or/nor sentence rewrite for clarity.\n\nHe works, they work. Each/every ke saath generally singular. A number of students are, the number of students is. Information uncountable hai. As well as main subject ki agreement change nahi karta.",
             "examples": [
               {
                 "question": "Correct: The list of experiments are ready.",
@@ -6115,8 +6459,8 @@ window.SAMX_CONTENT = [
             "title": "Present, past and future tenses",
             "summary": "English combines time reference with aspect: simple, progressive, perfect and perfect progressive.",
             "summaryHi": "Simple habit/fact, continuous ongoing, perfect reference time se pehle connected result, perfect continuous duration. Past event vs earlier past, future will/going to.",
-            "english": "English combines time reference with aspect: simple, progressive, perfect and perfect progressive. Present simple habits/facts, progressive ongoing; past simple completed past, past perfect earlier-than-past; future expressions include will, going to and scheduled present.\n\nPerfect connects earlier events to a reference time. Choose tense by intended timeline, not signal word alone.",
-            "hinglish": "Simple habit/fact, continuous ongoing, perfect reference time se pehle connected result, perfect continuous duration. Past event vs earlier past, future will/going to. Context timeline draw karo.",
+            "english": "English combines time reference with aspect: simple, progressive, perfect and perfect progressive. Present simple habits/facts, progressive ongoing; past simple completed past, past perfect earlier-than-past; future expressions include will, going to and scheduled present.\n\nPerfect connects earlier events to a reference time. Choose tense by intended timeline, not signal word alone.\n\nThe twelve commonly taught forms pair time reference and aspect. Simple: habit/completed event/future intention; continuous: in progress; perfect: prior event linked to reference time; perfect continuous: duration up to reference time. Since marks starting point; for marks duration.",
+            "hinglish": "Simple habit/fact, continuous ongoing, perfect reference time se pehle connected result, perfect continuous duration. Past event vs earlier past, future will/going to. Context timeline draw karo.\n\n12 forms mein time aur aspect combine. Simple habit/event, continuous ongoing, perfect reference time se pehle ka link, perfect continuous duration. Since starting point, for duration.",
             "examples": [
               {
                 "question": "Correct: By the time class started, I finished the assignment. (Earlier completion emphasized.)",
@@ -6124,14 +6468,84 @@ window.SAMX_CONTENT = [
                 "solutionHi": "Assignment class start se pehle, past perfect had finished.",
                 "source": "Original exam-style practice — not a verified PYQ"
               }
-            ]
+            ],
+            "table": [
+              [
+                "Form",
+                "Pattern",
+                "Example"
+              ],
+              [
+                "Simple present",
+                "S + V1/s",
+                "I study."
+              ],
+              [
+                "Present continuous",
+                "am/is/are + V-ing",
+                "I am studying."
+              ],
+              [
+                "Present perfect",
+                "has/have + V3",
+                "I have studied."
+              ],
+              [
+                "Present perfect continuous",
+                "has/have been + V-ing",
+                "I have been studying."
+              ],
+              [
+                "Simple past",
+                "V2",
+                "I studied."
+              ],
+              [
+                "Past continuous",
+                "was/were + V-ing",
+                "I was studying."
+              ],
+              [
+                "Past perfect",
+                "had + V3",
+                "I had studied."
+              ],
+              [
+                "Past perfect continuous",
+                "had been + V-ing",
+                "I had been studying."
+              ],
+              [
+                "Simple future",
+                "will + V1",
+                "I will study."
+              ],
+              [
+                "Future continuous",
+                "will be + V-ing",
+                "I will be studying."
+              ],
+              [
+                "Future perfect",
+                "will have + V3",
+                "I will have studied."
+              ],
+              [
+                "Future perfect continuous",
+                "will have been + V-ing",
+                "I will have been studying."
+              ]
+            ],
+            "simulation": "tense",
+            "image": "assets/tense-timeline.svg",
+            "imageAlt": "Past, present and future timeline"
           },
           {
             "title": "Active and passive voice",
             "summary": "Active clause foregrounds actor: subject performs action.",
             "summaryHi": "Active doer subject, passive receiver subject. Object ko subject banao, tense-matched be + V3.",
-            "english": "Active clause foregrounds actor: subject performs action. Passive foregrounds affected entity, typically be + past participle, with optional by-agent.\n\nPreserve tense/aspect and meaning: 'They tested the circuit' → 'The circuit was tested.' Only verbs with suitable object structures generally form ordinary passives. Passive useful in methods when agent irrelevant.",
-            "hinglish": "Active doer subject, passive receiver subject. Object ko subject banao, tense-matched be + V3.\n\nAgent by optional. Technical report process emphasize kar sakta, but unclear responsibility avoid.",
+            "english": "Active clause foregrounds actor: subject performs action. Passive foregrounds affected entity, typically be + past participle, with optional by-agent.\n\nPreserve tense/aspect and meaning: 'They tested the circuit' → 'The circuit was tested.' Only verbs with suitable object structures generally form ordinary passives. Passive useful in methods when agent irrelevant.\n\nPassive formation: object becomes subject; choose tense-appropriate be + past participle. Simple present: writes → is written; present continuous: is writing → is being written; present perfect: has written → has been written; past: wrote → was written; future: will write → will be written. Intransitive verbs usually do not have ordinary passive equivalents.",
+            "hinglish": "Active doer subject, passive receiver subject. Object ko subject banao, tense-matched be + V3.\n\nAgent by optional. Technical report process emphasize kar sakta, but unclear responsibility avoid.\n\nObject ko subject banaao, tense ke according be + V3. Writes→is written, is writing→is being written, has written→has been written, wrote→was written, will write→will be written. Intransitive verb ka ordinary passive generally nahi.",
             "examples": [
               {
                 "question": "Change: The students are writing the report.",
@@ -6253,7 +6667,9 @@ window.SAMX_CONTENT = [
               "Message via channel",
               "Receiver decodes",
               "Feedback to sender"
-            ]
+            ],
+            "image": "assets/communication.svg",
+            "imageAlt": "Communication and feedback model"
           },
           {
             "title": "Verbal and non-verbal communication",
@@ -6379,8 +6795,8 @@ window.SAMX_CONTENT = [
             "title": "Phonetic transcription",
             "summary": "IPA transcription represents sounds rather than letters.",
             "summaryHi": "IPA sound symbols. / / phoneme-level, [ ] actual detailed sound. ˈ stress marker. Accent specify when variants differ.",
-            "english": "IPA transcription represents sounds rather than letters. Broad phonemic transcription uses slashes / /, narrow phonetic detail brackets [ ].\n\nStress marked with ˈ before stressed syllable. Choose an accent convention; e.g. common British-style broad 'cat' /kæt/, 'ship' /ʃɪp/. Pronunciation differences can change transcription legitimately.",
-            "hinglish": "IPA sound symbols. / / phoneme-level, [ ] actual detailed sound. ˈ stress marker. Accent specify when variants differ. Letters count se symbols count necessarily same nahi.",
+            "english": "IPA transcription represents sounds rather than letters. Broad phonemic transcription uses slashes / /, narrow phonetic detail brackets [ ].\n\nStress marked with ˈ before stressed syllable. Choose an accent convention; e.g. common British-style broad 'cat' /kæt/, 'ship' /ʃɪp/. Pronunciation differences can change transcription legitimately.\n\nBroad British-model examples: cat /kæt/, book /bʊk/, school /skuːl/, student /ˈstjuːdənt/, computer /kəmˈpjuːtə/, teacher /ˈtiːtʃə/, science /ˈsaɪəns/, technology /tekˈnɒlədʒi/. Primary stress /ˈ/ and secondary /ˌ/ precede stressed syllables. Accent variation is normal.",
+            "hinglish": "IPA sound symbols. / / phoneme-level, [ ] actual detailed sound. ˈ stress marker. Accent specify when variants differ. Letters count se symbols count necessarily same nahi.\n\nIPA spelling nahi, sound represent karta hai. Cat /kæt/, book /bʊk/, student /ˈstjuːdənt/, computer /kəmˈpjuːtə/, science /ˈsaɪəns/. /ˈ/ primary stress, /ˌ/ secondary. Accent variation normal hai.",
             "examples": [
               {
                 "question": "Transcribe 'ship' broadly.",
@@ -6490,8 +6906,8 @@ window.SAMX_CONTENT = [
             "title": "The Secret of Work – Swami Vivekananda",
             "summary": "Study guide (original summary, not the assigned text): Vivekananda's Karma Yoga discussion of work emphasizes action, character shaped by repeated actions, freedom from attachment to results, and selfless service.",
             "summaryHi": "Work ka purpose sirf reward nahi; repeated actions character shape, duty/service aur result attachment se freedom themes. Nonattachment = careless work nahi.",
-            "english": "Study guide (original summary, not the assigned text): Vivekananda's Karma Yoga discussion of work emphasizes action, character shaped by repeated actions, freedom from attachment to results, and selfless service. Distinguish nonattachment from laziness or indifference to quality: responsibility remains while egoistic fixation is questioned. For textual interpretation, use the actual assigned edition and identify supporting passages; no passage was supplied here.",
-            "hinglish": "Work ka purpose sirf reward nahi; repeated actions character shape, duty/service aur result attachment se freedom themes. Nonattachment = careless work nahi. Exam mein theme explain karo with assigned text evidence; exact lines edition se verify.",
+            "english": "Study guide (original summary, not the assigned text): Vivekananda's Karma Yoga discussion of work emphasizes action, character shaped by repeated actions, freedom from attachment to results, and selfless service. Distinguish nonattachment from laziness or indifference to quality: responsibility remains while egoistic fixation is questioned. For textual interpretation, use the actual assigned edition and identify supporting passages; no passage was supplied here.\n\nExam-ready summary: Vivekananda presents selfless action and non-attachment as means of character and spiritual development. Repeated actions shape character; knowledge and service can support lasting well-being. Sincere work does not require excessive attachment to personal rewards. This is a paraphrase, not a reproduction of the text.",
+            "hinglish": "Work ka purpose sirf reward nahi; repeated actions character shape, duty/service aur result attachment se freedom themes. Nonattachment = careless work nahi. Exam mein theme explain karo with assigned text evidence; exact lines edition se verify.\n\nVivekananda ke according repeated actions character banate hain. Sincere work aur selfless service important hai. Non-attachment ka matlab responsibility ignore karna nahi, personal reward se excessive attachment avoid karna. Ye original text ka explanatory paraphrase hai.",
             "examples": [
               {
                 "question": "Explain nonattachment to results as a theme.",
@@ -6505,8 +6921,8 @@ window.SAMX_CONTENT = [
             "title": "Patriotism Beyond Politics and Religion – Dr. A.P.J. Abdul Kalam",
             "summary": "Study guide (thematic orientation based on supplied title; assigned text not available): explore inclusive patriotism as commitment to national well-being beyond party or religious divisions, civic responsibility, scientific/educational progress, unity with diversity and constructive service.",
             "summaryHi": "Title se study direction: patriotism = country aur people ke well-being mein constructive contribution, party/religion divisions se wider unity. Exact essay available nahi, isliye Kalam ki specific lines/arguments claim mat karo.",
-            "english": "Study guide (thematic orientation based on supplied title; assigned text not available): explore inclusive patriotism as commitment to national well-being beyond party or religious divisions, civic responsibility, scientific/educational progress, unity with diversity and constructive service. Do not attribute particular arguments, quotations or anecdotes to Kalam without the assigned passage. In textual answers, ground claims in the edition provided by the university.",
-            "hinglish": "Title se study direction: patriotism = country aur people ke well-being mein constructive contribution, party/religion divisions se wider unity. Exact essay available nahi, isliye Kalam ki specific lines/arguments claim mat karo. Assigned text read karke examples confirm.",
+            "english": "Study guide (thematic orientation based on supplied title; assigned text not available): explore inclusive patriotism as commitment to national well-being beyond party or religious divisions, civic responsibility, scientific/educational progress, unity with diversity and constructive service. Do not attribute particular arguments, quotations or anecdotes to Kalam without the assigned passage. In textual answers, ground claims in the edition provided by the university.\n\nExam-ready summary: Kalam emphasizes national unity and constructive development beyond narrow political and religious divisions. Citizens can cooperate despite differences; education, scientific thinking, innovation and ethical work help contribute to progress. This is a thematic paraphrase, not a reproduction of the essay.",
+            "hinglish": "Title se study direction: patriotism = country aur people ke well-being mein constructive contribution, party/religion divisions se wider unity. Exact essay available nahi, isliye Kalam ki specific lines/arguments claim mat karo. Assigned text read karke examples confirm.\n\nKalam ka central theme unity aur development hai. Political/religious differences ke bawajood cooperation, education, scientific thinking, innovation aur responsible work national progress mein contribute karte hain. Ye thematic summary hai, original essay nahi.",
             "examples": [
               {
                 "question": "Practice: How can a student demonstrate inclusive civic responsibility?",

@@ -1,21 +1,20 @@
-# samX notes — MDU first-year revision edition
+# SamX Notes — Winter Shashi Edition
 
-Static, mobile-friendly notes app (HTML/CSS/JS). 9 first-year subjects, 36 units, 72 chapter groups. The first-year catalogue uses samXstudy's nine subjects; it does not imply that every branch takes all nine in semester one. See `sources.html` for scope and PYQ provenance.
+A static replacement release for `samx/samXnotes`. It uses the uploaded Shashi library as the entire published catalogue (not a merge with the previous repository's notes). The supplied 9 subjects / 36 units / 366 chapters remain unchanged. The SamX winter theme has been applied with pastel cards, snow caps, penguin mascot, floating dock, app switcher, Fredoka/Nunito/JetBrains Mono font stacks, light and dark themes, and a desktop-first 3 × 3 subject grid.
 
-## Run and deploy
+## Run and publish
 
-1. Extract this ZIP. Open the folder containing `index.html` in VS Code.
-2. Use Live Server, or run `python -m http.server 8000` in the folder and visit `http://localhost:8000`.
-3. Push the folder's files (not the ZIP itself) to the root of a new GitHub repository. On Vercel choose Other/static, no build command, root output directory `.`. No API key or database is needed. MathJax loads from a CDN.
+1. Back up your existing Git repository and export any local Studio edits you want to retain. Update your local clone to the latest main branch.
+2. Extract the ZIP **into the root of the existing `samXnotes` repo**. Replace matching files including `content.js`, `content-backup.json`, `samx-notes-backup.json`, `coverage-report.json` and `TOPIC-COVERAGE.md`. Copy `assets/` and `vendor/` directories and all theme files. Keep unrelated repo settings and files. Do not combine the previous content array with the new one.
+3. In a terminal at the repo root run `node check-release.mjs`. Then use VS Code Live Server or `python -m http.server 8000` and open `http://localhost:8000/`.
+4. Test the reader, language and mode toggles, interactive visuals, search, Studio, print and diagram loading. Review `git status` / `git diff` before committing; commit intended changes, then push main. Existing Vercel Git integration should redeploy if enabled.
+5. Hard refresh the deployed site. New notes use the `samx:content-winter-shashi-v1` local library key so old browser-edited content cannot shadow them. The initial library is the new published `content.js`. Old local libraries remain exportable, not automatically loaded. Unit bookmarks use the existing key; chapter progress starts fresh under a new key because old chapter indices may not match the replacement. No old browser data is automatically deleted. Subsequent local Studio edits take precedence until exported or explicitly restored to the published library.
 
-## Content and updates
+## Features
+- English / Hinglish explanations; Summary / Full notes; worked examples, practice quizzes, formula blocks, concept maps, mnemonic tips, code, diagrams and interactive concept panels from the supplied archive.
+- Direct chapter search, continue-reading shortcut, chapter completion progress, local bookmarks, theme switch and app links.
+- Local MathJax SVG renderer under `vendor/mathjax/` (license retained). The deployed app still needs internet access unless browser caching happens to cover files; it is not a new offline PWA. Web fonts may fall back to system fonts.
+- Notes Studio at `https://samxnotes.vercel.app/?owner=1#studio`. Exit via `https://samxnotes.vercel.app/?owner=0#home`. Studio is hidden from normal navigation; the query flag is **not authentication**. Save locally, export `content.js`, review and publish via GitHub. Existing central local Admin Portal from the ecosystem pack is separate and is not changed here.
 
-- `content.js`: library loaded by the app. `content-backup.json`: equivalent JSON, importable through Notes Studio.
-- `assets/`: original SVG teaching diagrams. `sources.html`: syllabus and PYQ provenance and limitations.
-- Summary is the default on a fresh browser; switch to Full notes and English/Hinglish. Questions/technical labels are mostly English; explanations are bilingual. Worked solutions, memory aids, text memes and diagrams are rendered by the reader.
-- Studio changes are saved locally in the browser; export content.js and commit it to publish. Studio is not a secure admin panel. Local storage keys are versioned for the new library; previous local edits are not automatically migrated. Export old edits from v1 if you need them.
-- Deploying content updates does not replace a locally edited v2 library; export any local changes first, then clear only the samx:content-v2 localStorage entry to load the deployed version.
-
-## Academic quality and limitations
-
-Aligned at unit level to MDU H-Scheme and repository subject list; coverage is compact and grouped, not a full verified textbook. Source library contains OCR drafts; PYQ examples are adapted, not guaranteed verbatim or verified against scans. Some numerical values are newly created and labeled accordingly. IoT examples are original. No guarantee of error-free content; validate all notes against official syllabus and instructor guidance. UHV first four modules only plus an ethics overview. Some formulas and graphics are schematic. Practical workshop/science notes are conceptual, not operating instructions. No copyrighted memes or reference website content copied. All jokes are original text.
+## Validation scope
+See `VALIDATION.txt`. The uploaded material is independent MDU H-Scheme revision content, not verified official notes or verified PYQs. Practice examples should not be described as actual past papers. No full production deployment or academic line-by-line verification was performed. Workshop/electrical material is theoretical and actual lab work needs qualified supervision.
