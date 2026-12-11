@@ -18,6 +18,35 @@
   if(id==='papers'){const a=document.querySelector('.footer a.community');if(a&&config.community)a.href=safeUrl(config.community,defaults.community)}
   if(page!==last){last=page;if(config.motion&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&root.dataset.samxMotion!=='off'&&id==='notes'){app.animate?.([{opacity:.65,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:260,easing:'cubic-bezier(.2,.8,.25,1)'})}}
  }
+
+ // Reading-only auto-hide: small scroll jitter is ignored; upward scroll restores navigation.
+ if(id==='notes'){
+  let lastY=Math.max(0,window.scrollY), direction=0, distance=0, pending=false;
+  let readingHash=location.hash;
+  const showDock=()=>{delete root.dataset.sxDockHidden;};
+  const resetDock=()=>{lastY=Math.max(0,window.scrollY);direction=0;distance=0;readingHash=location.hash;showDock();};
+  const onScroll=()=>{
+   pending=false;
+   const y=Math.max(0,window.scrollY);
+   if(location.hash!==readingHash){resetDock();return;}
+   if(route()!=='read'||!app.querySelector('.reading-layout')||y<48){resetDock();return;}
+   const delta=y-lastY;lastY=y;
+   if(!delta)return;
+   const next=delta>0?1:-1;
+   if(next!==direction){direction=next;distance=0;}
+   distance+=Math.abs(delta);
+   if(distance>= (next>0?28:18)){
+    const dock=document.querySelector('.sx-dock');
+    if(next>0&&!dock?.contains(document.activeElement))root.dataset.sxDockHidden='true';
+    else showDock();
+    distance=0;
+   }
+  };
+  window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(onScroll);}}, {passive:true});
+  window.addEventListener('hashchange',resetDock);
+  window.addEventListener('pageshow',resetDock);
+  document.addEventListener('focusin',e=>{if(e.target.closest?.('.sx-dock'))showDock();});
+ }
  function schedule(){if(!scheduled){scheduled=true;queueMicrotask(refresh)}}
  function apply(){root.style.setProperty('--sx-accent',dark()?config.accentDark:config.accentLight);if(!config.motion){root.dataset.sxGlobalMotion='off'}else delete root.dataset.sxGlobalMotion;schedule()}
  function dark(){return root.classList.contains('dark')||root.dataset.mode==='dark'||root.dataset.theme==='dark'}
