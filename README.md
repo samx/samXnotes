@@ -1,16 +1,21 @@
-# samX notes
+# samX notes — MDU first-year revision edition
 
-A dependency-light, mobile-friendly engineering notes website with original demo content. Inspired by the navigation and study interactions of IITM Code Vistara, not a copy of its source, branding or content.
+Static, mobile-friendly notes app (HTML/CSS/JS). 9 first-year subjects, 36 units, 72 chapter groups. The first-year catalogue uses samXstudy's nine subjects; it does not imply that every branch takes all nine in semester one. See `sources.html` for scope and PYQ provenance.
 
-## Run locally
-Open the folder in VS Code and open `index.html` using Live Server, or run `python -m http.server 8000` in the folder and visit `http://localhost:8000`.
+## Run and deploy
 
-## Publish free
-Create a GitHub repository (e.g. `samx-notes`) and upload the contents of this folder, not the enclosing folder. Import it in Vercel, select Other as framework preset, leave Build Command blank and use the repository root as output (no build step). Deploy. GitHub Pages is another option: Settings > Pages > Deploy from a branch > main > / (root).
+1. Extract this ZIP. Open the folder containing `index.html` in VS Code.
+2. Use Live Server, or run `python -m http.server 8000` in the folder and visit `http://localhost:8000`.
+3. Push the folder's files (not the ZIP itself) to the root of a new GitHub repository. On Vercel choose Other/static, no build command, root output directory `.`. No API key or database is needed. MathJax loads from a CDN.
 
-## Add your own content
-Open Studio. Add subject, add unit, select New chapter, edit the JSON and save. Optional images can be uploaded directly (stored as base64), or placed in `assets/` and referenced as `assets/filename.png`. For formulas use LaTeX without surrounding dollar signs in `formula`. To publish, export `content.js`, replace the repository file and commit/push. Export JSON for backups. Existing browser-local edits take precedence over the published content; after publishing, use a fresh browser or clear the site's `samx:content` localStorage entry to see the published content. Do not clear all localStorage if you want to preserve bookmarks and progress.
+## Content and updates
 
-Example question format: `{"question":"...","options":["A","B"],"answer":0,"explanation":"..."}`. `answer` is zero-based. Chapter text is plain text (newlines supported); code, diagrams, tables, formulas and examples have separate fields. English/Hinglish toggles apply to main text, summary and translated solution fields; headings, tips and quiz text are shared.
+- `content.js`: library loaded by the app. `content-backup.json`: equivalent JSON, importable through Notes Studio.
+- `assets/`: original SVG teaching diagrams. `sources.html`: syllabus and PYQ provenance and limitations.
+- Summary is the default on a fresh browser; switch to Full notes and English/Hinglish. Questions/technical labels are mostly English; explanations are bilingual. Worked solutions, memory aids, text memes and diagrams are rendered by the reader.
+- Studio changes are saved locally in the browser; export content.js and commit it to publish. Studio is not a secure admin panel. Local storage keys are versioned for the new library; previous local edits are not automatically migrated. Export old edits from v1 if you need them.
+- Deploying content updates does not replace a locally edited v2 library; export any local changes first, then clear only the samx:content-v2 localStorage entry to load the deployed version.
 
-No database, account login, server grading, or cross-device sync is included. Studio and reading progress are stored locally. Google Fonts and MathJax are loaded from public CDNs, so full typesetting requires internet. Demo subjects and units are illustrative, not an official syllabus. This version focuses on the notes section rather than the reference site's separate timed exam portal.
+## Academic quality and limitations
+
+Aligned at unit level to MDU H-Scheme and repository subject list; coverage is compact and grouped, not a full verified textbook. Source library contains OCR drafts; PYQ examples are adapted, not guaranteed verbatim or verified against scans. Some numerical values are newly created and labeled accordingly. IoT examples are original. No guarantee of error-free content; validate all notes against official syllabus and instructor guidance. UHV first four modules only plus an ethics overview. Some formulas and graphics are schematic. Practical workshop/science notes are conceptual, not operating instructions. No copyrighted memes or reference website content copied. All jokes are original text.
