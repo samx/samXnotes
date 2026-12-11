@@ -32,3 +32,11 @@ html[data-samx-app=notes] .subject .subject-icon{flex:none}html[data-samx-app=no
 html[data-samx-app=notes] footer{display:grid;justify-items:center;justify-content:center;gap:6px;text-align:center}html[data-samx-app=notes] footer .sx-signature{margin:12px auto 0}
 @media(min-width:1050px){html[data-samx-app=notes] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}html[data-samx-app=notes] .subject{height:180px;min-height:180px;max-height:180px}}
 @media(max-width:600px){html[data-samx-app=notes] .subject{height:207px;min-height:207px;max-height:207px}.subject .bottom{font-size:10px!important}}
+
+/* Reading area must scroll naturally; keep the bottom dock only. */
+html[data-samx-app=notes] .top,html[data-samx-app=notes] .reader-top{position:relative!important;top:auto!important;inset-block-start:auto!important;z-index:1}
+html[data-samx-app=notes] .reading-layout .sidebar{top:16px;max-height:calc(100vh - 32px)}
+html[data-samx-app=notes] .chapter{scroll-margin-top:16px!important}
+html[data-samx-app=notes] .optional-examples{margin:18px 0;padding:12px;border:1px solid var(--sx-line);border-radius:16px;background:var(--sx-surface)}
+.optional-examples>summary{cursor:pointer;color:var(--sx-accent);font-weight:800}.optional-examples .example{margin-top:12px}
+@media(max-width:900px){html[data-samx-app=notes] .reading{padding-bottom:75px}}
