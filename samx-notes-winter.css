@@ -40,3 +40,17 @@ html[data-samx-app=notes] .chapter{scroll-margin-top:16px!important}
 html[data-samx-app=notes] .optional-examples{margin:18px 0;padding:12px;border:1px solid var(--sx-line);border-radius:16px;background:var(--sx-surface)}
 .optional-examples>summary{cursor:pointer;color:var(--sx-accent);font-weight:800}.optional-examples .example{margin-top:12px}
 @media(max-width:900px){html[data-samx-app=notes] .reading{padding-bottom:75px}}
+
+/* Auto-hide the floating navigation only while reading a unit. */
+html[data-samx-app=notes] .sx-dock{
+ transition:transform 240ms cubic-bezier(.2,.8,.25,1),opacity 180ms ease,visibility 0s;
+}
+html[data-samx-app=notes][data-sx-route=read][data-sx-dock-hidden=true] .sx-dock:not(:focus-within){
+ transform:translate(50%,calc(100% + 32px + env(safe-area-inset-bottom,0px)));
+ opacity:0;pointer-events:none;visibility:hidden;
+ transition:transform 240ms cubic-bezier(.2,.8,.25,1),opacity 180ms ease,visibility 0s 240ms;
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-samx-app=notes] .sx-dock,
+ html[data-samx-app=notes][data-sx-route=read][data-sx-dock-hidden=true] .sx-dock{transition:none!important}
+}
