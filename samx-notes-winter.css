@@ -242,3 +242,9 @@ html[data-samx-app=notes] .reading-layout{padding-bottom:24px!important}
 html[data-samx-app=notes] .reading{padding-bottom:0!important}
 @media(max-width:760px){html[data-samx-app=notes] .top-inner{gap:6px}html[data-samx-app=notes] .top nav[aria-label="Main navigation"]{order:5;width:100%;margin:0;border-top:1px solid var(--sx-line);padding-top:4px;justify-content:flex-start}html[data-samx-app=notes] .top nav a{padding:5px 9px;font-size:.76rem;min-height:34px}html[data-samx-app=notes] #theme{margin-left:auto}}
 @media print{html[data-samx-app=notes] .top nav{display:none!important}}
+
+/* Eight-card previews. Reading content and chapter navigation are untouched. */
+html[data-samx-app=notes] [data-sx-preview].grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+html[data-samx-app=notes] [data-sx-preview]>.sx-preview-hidden,html[data-samx-app=notes] .sx-preview-more[hidden]{display:none!important}
+html[data-samx-app=notes] .sx-preview-more{display:block;margin:14px auto 8px;min-height:44px;border-radius:999px}
+@media(max-width:1000px){html[data-samx-app=notes] [data-sx-preview].grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
