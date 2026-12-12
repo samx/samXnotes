@@ -231,3 +231,14 @@ html[data-samx-app=notes][data-sx-route=read][data-sx-dock-hidden=true] .sx-dock
  @media(prefers-reduced-motion:reduce){html[data-samx-app=notes] .mochi-up{transition:none}}
 }
 @media print{.mochi-up,.mochi-bookmark{display:none!important}}
+
+/* In-flow navigation: no fixed bottom tiles on any screen. */
+html[data-samx-app=notes] .top{position:relative!important;inset:auto!important;z-index:1}
+html[data-samx-app=notes] .top-inner{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+html[data-samx-app=notes] .top nav[aria-label="Main navigation"]{position:static!important;inset:auto!important;transform:none!important;display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 0 auto;padding:0;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;max-width:100%;width:auto}
+html[data-samx-app=notes] .top nav a{padding:6px 10px;border-radius:9px;font-size:.8rem;font-weight:800;min-height:36px;display:inline-flex;align-items:center}
+html[data-samx-app=notes] .top nav a.active{color:var(--sx-accent);background:var(--sx-t2)}
+html[data-samx-app=notes] .reading-layout{padding-bottom:24px!important}
+html[data-samx-app=notes] .reading{padding-bottom:0!important}
+@media(max-width:760px){html[data-samx-app=notes] .top-inner{gap:6px}html[data-samx-app=notes] .top nav[aria-label="Main navigation"]{order:5;width:100%;margin:0;border-top:1px solid var(--sx-line);padding-top:4px;justify-content:flex-start}html[data-samx-app=notes] .top nav a{padding:5px 9px;font-size:.76rem;min-height:34px}html[data-samx-app=notes] #theme{margin-left:auto}}
+@media print{html[data-samx-app=notes] .top nav{display:none!important}}
